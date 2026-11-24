@@ -496,6 +496,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
     <p>Un año ayudando a la naturaleza a sanar: lo que hicimos, con quién, dónde y qué cambió en cada espacio.</p>
     <div class="hero-kpis" id="h-kpis"></div>
     <div class="corte">Datos actualizados al <b id="h-corte"></b></div>
+    <p class="corte" id="h-ajuste" style="margin-top:6px"></p>
     <a class="corte-link" href="impacto-resumen.html">Resumen de una página para postulaciones →</a>
   </div>
 </header>
@@ -515,6 +516,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
     <p class="ri-lead" style="color:#D3E0EA">Cada cifra sale de la plataforma de Indagación Regenerativa, donde registramos cada proyecto, taller y avance.</p>
     <div class="grid-n" id="grid-n"></div>
     <p class="note">«Personas impactadas» cuenta a quienes habitan cada espacio: a nivel de diagnóstico y diseño, todos los espacios acompañados; a nivel de implementación, solo los espacios donde ya se construyó o instaló algo. Las asesorías gratuitas online y los talleres se cuentan aparte, y una misma persona puede participar en más de una actividad.</p>
+    <p class="note" id="n-ajuste"></p>
   </div>
 </section>
 
@@ -849,7 +851,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="js/script.js?v=7"></script>
-  <script src="js/impacto-datos.js?v=7"></script>
+  <script src="js/impacto-datos.js?v=8"></script>
   <script src="js/casos.js"></script>
   <script src="js/gestor-trabajos.js?v=1"></script>
   <script src="js/impacto-geo.js?v=1"></script>
@@ -870,13 +872,18 @@ R.lugar=R.talleres_por_lugar;
 const per=R.periodo;
 $('h-periodo').textContent=`${per.nombre} · ${fechaL(per.inicio)} al ${fechaL(per.aniversario)}`;
 $('h-corte').textContent=fechaL(per.corte);
+const DC=R.doble_conteo;
+window.__DC=DC;
+$('h-ajuste').textContent=`Las personas impactadas están ajustadas por doble conteo (−${DC.pct} %): ${nf(R.personas_espacios_bruto)} personas registradas en diagnóstico y diseño equivalen a ${nf(R.personas_espacios)}.`;
 
 $('h-kpis').innerHTML=[
  [R.espacios,0,'Proyectos acompañados',`${R.hogares} hogares y ${R.organizaciones} organizaciones`],
- [R.personas_espacios,0,'Personas impactadas · diagnóstico y diseño','Quienes habitan los espacios que diagnosticamos y diseñamos'],
- [R.personas_impl,0,'Personas impactadas · implementación',`Quienes ya viven espacios implementados (${R.pct_mujeres_impl}% mujeres)`],
+ [R.personas_espacios,0,'Personas impactadas · diagnóstico y diseño',`Quienes habitan los espacios que diagnosticamos y diseñamos · ajustado por doble conteo (−${R.doble_conteo.pct} %)`],
+ [R.personas_impl,0,'Personas impactadas · implementación',`Quienes ya viven espacios implementados (${R.pct_mujeres_impl}% mujeres) · ajustado por doble conteo`],
  [R.cultivo.nuevo_m2,1,'m² de cultivo agroecológico urbano implementados','Camas de cultivo construidas por LivLin']
 ].map(([v,d,t,i])=>`<div class="hk"><b data-n="${v}" data-d="${d}">0</b><span>${t}</span><i>${i}</i></div>`).join('');
+
+$('n-ajuste').innerHTML=`<b>Metodología.</b> ${DC.texto} En el primer año se descuentan ${nf(DC.descuento)} personas (${nf(R.personas_bruto)} registradas → ${nf(R.personas)} contando espacios, asesorías y talleres).`;
 
 // ---- Números
 const NUM=[

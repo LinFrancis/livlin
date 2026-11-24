@@ -7,8 +7,16 @@ window.REPORTE = {
   "corte": "2026-11-23",
   "respaldo": "backup_visits_para_web_impacto_2026-11-23.json"
  },
- "personas": 694,
- "personas_espacios": 527,
+ "personas": 659,
+ "personas_bruto": 694,
+ "personas_espacios": 501,
+ "personas_espacios_bruto": 527,
+ "doble_conteo": {
+  "pct": 5,
+  "tasa": 0.05,
+  "descuento": 35,
+  "texto": "Ajuste por doble conteo. Una misma persona puede estar en más de un proyecto (por ejemplo, dos casas con los mismos habitantes) o asistir más de una vez a los talleres. Como hoy no hay un registro nominal que permita deduplicar, a las personas impactadas se les descuenta 5 % durante el primer año. Es un criterio arbitrario: se estima que hay poco cruce entre los proyectos, y 5 % es un descuento prudente. Se revisará cuando se pueda medir."
+ },
  "orientaciones": 27,
  "asistentes": 140,
  "espacios": 21,
@@ -217,7 +225,7 @@ window.REPORTE = {
     "nombre": "Río Maipo",
     "espacios": 16,
     "implementados": 12,
-    "personas": 510,
+    "personas": 485,
     "cultivo_nuevo_m2": 32.25,
     "acciones": 57,
     "comunas": [
@@ -274,7 +282,7 @@ window.REPORTE = {
     "nombre": "Costeras entre Maipo y Rapel",
     "espacios": 1,
     "implementados": 1,
-    "personas": 12,
+    "personas": 11,
     "cultivo_nuevo_m2": 2.0,
     "acciones": 3,
     "comunas": [
@@ -293,7 +301,7 @@ window.REPORTE = {
     "nombre": "Mapocho Bajo",
     "espacios": 16,
     "implementados": 12,
-    "personas": 510,
+    "personas": 485,
     "cultivo_nuevo_m2": 32.25,
     "acciones": 57,
     "comunas": [
@@ -361,7 +369,7 @@ window.REPORTE = {
     "nombre": "Estero Yali",
     "espacios": 1,
     "implementados": 1,
-    "personas": 12,
+    "personas": 11,
     "cultivo_nuevo_m2": 2.0,
     "acciones": 3,
     "comunas": [
@@ -375,7 +383,7 @@ window.REPORTE = {
     "nombre": "Providencia",
     "espacios": 4,
     "implementados": 4,
-    "personas": 19,
+    "personas": 18,
     "cultivo_nuevo_m2": 9.92,
     "acciones": 15,
     "comunas": [
@@ -387,7 +395,7 @@ window.REPORTE = {
     "nombre": "La Reina",
     "espacios": 3,
     "implementados": 3,
-    "personas": 11,
+    "personas": 10,
     "cultivo_nuevo_m2": 4.89,
     "acciones": 13,
     "comunas": [
@@ -411,7 +419,7 @@ window.REPORTE = {
     "nombre": "Ñuñoa",
     "espacios": 2,
     "implementados": 1,
-    "personas": 438,
+    "personas": 416,
     "cultivo_nuevo_m2": 10.2,
     "acciones": 7,
     "comunas": [
@@ -435,7 +443,7 @@ window.REPORTE = {
     "nombre": "Santiago",
     "espacios": 1,
     "implementados": 0,
-    "personas": 15,
+    "personas": 14,
     "cultivo_nuevo_m2": 0.0,
     "acciones": 0,
     "comunas": [
@@ -531,7 +539,7 @@ window.REPORTE = {
     "nombre": "Santo Domingo",
     "espacios": 1,
     "implementados": 1,
-    "personas": 12,
+    "personas": 11,
     "cultivo_nuevo_m2": 2.0,
     "acciones": 3,
     "comunas": [
@@ -545,7 +553,7 @@ window.REPORTE = {
     "nombre": "Región Metropolitana",
     "espacios": 16,
     "implementados": 12,
-    "personas": 510,
+    "personas": 485,
     "cultivo_nuevo_m2": 32.25,
     "acciones": 57,
     "comunas": [
@@ -565,7 +573,7 @@ window.REPORTE = {
     "nombre": "Región de Valparaíso",
     "espacios": 5,
     "implementados": 2,
-    "personas": 17,
+    "personas": 16,
     "cultivo_nuevo_m2": 2.51,
     "acciones": 11,
     "comunas": [
@@ -579,7 +587,8 @@ window.REPORTE = {
    }
   ]
  },
- "personas_impl": 80,
+ "personas_impl": 76,
+ "personas_impl_bruto": 80,
  "mujeres_impl": 46,
  "pct_mujeres_impl": 57,
  "pct_mujeres_diag": 42,
@@ -616,11 +625,11 @@ window.REPORTE = {
    ],
    "top_pot": [
     {
-     "accion": "Jardines comestibles en patios pequeños",
+     "accion": "Huertos en macetas recicladas",
      "n": 9
     },
     {
-     "accion": "Huertos en macetas recicladas",
+     "accion": "Jardines comestibles en patios pequeños",
      "n": 9
     },
     {
@@ -658,11 +667,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Habilitación de espacio de cultivo en la logia del patio interior con riego con manguera",
+     "accion": "Habilitación de espacio de cultivo en el patio exterior con riego con manguera",
      "n": 1
     },
     {
-     "accion": "Habilitación de espacio de cultivo en el patio exterior con riego con manguera",
+     "accion": "Habilitación de espacio de cultivo en la logia del patio interior con riego con manguera",
      "n": 1
     },
     {
@@ -670,11 +679,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Girasoles en el jardín exterior",
+     "accion": "Habilitación de la jardinera de cultivo con hortalizas",
      "n": 1
     },
     {
-     "accion": "Habilitación de la jardinera de cultivo con hortalizas",
+     "accion": "Girasoles en el jardín exterior",
      "n": 1
     }
    ],
@@ -1595,7 +1604,7 @@ window.REPORTE = {
      "n": 4
     },
     {
-     "accion": "Construcción con materiales reciclados",
+     "accion": "Diseño solar pasivo",
      "n": 4
     }
    ],
@@ -1619,11 +1628,11 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Balcones verdes",
+     "accion": "Jardines verticales comestibles",
      "n": 1
     },
     {
-     "accion": "Jardines verticales comestibles",
+     "accion": "Balcones verdes",
      "n": 1
     },
     {
@@ -1631,11 +1640,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Escaleras y senderos con materiales reutilizados",
+     "accion": "Construcción con materiales reciclados",
      "n": 1
     },
     {
-     "accion": "Construcción con materiales reciclados",
+     "accion": "Escaleras y senderos con materiales reutilizados",
      "n": 1
     }
    ],
@@ -1954,11 +1963,11 @@ window.REPORTE = {
    ],
    "top_pot": [
     {
-     "accion": "Paneles solares domésticos",
+     "accion": "Deshidratación solar",
      "n": 10
     },
     {
-     "accion": "Deshidratación solar",
+     "accion": "Paneles solares domésticos",
      "n": 10
     },
     {
@@ -1976,11 +1985,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Aerogenerador eólico doméstico",
+     "accion": "Paneles solares domésticos",
      "n": 1
     },
     {
-     "accion": "Paneles solares domésticos",
+     "accion": "Aerogenerador eólico doméstico",
      "n": 1
     },
     {
@@ -2331,11 +2340,11 @@ window.REPORTE = {
    ],
    "top_pot": [
     {
-     "accion": "Redes de huertos urbanos",
+     "accion": "Talleres de huertos urbanos",
      "n": 9
     },
     {
-     "accion": "Talleres de huertos urbanos",
+     "accion": "Redes de huertos urbanos",
      "n": 9
     },
     {
@@ -2357,15 +2366,15 @@ window.REPORTE = {
      "n": 1
     },
     {
+     "accion": "Capacitación comunitaria en manejo de huerta, compostera y plantas medicinales",
+     "n": 1
+    },
+    {
      "accion": "Material educativo e infografías",
      "n": 1
     },
     {
      "accion": "Taller de cultura regenerativa",
-     "n": 1
-    },
-    {
-     "accion": "Capacitación comunitaria en manejo de huerta, compostera y plantas medicinales",
      "n": 1
     },
     {
@@ -2753,7 +2762,7 @@ window.REPORTE = {
      "n": 3
     },
     {
-     "accion": "Deporte",
+     "accion": "Preparación de infusiones",
      "n": 3
     }
    ],
@@ -2767,7 +2776,7 @@ window.REPORTE = {
      "n": 9
     },
     {
-     "accion": "Cultivo de plantas medicinales",
+     "accion": "Meditación en huertos",
      "n": 8
     }
    ],
@@ -3260,7 +3269,7 @@ window.REPORTE = {
      "n": 3
     },
     {
-     "accion": "Acuerdos de uso y subdivisión del terreno compartido",
+     "accion": "Redes de agroecología urbana",
      "n": 2
     }
    ],

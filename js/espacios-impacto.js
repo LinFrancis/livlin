@@ -19,8 +19,8 @@
   if (m) {
     var items = [
       [R.espacios, 'proyectos acompañados'],
-      [nf(R.personas_espacios), 'personas impactadas · diagnóstico y diseño'],
-      [nf(R.personas_impl), 'personas impactadas · implementación'],
+      [nf(R.personas_espacios), 'personas impactadas · diagnóstico y diseño (ajustado por doble conteo)'],
+      [nf(R.personas_impl), 'personas impactadas · implementación (ajustado por doble conteo)'],
       [nf1(R.cultivo.nuevo_m2) + ' m²', 'de cultivo agroecológico urbano implementado']
     ];
     m.innerHTML = items.map(function (i) {

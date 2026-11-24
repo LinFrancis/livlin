@@ -16,10 +16,12 @@
 
   $('res-kpis').innerHTML = [
     [R.espacios, 'Proyectos acompañados', R.hogares + ' hogares y ' + R.organizaciones + ' organizaciones'],
-    [nf(R.personas_espacios), 'Personas impactadas · diagnóstico y diseño', 'Quienes habitan los espacios acompañados'],
-    [nf(R.personas_impl), 'Personas impactadas · implementación', 'Espacios donde ya se construyó o instaló algo'],
+    [nf(R.personas_espacios), 'Personas impactadas · diagnóstico y diseño', 'Quienes habitan los espacios acompañados · ajustado por doble conteo (−' + R.doble_conteo.pct + ' %)'],
+    [nf(R.personas_impl), 'Personas impactadas · implementación', 'Espacios donde ya se construyó o instaló algo · ajustado por doble conteo'],
     [nf(R.cultivo.nuevo_m2, 1) + ' m²', 'Cultivo agroecológico urbano implementado', 'Camas de cultivo nuevas con LivLin']
   ].map(function (k) { return '<div class="rk"><b>' + k[0] + '</b><span>' + k[1] + '</span><i>' + k[2] + '</i></div>'; }).join('');
+
+  $('res-ajuste').textContent = 'Personas ajustadas por doble conteo (−' + R.doble_conteo.pct + ' %): una misma persona puede estar en más de un proyecto o taller. Criterio arbitrario, revisable. ' + nf(R.personas_espacios_bruto) + ' registradas → ' + nf(R.personas_espacios) + ' en diagnóstico y diseño.';
 
   $('res-lineas').innerHTML = R.lineas.map(function (l) {
     return '<li><b>' + l.realizados + '</b><span>' + l.nombre + '</span></li>';

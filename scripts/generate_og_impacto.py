@@ -51,8 +51,8 @@ def cargar_datos():
     nf = lambda v: f"{v:,.0f}".replace(",", ".")
     return d, [
         (nf(d["espacios"]), "proyectos\nacompañados"),
-        (nf(d["personas_espacios"]), "personas · diagnóstico\ny diseño"),
-        (nf(d["personas_impl"]), "personas ·\nimplementación"),
+        (nf(d["personas_espacios"]), "personas ajustadas ·\ndiagnóstico y diseño"),
+        (nf(d["personas_impl"]), "personas ajustadas ·\nimplementación"),
         (f"{d['cultivo']['nuevo_m2']:.1f}".replace(".", ",") + " m²", "de cultivo agroecológico\nurbano implementado"),
     ]
 
