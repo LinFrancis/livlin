@@ -4,29 +4,29 @@ window.REPORTE = {
   "nombre": "Primer año",
   "inicio": "2025-11-30",
   "aniversario": "2026-11-30",
-  "corte": "2026-11-18",
-  "respaldo": "backup_visits_antes_de_dron_2026-11-17.json"
+  "corte": "2026-11-23",
+  "respaldo": "backup_visits_para_web_impacto_2026-11-23.json"
  },
- "personas": 686,
- "personas_espacios": 519,
+ "personas": 694,
+ "personas_espacios": 527,
  "orientaciones": 27,
  "asistentes": 140,
- "espacios": 19,
- "hogares": 12,
+ "espacios": 21,
+ "hogares": 14,
  "organizaciones": 7,
- "espacios_impl": 11,
- "visitas_diag": 17,
- "acciones": 54,
+ "espacios_impl": 14,
+ "visitas_diag": 19,
+ "acciones": 68,
  "pct_mujeres_orient": 89,
  "talleres": 11,
  "plataformas_total": 13,
  "plataformas": 11,
  "sitios": 2,
  "cultivo": {
-  "base_m2": 186.67,
-  "nuevo_m2": 26.18,
-  "total_m2": 212.85,
-  "pct_crecimiento": 14,
+  "base_m2": 191.67,
+  "nuevo_m2": 34.76,
+  "total_m2": 226.43,
+  "pct_crecimiento": 18,
   "por_implementar_m2": 112.72
  },
  "sistemas": {
@@ -119,8 +119,8 @@ window.REPORTE = {
   {
    "key": "visita",
    "nombre": "Visita diagnóstica",
-   "realizados": 17,
-   "clave": "11 de 17 pasaron a implementar (65%)",
+   "realizados": 19,
+   "clave": "14 de 19 pasaron a implementar (74%)",
    "desc": "Visita de 1-2 horas al espacio y habilitación básica en la plataforma de Indagación Regenerativa.",
    "url": "https://www.livlin.cl/servicios/visita-diagnostica.html"
   },
@@ -128,15 +128,15 @@ window.REPORTE = {
    "key": "diseno",
    "nombre": "Diseño regenerativo",
    "realizados": 13,
-   "clave": "13 planes completos · 3 con vuelo de dron",
+   "clave": "13 planes completos · 4 con vuelo de dron",
    "desc": "Diseño y plan maestro del espacio, con servicio de dron opcional.",
    "url": "https://www.livlin.cl/servicios/diseno-regenerativo.html"
   },
   {
    "key": "huerto",
    "nombre": "Huerta agroecológica urbana",
-   "realizados": 10,
-   "clave": "26,2 m² de cultivo agroecológico urbano · 6 árboles frutales",
+   "realizados": 12,
+   "clave": "34,8 m² de cultivo agroecológico urbano · 6 árboles frutales",
    "desc": "Asesoría e implementación de huerta agroecológica y tecnologías apropiadas para tu espacio.",
    "url": "https://www.livlin.cl/servicios/huerto-urbano.html"
   },
@@ -160,7 +160,7 @@ window.REPORTE = {
    "key": "mel",
    "nombre": "Monitoreo, evaluación y aprendizaje (MEL)",
    "realizados": 3,
-   "clave": "18 espacios con seguimiento · 24 avances registrados",
+   "clave": "20 espacios con seguimiento · 30 avances registrados",
    "desc": "Plataforma colaborativa para acompañar el avance de un proyecto.",
    "url": "https://www.livlin.cl/servicios/monitoreo.html"
   },
@@ -176,7 +176,7 @@ window.REPORTE = {
  "tipos": [
   {
    "nombre": "Casa con patio/jardín",
-   "n": 8
+   "n": 10
   },
   {
    "nombre": "Departamento con terraza",
@@ -215,15 +215,16 @@ window.REPORTE = {
   "cuencas": [
    {
     "nombre": "Río Maipo",
-    "espacios": 14,
-    "implementados": 9,
-    "personas": 502,
-    "cultivo_nuevo_m2": 23.67,
-    "acciones": 43,
+    "espacios": 16,
+    "implementados": 12,
+    "personas": 510,
+    "cultivo_nuevo_m2": 32.25,
+    "acciones": 57,
     "comunas": [
      "La Pintana",
      "La Reina",
      "Las Condes",
+     "Maipú",
      "Providencia",
      "San Miguel",
      "Santiago",
@@ -233,7 +234,7 @@ window.REPORTE = {
     "hijos": [
      {
       "nombre": "Mapocho Bajo",
-      "espacios": 14
+      "espacios": 16
      }
     ]
    },
@@ -290,15 +291,16 @@ window.REPORTE = {
   "subcuencas": [
    {
     "nombre": "Mapocho Bajo",
-    "espacios": 14,
-    "implementados": 9,
-    "personas": 502,
-    "cultivo_nuevo_m2": 23.67,
-    "acciones": 43,
+    "espacios": 16,
+    "implementados": 12,
+    "personas": 510,
+    "cultivo_nuevo_m2": 32.25,
+    "acciones": 57,
     "comunas": [
      "La Pintana",
      "La Reina",
      "Las Condes",
+     "Maipú",
      "Providencia",
      "San Miguel",
      "Santiago",
@@ -383,11 +385,11 @@ window.REPORTE = {
    },
    {
     "nombre": "La Reina",
-    "espacios": 2,
-    "implementados": 1,
-    "personas": 6,
-    "cultivo_nuevo_m2": 0.3,
-    "acciones": 6,
+    "espacios": 3,
+    "implementados": 3,
+    "personas": 11,
+    "cultivo_nuevo_m2": 4.89,
+    "acciones": 13,
     "comunas": [
      "La Reina"
     ],
@@ -478,6 +480,18 @@ window.REPORTE = {
     "hijos": []
    },
    {
+    "nombre": "Maipú",
+    "espacios": 1,
+    "implementados": 1,
+    "personas": 3,
+    "cultivo_nuevo_m2": 3.99,
+    "acciones": 7,
+    "comunas": [
+     "Maipú"
+    ],
+    "hijos": []
+   },
+   {
     "nombre": "El Quisco",
     "espacios": 1,
     "implementados": 0,
@@ -529,15 +543,16 @@ window.REPORTE = {
   "regiones": [
    {
     "nombre": "Región Metropolitana",
-    "espacios": 14,
-    "implementados": 9,
-    "personas": 502,
-    "cultivo_nuevo_m2": 23.67,
-    "acciones": 43,
+    "espacios": 16,
+    "implementados": 12,
+    "personas": 510,
+    "cultivo_nuevo_m2": 32.25,
+    "acciones": 57,
     "comunas": [
      "La Pintana",
      "La Reina",
      "Las Condes",
+     "Maipú",
      "Providencia",
      "San Miguel",
      "Santiago",
@@ -564,27 +579,27 @@ window.REPORTE = {
    }
   ]
  },
- "personas_impl": 69,
- "mujeres_impl": 42,
- "pct_mujeres_impl": 61,
+ "personas_impl": 80,
+ "mujeres_impl": 46,
+ "pct_mujeres_impl": 57,
  "pct_mujeres_diag": 42,
- "mujeres_diag": 217,
+ "mujeres_diag": 220,
  "petalos": [
   {
    "i": 0,
    "nombre": "Manejo de la Tierra y la Naturaleza",
    "subtitulo": "huertos biointensivos, bosques comestibles, conservación de semillas, agroecología, agroforestería y cosecha de agua",
-   "ini": 3.18,
-   "act": 5.15,
-   "pot": 8.59,
-   "acc_impl": 28,
-   "espacios_total": 17,
-   "espacios_obs": 13,
-   "espacios_pot": 17,
-   "espacios_impl": 10,
-   "acciones_obs": 102,
-   "acciones_pot": 281,
-   "acciones_impl": 28,
+   "ini": 3.26,
+   "act": 5.53,
+   "pot": 8.63,
+   "acc_impl": 39,
+   "espacios_total": 19,
+   "espacios_obs": 15,
+   "espacios_pot": 19,
+   "espacios_impl": 13,
+   "acciones_obs": 112,
+   "acciones_pot": 296,
+   "acciones_impl": 39,
    "top_obs": [
     {
      "accion": "Cerrar la llave al lavar platos",
@@ -595,8 +610,8 @@ window.REPORTE = {
      "n": 5
     },
     {
-     "accion": "Guardar semillas en casa",
-     "n": 4
+     "accion": "Plantación de árboles frutales urbanos",
+     "n": 5
     }
    ],
    "top_pot": [
@@ -643,23 +658,23 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Huertos en patios comunitarios",
+     "accion": "Habilitación de espacio de cultivo en la logia del patio interior con riego con manguera",
      "n": 1
     },
     {
-     "accion": "Huertos en macetas recicladas",
+     "accion": "Habilitación de espacio de cultivo en el patio exterior con riego con manguera",
      "n": 1
     },
     {
-     "accion": "Huertos en espacios públicos recuperados",
+     "accion": "Cobertura del suelo con residuos orgánicos",
      "n": 1
     },
     {
-     "accion": "Compostaje comunitario en el barrio",
+     "accion": "Girasoles en el jardín exterior",
      "n": 1
     },
     {
-     "accion": "Camas de cultivo biointensivo",
+     "accion": "Habilitación de la jardinera de cultivo con hortalizas",
      "n": 1
     }
    ],
@@ -677,46 +692,46 @@ window.REPORTE = {
      "publico": false
     },
     {
-     "espacio": "Edificio Nova",
-     "comuna": "Providencia",
-     "accion": "Guerrilla gardening",
-     "publico": true
+     "espacio": "Hogar en La Reina",
+     "comuna": "La Reina",
+     "accion": "Habilitación de espacio de cultivo en el patio exterior con riego con manguera",
+     "publico": false
     },
     {
-     "espacio": "Edificio Nova",
-     "comuna": "Providencia",
-     "accion": "Huertos en patios comunitarios",
-     "publico": true
+     "espacio": "Hogar en La Reina",
+     "comuna": "La Reina",
+     "accion": "Habilitación de espacio de cultivo en la logia del patio interior con riego con manguera",
+     "publico": false
     },
     {
-     "espacio": "Rende Bú Café",
-     "comuna": "Providencia",
-     "accion": "Guerrilla gardening",
-     "publico": true
+     "espacio": "Hogar en La Reina",
+     "comuna": "La Reina",
+     "accion": "Cobertura del suelo con residuos orgánicos",
+     "publico": false
     },
     {
-     "espacio": "Rende Bú Café",
-     "comuna": "Providencia",
-     "accion": "Huertos en macetas recicladas",
-     "publico": true
+     "espacio": "Hogar en La Reina",
+     "comuna": "La Reina",
+     "accion": "Girasoles en el jardín exterior",
+     "publico": false
     },
     {
-     "espacio": "Lavaseco Florencia",
-     "comuna": "Providencia",
-     "accion": "Guerrilla gardening",
-     "publico": true
+     "espacio": "Hogar en La Reina",
+     "comuna": "La Reina",
+     "accion": "Habilitación de la jardinera de cultivo con hortalizas",
+     "publico": false
     },
     {
-     "espacio": "Lavaseco Florencia",
-     "comuna": "Providencia",
-     "accion": "Huertos en espacios públicos recuperados",
-     "publico": true
+     "espacio": "Hogar en La Reina",
+     "comuna": "La Reina",
+     "accion": "Mantención del patio ordenado",
+     "publico": false
     }
    ],
    "acciones": [
     {
      "a": "Plantación de árboles frutales urbanos",
-     "o": 4,
+     "o": 5,
      "p": 7,
      "i": 3,
      "esp": [
@@ -749,7 +764,7 @@ window.REPORTE = {
     },
     {
      "a": "Jardines medicinales urbanos",
-     "o": 2,
+     "o": 3,
      "p": 6,
      "i": 2,
      "esp": [
@@ -758,9 +773,9 @@ window.REPORTE = {
      ]
     },
     {
-     "a": "Camas de cultivo autorregantes",
-     "o": 0,
-     "p": 2,
+     "a": "Compostera doméstica",
+     "o": 1,
+     "p": 3,
      "i": 2,
      "esp": [
       "Hogar en La Reina",
@@ -768,7 +783,7 @@ window.REPORTE = {
      ]
     },
     {
-     "a": "Compostera doméstica",
+     "a": "Camas de cultivo autorregantes",
      "o": 0,
      "p": 2,
      "i": 2,
@@ -841,6 +856,15 @@ window.REPORTE = {
      ]
     },
     {
+     "a": "Mantención del patio ordenado",
+     "o": 2,
+     "p": 3,
+     "i": 1,
+     "esp": [
+      "Hogar en La Reina"
+     ]
+    },
+    {
      "a": "Compostaje comunitario en el barrio",
      "o": 1,
      "p": 3,
@@ -856,6 +880,51 @@ window.REPORTE = {
      "i": 1,
      "esp": [
       "Lavaseco Florencia"
+     ]
+    },
+    {
+     "a": "Cobertura del suelo con residuos orgánicos",
+     "o": 0,
+     "p": 1,
+     "i": 1,
+     "esp": [
+      "Hogar en La Reina"
+     ]
+    },
+    {
+     "a": "Girasoles en el jardín exterior",
+     "o": 0,
+     "p": 1,
+     "i": 1,
+     "esp": [
+      "Hogar en La Reina"
+     ]
+    },
+    {
+     "a": "Habilitación de espacio de cultivo en el patio exterior con riego con manguera",
+     "o": 0,
+     "p": 1,
+     "i": 1,
+     "esp": [
+      "Hogar en La Reina"
+     ]
+    },
+    {
+     "a": "Habilitación de espacio de cultivo en la logia del patio interior con riego con manguera",
+     "o": 0,
+     "p": 1,
+     "i": 1,
+     "esp": [
+      "Hogar en La Reina"
+     ]
+    },
+    {
+     "a": "Habilitación de la jardinera de cultivo con hortalizas",
+     "o": 0,
+     "p": 1,
+     "i": 1,
+     "esp": [
+      "Hogar en La Reina"
      ]
     },
     {
@@ -877,12 +946,57 @@ window.REPORTE = {
      ]
     },
     {
+     "a": "Espacio habilitado para cultivar girasoles",
+     "o": 0,
+     "p": 0,
+     "i": 1,
+     "esp": [
+      "Hogar en Maipú"
+     ]
+    },
+    {
+     "a": "Habilitación de cama de cultivo grande (3 m × 1,2 m)",
+     "o": 0,
+     "p": 0,
+     "i": 1,
+     "esp": [
+      "Hogar en Maipú"
+     ]
+    },
+    {
+     "a": "Habilitación de cama de cultivo pequeña (97 cm × 40 cm)",
+     "o": 0,
+     "p": 0,
+     "i": 1,
+     "esp": [
+      "Hogar en Maipú"
+     ]
+    },
+    {
+     "a": "Limpieza de microplásticos en la zona de cultivo (mulch de una intervención anterior)",
+     "o": 0,
+     "p": 0,
+     "i": 1,
+     "esp": [
+      "Hogar en Maipú"
+     ]
+    },
+    {
      "a": "Macetas de cultivo en geotextil",
      "o": 0,
      "p": 0,
      "i": 1,
      "esp": [
       "Hogar en Algarrobo"
+     ]
+    },
+    {
+     "a": "Trasplante de flores a las camas de cultivo",
+     "o": 0,
+     "p": 0,
+     "i": 1,
+     "esp": [
+      "Hogar en Maipú"
      ]
     },
     {
@@ -1140,13 +1254,6 @@ window.REPORTE = {
      "esp": []
     },
     {
-     "a": "Mantención del patio ordenado",
-     "o": 2,
-     "p": 2,
-     "i": 0,
-     "esp": []
-    },
-    {
      "a": "Creación de suelo vivo en macetas",
      "o": 1,
      "p": 2,
@@ -1231,6 +1338,13 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "Hortalizas en macetas y áreas con flores",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "Micro humedales artificiales",
      "o": 0,
      "p": 1,
@@ -1239,6 +1353,13 @@ window.REPORTE = {
     },
     {
      "a": "Núcleo de bosque Miyawaki",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
+     "a": "Plantas que den sombra",
      "o": 0,
      "p": 1,
      "i": 0,
@@ -1259,7 +1380,35 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "{'peso': 1, 'accion': 'Espacio habilitado para cultivar girasoles', 'descripcion': ''}",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
+     "a": "{'peso': 1, 'accion': 'Habilitación de cama de cultivo pequeña (97 cm × 40 cm)', 'descripcion': ''}",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "{'peso': 1, 'accion': 'Hacer Infografías y Letreros', 'descripcion': 'Muestra gráficamente información clave para sostener procesos y orientar'}",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
+     "a": "{'peso': 1, 'accion': 'Organizar una zona del jardín con las plantas', 'descripcion': ''}",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
+     "a": "{'peso': 1, 'accion': 'Trasplante de flores a las camas de cultivo', 'descripcion': ''}",
      "o": 0,
      "p": 1,
      "i": 0,
@@ -1273,7 +1422,21 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "{'peso': 2, 'accion': 'Habilitación de cama de cultivo grande (3 m × 1,2 m)', 'descripcion': ''}",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "{'peso': 2, 'accion': 'Huerta', 'descripcion': 'Espacio dedicado al cultivo de alimientos'}",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
+     "a": "{'peso': 2, 'accion': 'Limpieza de microplásticos en la zona de cultivo (mulch de una intervención anterior)', 'descripcion': ''}",
      "o": 0,
      "p": 1,
      "i": 0,
@@ -1288,6 +1451,13 @@ window.REPORTE = {
     },
     {
      "a": "Bolas de semillas (nendo dango)",
+     "o": 1,
+     "p": 0,
+     "i": 0,
+     "esp": []
+    },
+    {
+     "a": "Compost propio",
      "o": 1,
      "p": 0,
      "i": 0,
@@ -1315,6 +1485,13 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "Flores en todos los bordes del patio y alcachofas",
+     "o": 1,
+     "p": 0,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "Huertos en centros culturales",
      "o": 1,
      "p": 0,
@@ -1329,6 +1506,13 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "Intercambio de plantas entre vecinos",
+     "o": 1,
+     "p": 0,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "Reparar fugas de agua",
      "o": 1,
      "p": 0,
@@ -1336,7 +1520,21 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "Reproducción de especies vegetales",
+     "o": 1,
+     "p": 0,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "Restauración de pequeños espacios degradados",
+     "o": 1,
+     "p": 0,
+     "i": 0,
+     "esp": []
+    },
+    {
+     "a": "Segunda zona de compostaje en otro lugar de la casa",
      "o": 1,
      "p": 0,
      "i": 0,
@@ -1355,6 +1553,20 @@ window.REPORTE = {
      "p": 0,
      "i": 0,
      "esp": []
+    },
+    {
+     "a": "Vivero y almácigos",
+     "o": 1,
+     "p": 0,
+     "i": 0,
+     "esp": []
+    },
+    {
+     "a": "Zona de huerta en el fondo del patio",
+     "o": 1,
+     "p": 0,
+     "i": 0,
+     "esp": []
     }
    ]
   },
@@ -1362,17 +1574,17 @@ window.REPORTE = {
    "i": 1,
    "nombre": "Ambientes Construidos",
    "subtitulo": "diseño solar pasivo, materiales de construcción naturales, manejo del agua y reciclaje de desechos, y construcción resiliente",
-   "ini": 2.35,
-   "act": 3.06,
-   "pot": 5.29,
-   "acc_impl": 6,
-   "espacios_total": 17,
+   "ini": 2.11,
+   "act": 2.71,
+   "pot": 4.84,
+   "acc_impl": 7,
+   "espacios_total": 19,
    "espacios_obs": 11,
-   "espacios_pot": 16,
-   "espacios_impl": 4,
+   "espacios_pot": 17,
+   "espacios_impl": 5,
    "acciones_obs": 44,
-   "acciones_pot": 65,
-   "acciones_impl": 6,
+   "acciones_pot": 66,
+   "acciones_impl": 7,
    "top_obs": [
     {
      "accion": "Reutilización de contenedores",
@@ -1415,11 +1627,15 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Construcción con materiales reciclados",
+     "accion": "Mejora de la puerta que separa la zona del gas de los artículos (orden del espacio)",
      "n": 1
     },
     {
      "accion": "Escaleras y senderos con materiales reutilizados",
+     "n": 1
+    },
+    {
+     "accion": "Construcción con materiales reciclados",
      "n": 1
     }
    ],
@@ -1441,6 +1657,12 @@ window.REPORTE = {
      "comuna": "Providencia",
      "accion": "Muros verdes",
      "publico": true
+    },
+    {
+     "espacio": "Hogar en Maipú",
+     "comuna": "Maipú",
+     "accion": "Mejora de la puerta que separa la zona del gas de los artículos (orden del espacio)",
+     "publico": false
     },
     {
      "espacio": "Hogar en Providencia",
@@ -1506,6 +1728,15 @@ window.REPORTE = {
      "i": 1,
      "esp": [
       "Hogar en San Miguel"
+     ]
+    },
+    {
+     "a": "Mejora de la puerta que separa la zona del gas de los artículos (orden del espacio)",
+     "o": 0,
+     "p": 0,
+     "i": 1,
+     "esp": [
+      "Hogar en Maipú"
      ]
     },
     {
@@ -1670,6 +1901,13 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "{'peso': 1, 'accion': 'Mejora de la puerta que separa la zona del gas de los artículos (orden del espacio)', 'descripcion': ''}",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "Ventilación cruzada en viviendas",
      "o": 3,
      "p": 0,
@@ -1689,24 +1927,24 @@ window.REPORTE = {
    "i": 2,
    "nombre": "Herramientas y Tecnología",
    "subtitulo": "reutilización y reciclaje creativo, herramientas manuales, bicicletas, cocinas eficientes, biochar y energías renovables a pequeña escala",
-   "ini": 2.47,
-   "act": 2.85,
-   "pot": 6.12,
-   "acc_impl": 7,
-   "espacios_total": 17,
-   "espacios_obs": 11,
-   "espacios_pot": 14,
-   "espacios_impl": 4,
-   "acciones_obs": 51,
-   "acciones_pot": 89,
-   "acciones_impl": 7,
+   "ini": 2.32,
+   "act": 2.76,
+   "pot": 5.68,
+   "acc_impl": 8,
+   "espacios_total": 19,
+   "espacios_obs": 12,
+   "espacios_pot": 15,
+   "espacios_impl": 5,
+   "acciones_obs": 53,
+   "acciones_pot": 90,
+   "acciones_impl": 8,
    "top_obs": [
     {
-     "accion": "Apagar luces cuando no se usan",
-     "n": 8
+     "accion": "Reciclaje",
+     "n": 9
     },
     {
-     "accion": "Reciclaje",
+     "accion": "Apagar luces cuando no se usan",
      "n": 8
     },
     {
@@ -1716,11 +1954,11 @@ window.REPORTE = {
    ],
    "top_pot": [
     {
-     "accion": "Deshidratación solar",
+     "accion": "Paneles solares domésticos",
      "n": 10
     },
     {
-     "accion": "Paneles solares domésticos",
+     "accion": "Deshidratación solar",
      "n": 10
     },
     {
@@ -1734,11 +1972,19 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Paneles solares domésticos",
+     "accion": "Mejora de la zona de reciclaje",
      "n": 1
     },
     {
      "accion": "Aerogenerador eólico doméstico",
+     "n": 1
+    },
+    {
+     "accion": "Paneles solares domésticos",
+     "n": 1
+    },
+    {
+     "accion": "Deshidratación solar",
      "n": 1
     },
     {
@@ -1747,10 +1993,6 @@ window.REPORTE = {
     },
     {
      "accion": "Reciclaje",
-     "n": 1
-    },
-    {
-     "accion": "Deshidratación solar",
      "n": 1
     },
     {
@@ -1764,6 +2006,12 @@ window.REPORTE = {
      "comuna": "Talagante",
      "accion": "Página web del espacio",
      "publico": true
+    },
+    {
+     "espacio": "Hogar en Maipú",
+     "comuna": "Maipú",
+     "accion": "Mejora de la zona de reciclaje",
+     "publico": false
     },
     {
      "espacio": "Hogar en Providencia",
@@ -1832,7 +2080,7 @@ window.REPORTE = {
     },
     {
      "a": "Reciclaje",
-     "o": 8,
+     "o": 9,
      "p": 3,
      "i": 1,
      "esp": [
@@ -1855,6 +2103,15 @@ window.REPORTE = {
      "i": 1,
      "esp": [
       "Hogar en Providencia"
+     ]
+    },
+    {
+     "a": "Mejora de la zona de reciclaje",
+     "o": 0,
+     "p": 0,
+     "i": 1,
+     "esp": [
+      "Hogar en Maipú"
      ]
     },
     {
@@ -2000,6 +2257,13 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "{'peso': 1, 'accion': 'Mejora de la zona de reciclaje', 'descripcion': ''}",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "Biofiltros de aguas grises",
      "o": 1,
      "p": 0,
@@ -2008,6 +2272,13 @@ window.REPORTE = {
     },
     {
      "a": "Hornos de barro urbanos",
+     "o": 1,
+     "p": 0,
+     "i": 0,
+     "esp": []
+    },
+    {
+     "a": "Reciclaje con el camión de reciclado de la municipalidad de Maipú",
      "o": 1,
      "p": 0,
      "i": 0,
@@ -2033,17 +2304,17 @@ window.REPORTE = {
    "i": 3,
    "nombre": "Educación y Cultura",
    "subtitulo": "educación alternativa, artes y música participativa, ecología social, investigación activa y cultura de la transición",
-   "ini": 2.35,
-   "act": 2.81,
-   "pot": 6.59,
-   "acc_impl": 7,
-   "espacios_total": 17,
-   "espacios_obs": 12,
+   "ini": 2.21,
+   "act": 2.65,
+   "pot": 6.0,
+   "acc_impl": 8,
+   "espacios_total": 19,
+   "espacios_obs": 13,
    "espacios_pot": 12,
-   "espacios_impl": 3,
-   "acciones_obs": 45,
-   "acciones_pot": 129,
-   "acciones_impl": 7,
+   "espacios_impl": 4,
+   "acciones_obs": 46,
+   "acciones_pot": 130,
+   "acciones_impl": 8,
    "top_obs": [
     {
      "accion": "Aprendizaje basado en huertos",
@@ -2054,7 +2325,7 @@ window.REPORTE = {
      "n": 3
     },
     {
-     "accion": "Arte con materiales reciclados",
+     "accion": "Intercambio de plantas",
      "n": 3
     }
    ],
@@ -2082,15 +2353,19 @@ window.REPORTE = {
      "n": 1
     },
     {
+     "accion": "Intercambio de plantas con la Red de Agroecología",
+     "n": 1
+    },
+    {
+     "accion": "Material educativo e infografías",
+     "n": 1
+    },
+    {
      "accion": "Taller de cultura regenerativa",
      "n": 1
     },
     {
      "accion": "Capacitación comunitaria en manejo de huerta, compostera y plantas medicinales",
-     "n": 1
-    },
-    {
-     "accion": "Material educativo e infografías",
      "n": 1
     },
     {
@@ -2109,6 +2384,12 @@ window.REPORTE = {
      "espacio": "Hogar en San Miguel",
      "comuna": "San Miguel",
      "accion": "Talleres de huertos urbanos",
+     "publico": false
+    },
+    {
+     "espacio": "Hogar en La Reina",
+     "comuna": "La Reina",
+     "accion": "Intercambio de plantas con la Red de Agroecología",
      "publico": false
     },
     {
@@ -2190,6 +2471,15 @@ window.REPORTE = {
      ]
     },
     {
+     "a": "Intercambio de plantas con la Red de Agroecología",
+     "o": 0,
+     "p": 0,
+     "i": 1,
+     "esp": [
+      "Hogar en La Reina"
+     ]
+    },
+    {
      "a": "germinar semillas para su cultivo",
      "o": 0,
      "p": 0,
@@ -2207,7 +2497,7 @@ window.REPORTE = {
     },
     {
      "a": "Practicar agroecología",
-     "o": 1,
+     "o": 2,
      "p": 8,
      "i": 0,
      "esp": []
@@ -2388,6 +2678,13 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "{'peso': 1, 'accion': 'Intercambio de plantas con la Red de Agroecología', 'descripcion': ''}",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "Bordado, Telas, Alfombras",
      "o": 1,
      "p": 0,
@@ -2435,28 +2732,28 @@ window.REPORTE = {
    "i": 4,
    "nombre": "Bienestar Físico y Espiritual",
    "subtitulo": "medicina complementaria e integral, yoga, tai chi y otras disciplinas del cuerpo, la mente y el espíritu",
-   "ini": 2.0,
-   "act": 2.03,
-   "pot": 5.29,
+   "ini": 2.11,
+   "act": 2.13,
+   "pot": 5.05,
    "acc_impl": 1,
-   "espacios_total": 17,
-   "espacios_obs": 10,
+   "espacios_total": 19,
+   "espacios_obs": 12,
    "espacios_pot": 12,
    "espacios_impl": 1,
-   "acciones_obs": 34,
+   "acciones_obs": 38,
    "acciones_pot": 88,
    "acciones_impl": 1,
    "top_obs": [
+    {
+     "accion": "Alimentación basada en plantas",
+     "n": 4
+    },
     {
      "accion": "Grupos de apoyo comunitario",
      "n": 3
     },
     {
-     "accion": "Alimentación basada en plantas",
-     "n": 3
-    },
-    {
-     "accion": "Cultivo de plantas medicinales",
+     "accion": "Deporte",
      "n": 3
     }
    ],
@@ -2470,7 +2767,7 @@ window.REPORTE = {
      "n": 9
     },
     {
-     "accion": "Meditación en huertos",
+     "accion": "Cultivo de plantas medicinales",
      "n": 8
     }
    ],
@@ -2555,14 +2852,14 @@ window.REPORTE = {
      "esp": []
     },
     {
-     "a": "Espacios de cuidado colectivo",
-     "o": 1,
+     "a": "Redes de cuidado mutuo",
+     "o": 2,
      "p": 4,
      "i": 0,
      "esp": []
     },
     {
-     "a": "Redes de cuidado mutuo",
+     "a": "Espacios de cuidado colectivo",
      "o": 1,
      "p": 4,
      "i": 0,
@@ -2577,7 +2874,7 @@ window.REPORTE = {
     },
     {
      "a": "Deporte",
-     "o": 2,
+     "o": 3,
      "p": 3,
      "i": 0,
      "esp": []
@@ -2591,7 +2888,7 @@ window.REPORTE = {
     },
     {
      "a": "Alimentación basada en plantas",
-     "o": 3,
+     "o": 4,
      "p": 2,
      "i": 0,
      "esp": []
@@ -2653,6 +2950,13 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "Una persona no come carne y la otra come poca carne",
+     "o": 1,
+     "p": 0,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "patin en el parque ohiggins",
      "o": 1,
      "p": 0,
@@ -2665,15 +2969,15 @@ window.REPORTE = {
    "i": 5,
    "nombre": "Economía y Finanzas",
    "subtitulo": "mercados locales de agricultores, agricultura sostenida por la comunidad, comercio justo y redes de trabajo voluntario en granjas orgánicas",
-   "ini": 2.35,
-   "act": 2.45,
-   "pot": 5.53,
+   "ini": 2.21,
+   "act": 2.3,
+   "pot": 5.05,
    "acc_impl": 3,
-   "espacios_total": 17,
-   "espacios_obs": 10,
+   "espacios_total": 19,
+   "espacios_obs": 11,
    "espacios_pot": 13,
    "espacios_impl": 2,
-   "acciones_obs": 41,
+   "acciones_obs": 42,
    "acciones_pot": 86,
    "acciones_impl": 3,
    "top_obs": [
@@ -2682,11 +2986,11 @@ window.REPORTE = {
      "n": 7
     },
     {
-     "accion": "Reparación de objetos",
+     "accion": "Evitar plásticos de un solo uso",
      "n": 4
     },
     {
-     "accion": "Evitar plásticos de un solo uso",
+     "accion": "Reparación de objetos",
      "n": 4
     }
    ],
@@ -2706,11 +3010,11 @@ window.REPORTE = {
    ],
    "impl": [
     {
-     "accion": "Compras colectivas de alimentos",
+     "accion": "Producción de alimentos locales",
      "n": 1
     },
     {
-     "accion": "Producción de alimentos locales",
+     "accion": "Compras colectivas de alimentos",
      "n": 1
     }
    ],
@@ -2921,6 +3225,13 @@ window.REPORTE = {
      "p": 1,
      "i": 0,
      "esp": []
+    },
+    {
+     "a": "Compran en la feria",
+     "o": 1,
+     "p": 0,
+     "i": 0,
+     "esp": []
     }
    ]
   },
@@ -2928,28 +3239,28 @@ window.REPORTE = {
    "i": 6,
    "nombre": "Tenencia de la Tierra y Gobierno Comunitario",
    "subtitulo": "cooperativas, toma de decisiones por consenso, compartir viviendas, ecoaldeas y derechos de uso tradicionales",
-   "ini": 1.41,
-   "act": 1.56,
-   "pot": 5.06,
+   "ini": 1.58,
+   "act": 1.71,
+   "pot": 4.84,
    "acc_impl": 2,
-   "espacios_total": 17,
-   "espacios_obs": 8,
+   "espacios_total": 19,
+   "espacios_obs": 10,
    "espacios_pot": 13,
    "espacios_impl": 2,
-   "acciones_obs": 24,
+   "acciones_obs": 29,
    "acciones_pot": 72,
    "acciones_impl": 2,
    "top_obs": [
     {
      "accion": "Conectar con vecinos",
-     "n": 6
-    },
-    {
-     "accion": "Acuerdos de uso y subdivisión del terreno compartido",
-     "n": 2
+     "n": 8
     },
     {
      "accion": "Participar en organizaciones locales",
+     "n": 3
+    },
+    {
+     "accion": "Acuerdos de uso y subdivisión del terreno compartido",
      "n": 2
     }
    ],
@@ -2994,7 +3305,7 @@ window.REPORTE = {
    "acciones": [
     {
      "a": "Redes de agroecología urbana",
-     "o": 1,
+     "o": 2,
      "p": 10,
      "i": 1,
      "esp": [
@@ -3033,14 +3344,14 @@ window.REPORTE = {
     },
     {
      "a": "Conectar con vecinos",
-     "o": 6,
+     "o": 8,
      "p": 5,
      "i": 0,
      "esp": []
     },
     {
      "a": "Participar en organizaciones locales",
-     "o": 2,
+     "o": 3,
      "p": 5,
      "i": 0,
      "esp": []
@@ -3151,6 +3462,13 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "Intercambio de compost y guano con el vecino",
+     "o": 1,
+     "p": 0,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "Participación en planificación urbana",
      "o": 1,
      "p": 0,
@@ -3161,10 +3479,10 @@ window.REPORTE = {
   }
  ],
  "flor": {
-  "n": 17,
+  "n": 19,
   "erp": 2.3,
   "aimp": 2.8,
-  "hrp": 6.1
+  "hrp": 5.7
  },
  "lista_espacios": [
   {
@@ -3197,11 +3515,31 @@ window.REPORTE = {
    "lon": -70.57,
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
-   "implementa": false,
+   "implementa": true,
    "personas": 3,
-   "cultivo_nuevo_m2": 0.0,
+   "cultivo_nuevo_m2": 2.19,
    "cultivo_base_m2": 0.0,
-   "acciones": 0,
+   "acciones": 3,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
+  {
+   "nombre": "Hogar en La Reina",
+   "publico": false,
+   "comuna": "La Reina",
+   "region": "Región Metropolitana",
+   "tipo": "Casa con patio/jardín",
+   "lat": -33.44,
+   "lon": -70.57,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": true,
+   "personas": 5,
+   "cultivo_nuevo_m2": 2.4,
+   "cultivo_base_m2": 0.0,
+   "acciones": 4,
    "compost_l": 0.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
@@ -3362,6 +3700,26 @@ window.REPORTE = {
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
    "acciones": 0,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
+  {
+   "nombre": "Hogar en Maipú",
+   "publico": false,
+   "comuna": "Maipú",
+   "region": "Región Metropolitana",
+   "tipo": "Casa con patio/jardín",
+   "lat": -33.53,
+   "lon": -70.76,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": true,
+   "personas": 3,
+   "cultivo_nuevo_m2": 3.99,
+   "cultivo_base_m2": 5.0,
+   "acciones": 7,
    "compost_l": 0.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
