@@ -10,6 +10,11 @@
   var grid = document.getElementById('gGrid');
   if (!grid) return;
 
+  // Idioma y textos traducidos (js/impacto-i18n.<idioma>.js). En español no hay diccionario y todo queda igual.
+  var LG = window.LIVLIN_LANG || 'es', D = window.I18N_IMPACTO || {};
+  function t(s) { return D[s] !== undefined ? D[s] : s; }
+  function tf(s) { var a = Array.prototype.slice.call(arguments, 1); return t(s).replace(/\{(\d+)\}/g, function (m, i) { return a[+i]; }); }
+
   // Proyectos con ficha propia (bitácora) que no están en casos.js
   casos.push({
     id: 'cecosf', name: 'Huerta comunitaria CECOSF Villa Olímpica', location: 'Ñuñoa',
@@ -27,13 +32,13 @@
     'indag-regenerativa': 'digital', 'mapeo-cuencas': 'digital', 'agentes-en-red': 'digital'
   };
   var TIPOS = [
-    ['todos', 'Todos'], ['hogar', 'Hogares'], ['org', 'Organizaciones y negocios'],
-    ['comunidad', 'Comunidades y educación'], ['internacional', 'Internacional'], ['digital', 'Plataformas y herramientas']
+    ['todos', t('Todos')], ['hogar', t('Hogares')], ['org', t('Organizaciones y negocios')],
+    ['comunidad', t('Comunidades y educación')], ['internacional', t('Internacional')], ['digital', t('Plataformas y herramientas')]
   ];
   var TIPO_NOMBRE = {}; TIPOS.forEach(function (t) { TIPO_NOMBRE[t[0]] = t[1]; });
   var SERVICIOS = [
-    ['todos', 'Todos los servicios'], ['diseno', 'Diseño regenerativo'], ['huerto', 'Huerta agroecológica urbana'],
-    ['educacion', 'Educación ambiental'], ['mel', 'Monitoreo, evaluación y aprendizaje (MEL)'], ['digital', 'Soluciones digitales']
+    ['todos', t('Todos los servicios')], ['diseno', t('Diseño regenerativo')], ['huerto', t('Huerta agroecológica urbana')],
+    ['educacion', t('Educación ambiental')], ['mel', t('Monitoreo, evaluación y aprendizaje (MEL)')], ['digital', t('Soluciones digitales')]
   ];
   var ORDEN = ['cecosf', 'aucca', 'rendebu', 'javiera_francis', 'lavaseco', 'nova', 'escuela', 'andrea_felipe',
     'sylvia_ricardo', 'cecilia_isidora', 'china', 'sociedadmedica', 'indag-regenerativa', 'mapeo-cuencas', 'agentes-en-red'];
@@ -67,14 +72,14 @@
       "data-images='" + JSON.stringify(imgs) + "'";
     var media = '<div class="proj-card-media"><img loading="lazy" src="' + esc(imgs[0]) + '" alt="' + esc(c.name) + '">' +
       '<span class="gt-badge">' + esc(TIPO_NOMBRE[c.tipo]) + '</span>' +
-      (c.video ? '<span class="proj-card-play" aria-hidden="true">▶ Video</span>' : '') + '</div>';
+      (c.video ? '<span class="proj-card-play" aria-hidden="true">' + esc(t('▶ Video')) + '</span>' : '') + '</div>';
     var body = '<div class="proj-card-body"><span class="proj-card-loc">' + esc(c.location) + '</span>' +
       '<h3 class="proj-card-title">' + esc(c.name) + '</h3>' +
       '<p class="proj-card-intro">' + esc(primeraFrase(c.desc)) + '</p>' +
       '<span class="gt-serv">' + esc(c.service) + '</span>' +
-      '<span class="proj-card-more">' + (c.href ? 'Ver bitácora del proyecto →' : 'Ver proyecto completo →') + '</span></div>';
+      '<span class="proj-card-more">' + esc(c.href ? t('Ver bitácora del proyecto →') : t('Ver proyecto completo →')) + '</span></div>';
     if (c.href) return '<a class="proj-card" href="' + esc(c.href) + '">' + media + body + '</a>';
-    return '<article class="proj-card caso-clickable" tabindex="0" role="button" aria-label="Ver proyecto ' + esc(c.name) + '" ' + attrs + '>' + media + body + '</article>';
+    return '<article class="proj-card caso-clickable" tabindex="0" role="button" aria-label="' + esc(t('Ver proyecto')) + ' ' + esc(c.name) + '" ' + attrs + '>' + media + body + '</article>';
   }
 
   function contar(tipo) {
@@ -93,13 +98,13 @@
     var vis = lista.slice(0, st.mostrar);
     grid.innerHTML = vis.map(tarjeta).join('');
     document.getElementById('gCount').textContent = lista.length
-      ? 'Mostrando ' + vis.length + ' de ' + lista.length + ' trabajo' + (lista.length > 1 ? 's' : '')
+      ? tf(lista.length > 1 ? 'Mostrando {0} de {1} trabajos' : 'Mostrando {0} de {1} trabajo', vis.length, lista.length)
       : '';
     document.getElementById('gVacio').hidden = lista.length > 0;
     var mas = document.getElementById('gMore');
     var resto = lista.length - vis.length;
     mas.hidden = resto <= 0;
-    mas.textContent = 'Ver más trabajos (' + resto + ' más)';
+    mas.textContent = tf('Ver más trabajos ({0} más)', resto);
     document.getElementById('gClear').hidden = (st.tipo === 'todos' && st.serv === 'todos' && !st.q);
     pintarChips();
     grid.querySelectorAll('.proj-card[role="button"]').forEach(function (card) {
@@ -125,8 +130,32 @@
   // Resumen de la cabecera con datos del reporte (si están cargados)
   var R = window.REPORTE, lead = document.getElementById('gLead');
   if (lead && R) {
-    lead.textContent = R.espacios + ' espacios acompañados en el primer año. Aquí puedes explorar ' + casos.length +
-      ' trabajos con ficha pública: filtra por tipo de espacio o por servicio, o busca por nombre o comuna. Por privacidad, los hogares se muestran sin nombre y solo con la comuna.';
+    lead.textContent = tf('{0} espacios acompañados en el primer año. Aquí puedes explorar {1} trabajos con ficha pública: filtra por tipo de espacio o por servicio, o busca por nombre o comuna. Por privacidad, los hogares se muestran sin nombre y solo con la comuna.', R.espacios, casos.length);
   }
-  pintar();
+
+  // En otros idiomas, primero se cargan las traducciones de cada trabajo (locales/casos.<idioma>.json) y luego se dibuja la lista
+  function traducir(data) {
+    if (!data) return;
+    casos.forEach(function (c) {
+      var x = data[c.id];
+      if (!x) return;
+      if (x.name) c.name = x.name;
+      if (x.location) c.location = x.location;
+      if (x.service) c.service = x.service;
+      if (x.desc) c.desc = x.desc;
+    });
+  }
+  if (LG !== 'es') {
+    fetch('/locales/casos.' + LG + '.json')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(traducir)
+      .catch(function () {})
+      .then(function () {
+        // lo que no tenga traducción propia (p. ej. nombres genéricos de hogares) se busca en el diccionario del reporte
+        casos.forEach(function (c) { c.name = t(c.name); c.location = t(c.location); c.service = t(c.service); c.desc = t(c.desc); });
+        pintar();
+      });
+  } else {
+    pintar();
+  }
 })();

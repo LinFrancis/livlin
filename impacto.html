@@ -444,12 +444,21 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 
 </style>
   <link rel="canonical" href="https://www.livlin.cl/impacto.html">
+  <link rel="alternate" hreflang="es" href="https://www.livlin.cl/impacto.html">
+  <link rel="alternate" hreflang="en" href="https://www.livlin.cl/en/impacto.html">
+  <link rel="alternate" hreflang="da" href="https://www.livlin.cl/da/impacto.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://www.livlin.cl/zh/impacto.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.livlin.cl/impacto.html">
   <meta property="og:url" content="https://www.livlin.cl/impacto.html">
   <meta property="og:locale" content="es_CL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="da_DK">
+  <meta property="og:locale:alternate" content="zh_CN">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.livlin.cl/images/og/og-impacto.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <script>window.LIVLIN_LANG="es";</script>
 </head>
 <body>
 
@@ -460,6 +469,10 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
         <img src="/images/ui/logo_livlin_with_text.webp" alt="LivLin">
       </span>
       <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+      <div class="nav-lang" data-lang-switch>
+          <button class="nav-lang-btn" aria-haspopup="listbox" aria-expanded="false">🌐 ES</button>
+          <ul class="nav-lang-dropdown" role="listbox"><li><a href="/impacto.html" hreflang="es" lang="es" aria-current="true" data-lang="es">ES — Español</a></li><li><a href="/en/impacto.html" hreflang="en" lang="en" data-lang="en">EN — English</a></li><li><a href="/da/impacto.html" hreflang="da" lang="da" data-lang="da">DA — Dansk</a></li><li><a href="/zh/impacto.html" hreflang="zh-Hans" lang="zh-Hans" data-lang="zh-CN">中文 — 简体中文</a></li></ul>
+        </div>
       <ul class="nav-links" id="primary-nav">
         <li><a href="/index.html">Inicio</a></li>
         <li class="nav-item-dropdown">
@@ -858,16 +871,23 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
     <script src="/js/script.js?v=7"></script>
   <script src="/js/impacto-datos.js?v=8"></script>
   <script src="/js/casos.js"></script>
-  <script src="/js/gestor-trabajos.js?v=1"></script>
+  <script src="/js/gestor-trabajos.js?v=3"></script>
   <script src="/js/impacto-geo.js?v=1"></script>
   <script>
 const R=window.REPORTE, G=window.GEO;
 const $=id=>document.getElementById(id);
-const nf=(v,d=0)=>(+v).toLocaleString('es-CL',{minimumFractionDigits:d,maximumFractionDigits:d});
+// Idioma de la página (es, en, da, zh-CN) y textos traducidos (js/impacto-i18n.<idioma>.js). En español no hay diccionario: todo queda igual.
+const LG=window.LIVLIN_LANG||'es', D=window.I18N_IMPACTO||{};
+const LOC={es:'es-CL',en:'en-US',da:'da-DK','zh-CN':'zh-CN'}[LG]||'es-CL';
+// t(): texto exacto; si no está, un patrón (para textos con números que arma la plataforma); si no, el original en español
+const t=s=>{if(s==null)return s;if(D[s]!==undefined)return D[s];for(const [re,to] of (D.__p||[])){const r=new RegExp(re);if(r.test(s))return s.replace(r,to)}return s};
+const tf=(s,...a)=>t(s).replace(/\{(\d+)\}/g,(m,i)=>a[+i]);
+const nf=(v,d=0)=>(+v).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});
 const MES=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
 const MESL=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
-const fechaL=iso=>{const [y,m,d]=iso.split('-');return `${+d} de ${MESL[+m-1]} de ${y}`};
-const fechaC=iso=>{const [y,m,d]=iso.split('-');return `${+d} ${MES[+m-1].toLowerCase()} ${y}`};
+const fechaIntl=(iso,mes)=>{const [y,m,d]=iso.split('-');return new Date(Date.UTC(+y,+m-1,+d)).toLocaleDateString(LOC,{day:'numeric',month:mes,year:'numeric',timeZone:'UTC'})};
+const fechaL=iso=>{if(LG!=='es')return fechaIntl(iso,'long');const [y,m,d]=iso.split('-');return `${+d} de ${MESL[+m-1]} de ${y}`};
+const fechaC=iso=>{if(LG!=='es')return fechaIntl(iso,'short');const [y,m,d]=iso.split('-');return `${+d} ${MES[+m-1].toLowerCase()} ${y}`};
 
 R.espacio={};R.lista_espacios.forEach(e=>R.espacio[e.nombre]=e);
 R.linea={};R.lineas.forEach(l=>R.linea[l.key]=l);
@@ -875,40 +895,40 @@ R.lugar=R.talleres_por_lugar;
 
 // ---- Portada
 const per=R.periodo;
-$('h-periodo').textContent=`${per.nombre} · ${fechaL(per.inicio)} al ${fechaL(per.aniversario)}`;
+$('h-periodo').textContent=`${t(per.nombre)} · ${fechaL(per.inicio)} ${t('al')} ${fechaL(per.aniversario)}`;
 $('h-corte').textContent=fechaL(per.corte);
 const DC=R.doble_conteo;
 window.__DC=DC;
-$('h-ajuste').textContent=`Las personas impactadas están ajustadas por doble conteo (−${DC.pct} %): ${nf(R.personas_espacios_bruto)} personas registradas en diagnóstico y diseño equivalen a ${nf(R.personas_espacios)}.`;
+$('h-ajuste').textContent=tf('Las personas impactadas están ajustadas por doble conteo (−{0} %): {1} personas registradas en diagnóstico y diseño equivalen a {2}.',DC.pct,nf(R.personas_espacios_bruto),nf(R.personas_espacios));
 
 $('h-kpis').innerHTML=[
- [R.espacios,0,'Proyectos acompañados',`${R.hogares} hogares y ${R.organizaciones} organizaciones`],
- [R.personas_espacios,0,'Personas impactadas · diagnóstico y diseño',`Quienes habitan los espacios que diagnosticamos y diseñamos · ajustado por doble conteo (−${R.doble_conteo.pct} %)`],
- [R.personas_impl,0,'Personas impactadas · implementación',`Quienes ya viven espacios implementados (${R.pct_mujeres_impl}% mujeres) · ajustado por doble conteo`],
- [R.cultivo.nuevo_m2,1,'m² de cultivo agroecológico urbano implementados','Camas de cultivo construidas por LivLin']
+ [R.espacios,0,t('Proyectos acompañados'),tf('{0} hogares y {1} organizaciones',R.hogares,R.organizaciones)],
+ [R.personas_espacios,0,t('Personas impactadas · diagnóstico y diseño'),tf('Quienes habitan los espacios que diagnosticamos y diseñamos · ajustado por doble conteo (−{0} %)',R.doble_conteo.pct)],
+ [R.personas_impl,0,t('Personas impactadas · implementación'),tf('Quienes ya viven espacios implementados ({0}% mujeres) · ajustado por doble conteo',R.pct_mujeres_impl)],
+ [R.cultivo.nuevo_m2,1,t('m² de cultivo agroecológico urbano implementados'),t('Camas de cultivo construidas por LivLin')]
 ].map(([v,d,t,i])=>`<div class="hk"><b data-n="${v}" data-d="${d}">0</b><span>${t}</span><i>${i}</i></div>`).join('');
 
-$('n-ajuste').innerHTML=`<b>Metodología.</b> ${DC.texto} En el primer año se descuentan ${nf(DC.descuento)} personas (${nf(R.personas_bruto)} registradas → ${nf(R.personas)} contando espacios, asesorías y talleres).`;
+$('n-ajuste').innerHTML=`<b>${t('Metodología.')}</b> ${t(DC.texto)} ${tf('En el primer año se descuentan {0} personas ({1} registradas → {2} contando espacios, asesorías y talleres).',nf(DC.descuento),nf(R.personas_bruto),nf(R.personas))}`;
 
 // ---- Números
 const NUM=[
- [R.espacios_impl,0,'Espacios con implementación',`Pasaron del diseño a la tierra: ${R.espacios_impl} de ${R.visitas_diag} visitas diagnósticas (${Math.round(R.espacios_impl/R.visitas_diag*100)}%).`],
- [R.acciones,0,'Acciones regenerativas implementadas','Camas de cultivo, compostaje, captación de agua, árboles, rutas y más.'],
- [R.orientaciones,0,'Asesorías gratuitas online',`El primer paso: una conversación de unos 20 minutos para entender tu visión y tu contexto. El ${R.pct_mujeres_orient}% de quienes llegaron son mujeres.`],
- [R.talleres,0,'Talleres dictados',`${R.asistentes} asistentes en ${Object.keys(R.lugar).length} lugares.`],
- [R.plataformas_total,0,'Plataformas y sitios web',`${R.plataformas} plataformas y ${R.sitios} sitios web a medida para organizaciones.`],
- [R.sistemas.compost_l,0,'Litros de capacidad de compostaje',`${R.sistemas.compost_obras} obras de compostaje en distintos espacios.`],
+ [R.espacios_impl,0,t('Espacios con implementación'),tf('Pasaron del diseño a la tierra: {0} de {1} visitas diagnósticas ({2}%).',R.espacios_impl,R.visitas_diag,Math.round(R.espacios_impl/R.visitas_diag*100))],
+ [R.acciones,0,t('Acciones regenerativas implementadas'),t('Camas de cultivo, compostaje, captación de agua, árboles, rutas y más.')],
+ [R.orientaciones,0,t('Asesorías gratuitas online'),tf('El primer paso: una conversación de unos 20 minutos para entender tu visión y tu contexto. El {0}% de quienes llegaron son mujeres.',R.pct_mujeres_orient)],
+ [R.talleres,0,t('Talleres dictados'),tf('{0} asistentes en {1} lugares.',R.asistentes,Object.keys(R.lugar).length)],
+ [R.plataformas_total,0,t('Plataformas y sitios web'),tf('{0} plataformas y {1} sitios web a medida para organizaciones.',R.plataformas,R.sitios)],
+ [R.sistemas.compost_l,0,t('Litros de capacidad de compostaje'),tf('{0} obras de compostaje en distintos espacios.',R.sistemas.compost_obras)],
 ];
 $('grid-n').innerHTML=NUM.map(([v,d,t,i])=>`<div class="n"><b data-n="${v}" data-d="${d}">0</b><span>${t}</span><i>${i}</i></div>`).join('');
 
 // ---- Líneas de acción
-$('svc').innerHTML=R.lineas.map(l=>`<div class="card"><div class="big">${l.realizados}</div><h3>${l.nombre}</h3><p>${l.desc}</p><div class="k">${l.clave}</div></div>`).join('');
+$('svc').innerHTML=R.lineas.map(l=>`<div class="card"><div class="big">${l.realizados}</div><h3>${t(l.nombre)}</h3><p>${t(l.desc)}</p><div class="k">${t(l.clave)}</div></div>`).join('');
 
 // ---- Tierra
 const C=R.cultivo,S=R.sistemas;
 $('cb-base').style.width=(C.base_m2/C.total_m2*100)+'%';$('cb-nuevo').style.width=(C.nuevo_m2/C.total_m2*100)+'%';
-$('cb-leg').innerHTML=`<span style="--c:#4FB87E">${nf(C.base_m2,1)} m² ya existían</span><span style="--c:#112E4D">${nf(C.nuevo_m2,1)} m² nuevos con LivLin</span><span>Total hoy: ${nf(C.total_m2,1)} m² (+${C.pct_crecimiento}%)</span>`;
-$('sys').innerHTML=[[S.compost_l,'litros de compostaje',`${S.compost_obras} obras en distintos espacios`],[S.agua_l,'litros de agua lluvia',`${S.agua_obras} sistema(s) de captación`],[S.arboles,'árboles frutales plantados','Parte del plan de cada espacio'],[S.ruta_m2,'m² de rutas','Senderos y caminos diseñados']]
+$('cb-leg').innerHTML=`<span style="--c:#4FB87E">${tf('{0} m² ya existían',nf(C.base_m2,1))}</span><span style="--c:#112E4D">${tf('{0} m² nuevos con LivLin',nf(C.nuevo_m2,1))}</span><span>${tf('Total hoy: {0} m² (+{1}%)',nf(C.total_m2,1),C.pct_crecimiento)}</span>`;
+$('sys').innerHTML=[[S.compost_l,t('litros de compostaje'),tf('{0} obras en distintos espacios',S.compost_obras)],[S.agua_l,t('litros de agua lluvia'),tf('{0} sistema(s) de captación',S.agua_obras)],[S.arboles,t('árboles frutales plantados'),t('Parte del plan de cada espacio')],[S.ruta_m2,t('m² de rutas'),t('Senderos y caminos diseñados')]]
  .map(([v,t,i])=>`<div class="s"><b data-n="${v}">0</b><span>${t}</span><i>${i}</i></div>`).join('');
 
 // ---- Texto enlazado a datos: <span data-f="ruta.a.b">
@@ -921,7 +941,7 @@ document.querySelectorAll('[data-f]').forEach(el=>{
 const T=R.territorio, PAL=['#239BA7','#E1AA36','#4FB87E','#7A5CC7','#D9625E'];
 const col={};T.cuencas.forEach((c,i)=>col[c.nombre]=PAL[i%PAL.length]);
 const comunas=new Set(R.lista_espacios.map(e=>e.comuna)).size;
-$('geo-kpi').innerHTML=[[T.cuencas.length,'cuencas hidrográficas'],[T.subcuencas.length,'subcuencas'],[comunas,'comunas'],[T.regiones.length,'regiones de Chile'],[1,'taller en el extranjero (Chengdu, China)']]
+$('geo-kpi').innerHTML=[[T.cuencas.length,t('cuencas hidrográficas')],[T.subcuencas.length,t('subcuencas')],[comunas,t('comunas')],[T.regiones.length,t('regiones de Chile')],[1,t('taller en el extranjero (Chengdu, China)')]]
  .map(([n,t])=>`<div><b>${n}</b><span>${t}</span></div>`).join('');
 
 let map=null,subLayer=null,mapaListo=null;const polys={},marks=[];
@@ -931,15 +951,15 @@ function iniciarMapa(){
   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',{attribution:'Tiles © Esri',maxZoom:16}).addTo(map);
   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{maxZoom:16}).addTo(map);
   L.geoJSON(G.cuencas,{style:f=>({color:col[f.properties.nombre]||'#888',weight:2,fillColor:col[f.properties.nombre]||'#888',fillOpacity:.14}),
-    onEachFeature:(f,l)=>{polys[f.properties.nombre]=l;l.bindTooltip(f.properties.nombre,{sticky:true});l.on('click',()=>enfocar(f.properties.nombre))}}).addTo(map);
+    onEachFeature:(f,l)=>{polys[f.properties.nombre]=l;l.bindTooltip(t(f.properties.nombre),{sticky:true});l.on('click',()=>enfocar(f.properties.nombre))}}).addTo(map);
   subLayer=L.geoJSON(G.subcuencas,{style:{color:'#112E4D',weight:1,dashArray:'4 4',fill:false},
-    onEachFeature:(f,l)=>l.bindTooltip('Subcuenca '+f.properties.nombre,{sticky:true})});
+    onEachFeature:(f,l)=>l.bindTooltip(tf('Subcuenca {0}',t(f.properties.nombre)),{sticky:true})});
   const seen={};
   R.lista_espacios.forEach(e=>{
     const k=e.lat+','+e.lon;seen[k]=(seen[k]||0)+1;const n=seen[k]-1;
     const a=n*2.4,r=0.0016*Math.ceil(n/3),dx=n?Math.cos(a)*r:0,dy=n?Math.sin(a)*r:0;
     const m=L.circleMarker([e.lat+dy,e.lon+dx],{radius:9,weight:3,color:e.implementa?'#fff':'#E1AA36',fillColor:e.implementa?'#112E4D':'#fff',fillOpacity:1});
-    m.bindPopup(`<div class="pop"><b>${e.nombre}</b><br>${e.comuna} · ${e.tipo}<br><span>Cuenca ${e.cuenca}<br>Subcuenca ${e.subcuenca}</span><hr>${e.implementa?`<b>Con implementación</b><br>${e.acciones} acciones${e.cultivo_nuevo_m2?` · ${nf(e.cultivo_nuevo_m2,1)} m² de cultivo nuevo`:''}`:'Con diagnóstico y diseño'}</div>`);
+    m.bindPopup(`<div class="pop"><b>${t(e.nombre)}</b><br>${t(e.comuna)} · ${t(e.tipo)}<br><span>${tf('Cuenca {0}',t(e.cuenca))}<br>${tf('Subcuenca {0}',t(e.subcuenca))}</span><hr>${e.implementa?`<b>${t('Con implementación')}</b><br>${tf('{0} acciones',e.acciones)}${e.cultivo_nuevo_m2?` · ${tf('{0} m² de cultivo nuevo',nf(e.cultivo_nuevo_m2,1))}`:''}`:t('Con diagnóstico y diseño')}</div>`);
     m.espacio=e;m.addTo(map);marks.push(m);
   });
   todo();
@@ -970,21 +990,21 @@ $('t-reset').onclick=()=>asegurarMapa().then(()=>{document.querySelectorAll('.cu
 
 $('cuencas').innerHTML=T.cuencas.map(c=>`
  <button class="cuenca" data-cu="${c.nombre}" style="--c:${col[c.nombre]}" type="button">
-  <div class="ch"><b>${c.nombre}</b><span>${c.espacios} espacio${c.espacios>1?'s':''}</span></div>
-  <div class="cs"><div><b>${c.implementados}</b>con implementación</div><div><b>${nf(c.personas)}</b>personas</div><div><b>${nf(c.cultivo_nuevo_m2,1)}</b>m² nuevos</div><div><b>${c.acciones}</b>acciones</div></div>
-  <div class="cm">${c.comunas.join(' · ')}</div>
+  <div class="ch"><b>${t(c.nombre)}</b><span>${tf(c.espacios>1?'{0} espacios':'{0} espacio',c.espacios)}</span></div>
+  <div class="cs"><div><b>${c.implementados}</b>${t('con implementación')}</div><div><b>${nf(c.personas)}</b>${t('personas')}</div><div><b>${nf(c.cultivo_nuevo_m2,1)}</b>${t('m² nuevos')}</div><div><b>${c.acciones}</b>${t('acciones')}</div></div>
+  <div class="cm">${c.comunas.map(x=>t(x)).join(' · ')}</div>
  </button>`).join('');
 document.querySelectorAll('.cuenca').forEach(b=>b.onclick=()=>enfocar(b.dataset.cu));
 
 const maxC=Math.max(...T.comunas.map(c=>c.espacios));
-$('comunas').innerHTML=T.comunas.map(c=>`<div class="hb"><span>${c.nombre}</span><div><i style="width:${c.espacios/maxC*100}%"></i><u style="width:${c.implementados/maxC*100}%"></u></div><b>${c.espacios}</b></div>`).join('')+`<p class="hbl"><i></i>Espacios acompañados <u></u>Con implementación</p>`;
-$('tipos').innerHTML=R.tipos.map(t=>`<li>${t.nombre} <b>${t.n}</b></li>`).join('');
-$('regiones').innerHTML=T.regiones.map(t=>`<li>${t.nombre} <b>${t.espacios}</b></li>`).join('');
-$('tabla-cuencas').innerHTML='<thead><tr><th>Cuenca</th><th>Subcuenca</th><th>Espacios</th><th>Con implementación</th></tr></thead><tbody>'+
+$('comunas').innerHTML=T.comunas.map(c=>`<div class="hb"><span>${t(c.nombre)}</span><div><i style="width:${c.espacios/maxC*100}%"></i><u style="width:${c.implementados/maxC*100}%"></u></div><b>${c.espacios}</b></div>`).join('')+`<p class="hbl"><i></i>${t('Espacios acompañados')} <u></u>${t('Con implementación')}</p>`;
+$('tipos').innerHTML=R.tipos.map(x=>`<li>${t(x.nombre)} <b>${x.n}</b></li>`).join('');
+$('regiones').innerHTML=T.regiones.map(x=>`<li>${t(x.nombre)} <b>${x.espacios}</b></li>`).join('');
+$('tabla-cuencas').innerHTML=`<thead><tr><th>${t('Cuenca')}</th><th>${t('Subcuenca')}</th><th>${t('Espacios')}</th><th>${t('Con implementación')}</th></tr></thead><tbody>`+
  T.cuencas.map(c=>{
    const subs=T.subcuencas.filter(s=>R.lista_espacios.some(e=>e.cuenca===c.nombre&&e.subcuenca===s.nombre));
-   return `<tr class="tc" style="--c:${col[c.nombre]}"><td><i></i>${c.nombre}</td><td></td><td>${c.espacios}</td><td>${c.implementados}</td></tr>`+
-     subs.map(s=>{const es=R.lista_espacios.filter(e=>e.cuenca===c.nombre&&e.subcuenca===s.nombre);return `<tr><td></td><td>${s.nombre}</td><td>${es.length}</td><td>${es.filter(e=>e.implementa).length}</td></tr>`}).join('');
+   return `<tr class="tc" style="--c:${col[c.nombre]}"><td><i></i>${t(c.nombre)}</td><td></td><td>${c.espacios}</td><td>${c.implementados}</td></tr>`+
+     subs.map(s=>{const es=R.lista_espacios.filter(e=>e.cuenca===c.nombre&&e.subcuenca===s.nombre);return `<tr><td></td><td>${t(s.nombre)}</td><td>${es.length}</td><td>${es.filter(e=>e.implementa).length}</td></tr>`}).join('');
  }).join('')+'</tbody>';
 
 
@@ -992,44 +1012,44 @@ $('tabla-cuencas').innerHTML='<thead><tr><th>Cuenca</th><th>Subcuenca</th><th>Es
 // ---- Desafíos globales (marco del taller): desafío global + respuesta local con datos
 (function(){
   const P0=(R.petalos&&R.petalos[0])||{espacios_impl:0};
-  const FUENTE=(t,u)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+  const FUENTE=(x,u)=>`<a href="${u}" target="_blank" rel="noopener">${t(x)}</a>`;
   $('retos').innerHTML=[
-   ['Cambio climático',
-    'Las actividades humanas han calentado el planeta 1,1 °C respecto de 1850-1900. Con las políticas vigentes, el calentamiento superaría 1,5 °C este siglo.',
+   [t('Cambio climático'),
+    t('Las actividades humanas han calentado el planeta 1,1 °C respecto de 1850-1900. Con las políticas vigentes, el calentamiento superaría 1,5 °C este siglo.'),
     FUENTE('IPCC, Sexto Informe de Evaluación (2023)','https://www.wri.org/insights/2023-ipcc-ar6-synthesis-report-climate-change-findings'),
-    `${R.sistemas.arboles} árboles frutales plantados y ${nf(R.cultivo.nuevo_m2,1)} m² de cultivo agroecológico urbano nuevo.`],
-   ['Pérdida de biodiversidad',
-    'Las poblaciones de vertebrados monitoreadas cayeron en promedio un 73 % entre 1970 y 2020; en América Latina y el Caribe, un 95 %.',
+    tf('{0} árboles frutales plantados y {1} m² de cultivo agroecológico urbano nuevo.',R.sistemas.arboles,nf(R.cultivo.nuevo_m2,1))],
+   [t('Pérdida de biodiversidad'),
+    t('Las poblaciones de vertebrados monitoreadas cayeron en promedio un 73 % entre 1970 y 2020; en América Latina y el Caribe, un 95 %.'),
     FUENTE('WWF, Informe Planeta Vivo (2024)','https://www.worldwildlife.org/news/press-releases/catastrophic-73-decline-in-the-average-size-of-global-wildlife-populations-in-just-50-years-reveals-a-system-in-peril/'),
-    `${P0.espacios_impl} de ${P0.espacios_total} espacios con diagnóstico ya implementan acciones de manejo de la tierra y la naturaleza.`],
-   ['Contaminación en todo el mundo',
-    'La contaminación causa cerca de 9 millones de muertes al año, una de cada seis en el mundo.',
+    tf('{0} de {1} espacios con diagnóstico ya implementan acciones de manejo de la tierra y la naturaleza.',P0.espacios_impl,P0.espacios_total)],
+   [t('Contaminación en todo el mundo'),
+    t('La contaminación causa cerca de 9 millones de muertes al año, una de cada seis en el mundo.'),
     FUENTE('The Lancet Planetary Health, Comisión sobre contaminación y salud (2022)','https://weforum.org/agenda/2022/05/pollution-largest-existential-threat-humans-9-million-deaths/'),
-    `${nf(R.sistemas.compost_l)} L de capacidad de compostaje: los residuos se vuelven abono.`],
-   ['Pérdida de lazos comunitarios',
-    'Una de cada seis personas en el mundo vive con soledad, asociada a unas 871.000 muertes al año.',
+    tf('{0} L de capacidad de compostaje: los residuos se vuelven abono.',nf(R.sistemas.compost_l))],
+   [t('Pérdida de lazos comunitarios'),
+    t('Una de cada seis personas en el mundo vive con soledad, asociada a unas 871.000 muertes al año.'),
     FUENTE('OMS, Comisión de Conexión Social (2025)','https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death'),
-    `${R.talleres} talleres con ${R.asistentes} asistentes, en comunidades y hogares.`],
-   ['Declive nutricional de los alimentos',
-    'Entre 1950 y 1999, 43 hortalizas mostraron descensos aparentes en seis nutrientes (de 6 % a 38 %), atribuidos sobre todo a variedades que priorizan el rendimiento. Es un tema en debate.',
+    tf('{0} talleres con {1} asistentes, en comunidades y hogares.',R.talleres,R.asistentes)],
+   [t('Declive nutricional de los alimentos'),
+    t('Entre 1950 y 1999, 43 hortalizas mostraron descensos aparentes en seis nutrientes (de 6 % a 38 %), atribuidos sobre todo a variedades que priorizan el rendimiento. Es un tema en debate.'),
     FUENTE('Davis, Epp y Riordan, J. Am. Coll. Nutr. (2004)','https://pubmed.ncbi.nlm.nih.gov/15637215/'),
-    'Alimentos agroecológicos, cultivados cerca de quien los come, con suelo vivo y sin insumos sintéticos.']
-  ].map(([t,e,f,l])=>`<div class="reto"><div class="reto-ev"><em>Desafío global</em><b>${t}</b><p>${e}</p><small class="fuente">Fuente: ${f}</small></div><div class="loc"><small>Respuesta local</small>${l}</div></div>`).join('');
+    t('Alimentos agroecológicos, cultivados cerca de quien los come, con suelo vivo y sin insumos sintéticos.')]
+  ].map(([ti,e,f,l])=>`<div class="reto"><div class="reto-ev"><em>${t('Desafío global')}</em><b>${ti}</b><p>${e}</p><small class="fuente">${t('Fuente')}: ${f}</small></div><div class="loc"><small>${t('Respuesta local')}</small>${l}</div></div>`).join('');
 })();
 
 // ---- Premisas del marco interpretativo
 const rp=(n)=>`<b>${n}</b>`;
 $('premisas').innerHTML=[
- ['1','Reconocer el rol de la humanidad','Volver a sabernos parte de la naturaleza y asumir un rol activo en la salud del territorio que habitamos.',`${rp(R.acciones)} acciones regenerativas implementadas en ${rp(R.espacios_impl)} espacios.`],
- ['2','Ver sistemas vivos, no cosas','Preguntarnos cómo se conectan el agua, el suelo, las personas, los residuos y la energía en cada lugar.',`Compostaje, cultivo y agua en los mismos espacios: ${rp(nf(R.sistemas.compost_l))} L de compostaje y ${rp(nf(R.cultivo.nuevo_m2,1))} m² de cultivo agroecológico nuevo.`],
- ['3','Co-diseñar con la comunidad y con el lugar','Pasar del «experto que viene a resolver» al facilitador que diseña junto a las personas y con el lugar.',`${rp(R.talleres)} talleres con ${rp(R.asistentes)} asistentes, ${rp(R.orientaciones)} asesorías gratuitas online y procesos de facilitación.`],
- ['4','Pensar en generaciones, no solo en proyectos','Dejar suelo, árboles y acuerdos para que otros puedan continuar, adaptar y mejorar.',`${rp(R.sistemas.arboles)} árboles frutales plantados y ${rp(R.espacios)} espacios con diagnóstico y seguimiento en la plataforma.`]
-].map(([n,t,p,e])=>`<div class="prem"><em>PREMISA ${n}</em><h4>${t}</h4><p>${p}</p><div class="ev">${e}</div></div>`).join('');
+ ['1',t('Reconocer el rol de la humanidad'),t('Volver a sabernos parte de la naturaleza y asumir un rol activo en la salud del territorio que habitamos.'),tf('{0} acciones regenerativas implementadas en {1} espacios.',rp(R.acciones),rp(R.espacios_impl))],
+ ['2',t('Ver sistemas vivos, no cosas'),t('Preguntarnos cómo se conectan el agua, el suelo, las personas, los residuos y la energía en cada lugar.'),tf('Compostaje, cultivo y agua en los mismos espacios: {0} L de compostaje y {1} m² de cultivo agroecológico nuevo.',rp(nf(R.sistemas.compost_l)),rp(nf(R.cultivo.nuevo_m2,1)))],
+ ['3',t('Co-diseñar con la comunidad y con el lugar'),t('Pasar del «experto que viene a resolver» al facilitador que diseña junto a las personas y con el lugar.'),tf('{0} talleres con {1} asistentes, {2} asesorías gratuitas online y procesos de facilitación.',rp(R.talleres),rp(R.asistentes),rp(R.orientaciones))],
+ ['4',t('Pensar en generaciones, no solo en proyectos'),t('Dejar suelo, árboles y acuerdos para que otros puedan continuar, adaptar y mejorar.'),tf('{0} árboles frutales plantados y {1} espacios con diagnóstico y seguimiento en la plataforma.',rp(R.sistemas.arboles),rp(R.espacios))]
+].map(([n,ti,p,e])=>`<div class="prem"><em>${t('PREMISA')} ${n}</em><h4>${ti}</h4><p>${p}</p><div class="ev">${e}</div></div>`).join('');
 
 // ---- Flor de la Permacultura interactiva: pétalos clicables con sus acciones
 const PET=R.petalos, NP=PET.length;
-const CORTO=PET.map(p=>p.nombre);
-const INTRO=[
+const CORTO=PET.map(p=>t(p.nombre));
+const INTRO_ES=[
  'Cómo cuidamos y producimos con el suelo, el agua, las plantas y los ecosistemas. Reúne los huertos biointensivos, los bosques comestibles, la conservación de semillas, la agroecología, la agroforestería y la cosecha de agua.',
  'Cómo diseñamos y construimos los lugares donde vivimos. Reúne el diseño solar pasivo y los materiales de construcción natural.',
  'Las herramientas simples y apropiadas que nos hacen menos dependientes de lo fósil. Reúne la reutilización y el reciclaje creativo, las herramientas manuales, las bicicletas, las cocinas eficientes, el biochar y las energías renovables a pequeña escala.',
@@ -1038,6 +1058,7 @@ const INTRO=[
  'Economías locales y colaborativas, que ponen la vida al centro. Reúne los mercados de agricultores, la agricultura sostenida por la comunidad, el comercio justo y las redes de trabajo voluntario en granjas orgánicas.',
  'Cómo nos organizamos y quién decide sobre el territorio. Reúne las cooperativas, las decisiones por consenso, la vivienda compartida, las ecoaldeas y los derechos de uso tradicionales.'
 ];
+const INTRO=INTRO_ES.map(x=>t(x));
 // Colores del póster original de la Flor de la Permacultura (tonos vivos, con transparencia entre pétalos)
 const COLP=['#A9D28D','#F3EE8F','#FBBA6E','#EE8189','#C28BCB','#8D8FD0','#8ED0E4'];
 const dark=(hex,f)=>{const n=parseInt(hex.slice(1),16),r=n>>16,g=(n>>8)&255,b=n&255,m=1-f;return '#'+[r,g,b].map(v=>Math.round(v*m).toString(16).padStart(2,'0')).join('')};
@@ -1045,13 +1066,13 @@ const dark=(hex,f)=>{const n=parseInt(hex.slice(1),16),r=n>>16,g=(n>>8)&255,b=n&
 // Series del radar: estado inicial, estado actual y potencial futuro (mismos colores en leyenda, panel y gráfico)
 const COLS={o:'#E1AA36',i:'#112E4D',p:'#239BA7'};
 const colE=(i,k)=>COLS[k];
-const LINEAS_RADAR=[['Manejo de la Tierra','y la Naturaleza'],['Ambientes','Construidos'],['Herramientas','y Tecnología'],['Educación','y Cultura'],['Bienestar Físico','y Espiritual'],['Economía','y Finanzas'],['Tenencia de','la Tierra y Gobierno','Comunitario']];
-const num=v=>(+v).toLocaleString('es-CL',{maximumFractionDigits:2});
+const LINEAS_RADAR=[['Manejo de la Tierra','y la Naturaleza'],['Ambientes','Construidos'],['Herramientas','y Tecnología'],['Educación','y Cultura'],['Bienestar Físico','y Espiritual'],['Economía','y Finanzas'],['Tenencia de','la Tierra y Gobierno','Comunitario']].map(L=>{const T=D.__radar&&D.__radar[L.join('|')];return T||L});
+const num=v=>(+v).toLocaleString(LOC,{maximumFractionDigits:2});
 // o = Estado inicial (ERP), i = Estado actual (AIMP), p = Potencial futuro (HRP)
 const ETAPA={
- o:{t:'Estado inicial',sc:'ini',k:'espacios_obs',a:'acciones_obs',lista:'Prácticas que el espacio ya tenía',d:'La línea base: lo que ya crecía al iniciar el acompañamiento.'},
- i:{t:'Estado actual',sc:'act',k:'espacios_impl',a:'acciones_impl',lista:'Acciones ya implementadas',d:'El resultado acumulado de todas las acciones implementadas.'},
- p:{t:'Potencial futuro',sc:'pot',k:'espacios_pot',a:'acciones_pot',lista:'Acciones que propone el plan maestro',d:'La capacidad máxima del lugar: lo que el plan maestro propone que florezca.'}
+ o:{t:t('Estado inicial'),sc:'ini',k:'espacios_obs',a:'acciones_obs',lista:t('Prácticas que el espacio ya tenía'),d:t('La línea base: lo que ya crecía al iniciar el acompañamiento.')},
+ i:{t:t('Estado actual'),sc:'act',k:'espacios_impl',a:'acciones_impl',lista:t('Acciones ya implementadas'),d:t('El resultado acumulado de todas las acciones implementadas.')},
+ p:{t:t('Potencial futuro'),sc:'pot',k:'espacios_pot',a:'acciones_pot',lista:t('Acciones que propone el plan maestro'),d:t('La capacidad máxima del lugar: lo que el plan maestro propone que florezca.')}
 };
 const ORDEN_E=['o','i','p'];
 const FL={sel:0,etapa:'i',todas:false,q:''};
@@ -1064,7 +1085,7 @@ function florSVG(){
   // sectores de color (uno por pétalo, con el color del póster) que también sirven para elegir
   PET.forEach((p,i)=>{
     const on=i===FL.sel,r=R+14,x1=cx+Math.cos(A(i)-paso/2)*r,y1=cy+Math.sin(A(i)-paso/2)*r,x2=cx+Math.cos(A(i)+paso/2)*r,y2=cy+Math.sin(A(i)+paso/2)*r;
-    g+=`<g class="petalo${on?' on':''}" data-p="${i}" tabindex="0" role="button" aria-pressed="${on}" aria-label="Pétalo ${i+1}: ${p.nombre}. Estado inicial ${num(p.ini)} de 10, estado actual ${num(p.act)} y potencial futuro ${num(p.pot)}"><path d="M${cx} ${cy} L${x1.toFixed(1)} ${y1.toFixed(1)} A${r} ${r} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)} Z" fill="${COLP[i]}" fill-opacity="${on?.55:.30}" stroke="#fff" stroke-width="2"/></g>`;
+    g+=`<g class="petalo${on?' on':''}" data-p="${i}" tabindex="0" role="button" aria-pressed="${on}" aria-label="${tf('Pétalo {0}: {1}. Estado inicial {2} de 10, estado actual {3} y potencial futuro {4}',i+1,t(p.nombre),num(p.ini),num(p.act),num(p.pot))}"><path d="M${cx} ${cy} L${x1.toFixed(1)} ${y1.toFixed(1)} A${r} ${r} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)} Z" fill="${COLP[i]}" fill-opacity="${on?.55:.30}" stroke="#fff" stroke-width="2"/></g>`;
   });
   // anillos y ejes
   [2,4,6,8,10].forEach(v=>{g+=`<polygon points="${PET.map((_,i)=>pt(i,v).map(n=>n.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="${v===10?'#9aa5b1':'#cfd6dc'}" stroke-width="${v===10?1.6:1}" pointer-events="none"/>`});
@@ -1074,7 +1095,7 @@ function florSVG(){
   const serie=(f,col,fo,extra)=>`<polygon points="${poly(f)}" fill="${col}" fill-opacity="${fo}" stroke="${col}" stroke-width="2.5" stroke-linejoin="round" ${extra||''} pointer-events="none"/>`;
   g+=serie(p=>p.pot,COLS.p,.12,'stroke-dasharray="7 5"')+serie(p=>p.act,COLS.i,.28)+serie(p=>p.ini,COLS.o,.55);
   // puntos con su valor al pasar el cursor
-  [['pot','p'],['act','i'],['ini','o']].forEach(([f,k])=>PET.forEach((p,i)=>{const [x,y]=pt(i,p[f]);g+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5" fill="#fff" stroke="${COLS[k]}" stroke-width="2.5"><title>${ETAPA[k].t}: ${num(p[f])} de 10</title></circle>`}));
+  [['pot','p'],['act','i'],['ini','o']].forEach(([f,k])=>PET.forEach((p,i)=>{const [x,y]=pt(i,p[f]);g+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5" fill="#fff" stroke="${COLS[k]}" stroke-width="2.5"><title>${tf('{0}: {1} de 10',ETAPA[k].t,num(p[f]))}</title></circle>`}));
   // nombres (con el color del póster), fuera del radar
   PET.forEach((p,i)=>{
     const on=i===FL.sel,t=A(i),x=cx+Math.cos(t)*(R+30),y=cy+Math.sin(t)*(R+30),L=LINEAS_RADAR[i],lh=18;
@@ -1082,23 +1103,23 @@ function florSVG(){
     const y0=Math.abs(Math.sin(t))>.8?(Math.sin(t)<0?y-(L.length-1)*lh:y+12):y-(L.length-1)*lh/2+5;
     g+=`<g class="petalo-etq${on?' on':''}" data-p="${i}"><text class="rad-nombre" x="${x.toFixed(1)}" y="${y0.toFixed(1)}" text-anchor="${anc}" style="--pc:${dark(COLP[i],.45)}">${L.map((l,k)=>`<tspan x="${x.toFixed(1)}" dy="${k?lh:0}">${l}</tspan>`).join('')}</text></g>`;
   });
-  return `<svg viewBox="0 55 760 540" role="group" aria-label="Gráfico radar de la Flor de la Permacultura: estado inicial, estado actual y potencial futuro de cada pétalo, de 0 a 10">${g}</svg>`;
+  return `<svg viewBox="0 55 760 540" role="group" aria-label="${t('Gráfico radar de la Flor de la Permacultura: estado inicial, estado actual y potencial futuro de cada pétalo, de 0 a 10')}">${g}</svg>`;
 }
 function florPanel(){
   const p=PET[FL.sel],n=p.espacios_total,E=ETAPA[FL.etapa],key=FL.etapa;
   const tabs=ORDEN_E.map(k=>{const e=ETAPA[k];return `<button type="button" class="ftab${k===FL.etapa?' on':''}" data-e="${k}" style="--c:${colE(p.i,k)}" aria-pressed="${k===FL.etapa}"><b>${e.t}</b><span class="ftab-n">${num(p[e.sc])}<small>/10</small></span><i><u style="width:${Math.min(100,p[e.sc]*10)}%"></u></i></button>`}).join('');
   const q=FL.q.trim().toLowerCase();
-  const lista=p.acciones.filter(a=>a[key]>0&&(!q||a.a.toLowerCase().includes(q))).sort((a,b)=>b[key]-a[key]||a.a.localeCompare(b.a,'es'));
+  const lista=p.acciones.filter(a=>a[key]>0&&(!q||t(a.a).toLowerCase().includes(q))).sort((a,b)=>b[key]-a[key]||t(a.a).localeCompare(t(b.a),LOC));
   const total=lista.length, vis=FL.todas?lista:lista.slice(0,8);
-  const filas=vis.map(a=>{const c=a[key];return `<li><span class="ac-n" style="background:${colE(p.i,key)}">${c}</span><div><b>${a.a}</b><small>en ${c} de ${n} espacio${c>1?'s':''}</small>${key==='i'&&a.esp.length?`<div class="ac-esp">${a.esp.map(e=>`<em>${e}</em>`).join('')}</div>`:''}</div></li>`}).join('');
-  const vacio=!total?`<p class="ac-vacio">${q?'No hay acciones que coincidan con la búsqueda.':(key==='i'?'Aún no hay acciones implementadas en este pétalo: es una oportunidad abierta.':'Sin registros en esta etapa.')}</p>`:'';
-  return `<div class="fp-h"><div class="pnum">${p.i+1}</div><div><h3>${p.nombre}</h3></div></div>
+  const filas=vis.map(a=>{const c=a[key];return `<li><span class="ac-n" style="background:${colE(p.i,key)}">${c}</span><div><b>${t(a.a)}</b><small>${tf(c>1?'en {0} de {1} espacios':'en {0} de {1} espacio',c,n)}</small>${key==='i'&&a.esp.length?`<div class="ac-esp">${a.esp.map(e=>`<em>${t(e)}</em>`).join('')}</div>`:''}</div></li>`}).join('');
+  const vacio=!total?`<p class="ac-vacio">${q?t('No hay acciones que coincidan con la búsqueda.'):(key==='i'?t('Aún no hay acciones implementadas en este pétalo: es una oportunidad abierta.'):t('Sin registros en esta etapa.'))}</p>`:'';
+  return `<div class="fp-h"><div class="pnum">${p.i+1}</div><div><h3>${t(p.nombre)}</h3></div></div>
    <p class="fp-intro">${INTRO[p.i]}</p>
    <div class="ftabs">${tabs}</div>
-   <p class="fp-desc"><b>${E.t}: ${num(p[E.sc])} de 10.</b> ${E.d} ${E.lista}: <b>${p[E.a]}</b>, en ${p[E.k]} de ${n} espacios con diagnóstico.</p>
-   <input type="search" class="fp-q" id="fp-q" placeholder="Buscar una acción de este pétalo" value="${FL.q.replace(/"/g,'&quot;')}" aria-label="Buscar una acción">
+   <p class="fp-desc"><b>${tf('{0}: {1} de 10.',E.t,num(p[E.sc]))}</b> ${E.d} ${tf('{0}: <b>{1}</b>, en {2} de {3} espacios con diagnóstico.',E.lista,p[E.a],p[E.k],n)}</p>
+   <input type="search" class="fp-q" id="fp-q" placeholder="${t('Buscar una acción de este pétalo')}" value="${FL.q.replace(/"/g,'&quot;')}" aria-label="${t('Buscar una acción')}">
    <ul class="ac-lista">${filas}</ul>${vacio}
-   ${total>8?`<button type="button" class="fp-mas" id="fp-mas">${FL.todas?'Ver menos':`Ver las ${total} acciones`}</button>`:''}`;
+   ${total>8?`<button type="button" class="fp-mas" id="fp-mas">${FL.todas?t('Ver menos'):tf('Ver las {0} acciones',total)}</button>`:''}`;
 }
 function florPintar(foco){
   const fn=$('flor-n');if(fn)fn.textContent=PET[0].espacios_total;
@@ -1122,11 +1143,11 @@ florElegir(0);
   const F=R.flor||{}, ord=(f,desc=true)=>[...PET].sort((a,b)=>desc?f(b)-f(a):f(a)-f(b));
   const li=(arr,f)=>arr.map(p=>`<li><b>${CORTO[p.i]}</b> <span>${f(p)}</span></li>`).join('');
   const act=ord(p=>p.ini), opp=ord(p=>p.pot-p.ini), imp=ord(p=>p.acc_impl).filter(p=>p.acc_impl>0);
-  $('flor-insight').innerHTML=`<p class="rk-t">Promedio de los ${F.n} proyectos con diagnóstico: <b>estado inicial ${num(F.erp)}</b> · <b>estado actual ${num(F.aimp)}</b> · <b>potencial futuro ${num(F.hrp)}</b> (de 10).</p>
+  $('flor-insight').innerHTML=`<p class="rk-t">${tf('Promedio de los {0} proyectos con diagnóstico: <b>estado inicial {1}</b> · <b>estado actual {2}</b> · <b>potencial futuro {3}</b> (de 10).',F.n,num(F.erp),num(F.aimp),num(F.hrp))}</p>
    <div class="rk-g">
-    <div><h4>Más activado al empezar</h4><ol>${li(act.slice(0,3),p=>num(p.ini))}</ol><h4>Menos activado al empezar</h4><ol>${li(act.slice(-3),p=>num(p.ini))}</ol></div>
-    <div><h4>Mayor oportunidad (potencial − inicial)</h4><ol>${li(opp.slice(0,3),p=>'+'+num(Math.round((p.pot-p.ini)*10)/10))}</ol></div>
-    <div><h4>Más implementado (acciones ejecutadas)</h4><ol>${imp.length?li(imp.slice(0,3),p=>p.acc_impl+' acción(es)'):'<li>Aún no hay acciones implementadas.</li>'}</ol></div>
+    <div><h4>${t('Más activado al empezar')}</h4><ol>${li(act.slice(0,3),p=>num(p.ini))}</ol><h4>${t('Menos activado al empezar')}</h4><ol>${li(act.slice(-3),p=>num(p.ini))}</ol></div>
+    <div><h4>${t('Mayor oportunidad (potencial − inicial)')}</h4><ol>${li(opp.slice(0,3),p=>'+'+num(Math.round((p.pot-p.ini)*10)/10))}</ol></div>
+    <div><h4>${t('Más implementado (acciones ejecutadas)')}</h4><ol>${imp.length?li(imp.slice(0,3),p=>tf('{0} acción(es)',p.acc_impl)):`<li>${t('Aún no hay acciones implementadas.')}</li>`}</ol></div>
    </div>`;
 })();
 
@@ -1149,5 +1170,7 @@ document.querySelectorAll('.reveal').forEach(e=>ro.observe(e));
 </script>
   <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
   <script src="/js/analitica.js" defer></script>
+  <script>window.LIVLIN_LANG="es";window.LIVLIN_LANGS=[{"code":"es","dir":"","htmlLang":"es","label":"Español"},{"code":"en","dir":"en","htmlLang":"en","label":"English"},{"code":"da","dir":"da","htmlLang":"da","label":"Dansk"},{"code":"zh-CN","dir":"zh","htmlLang":"zh-Hans","label":"简体中文"}];</script>
+  <script src="/js/i18n.js" defer></script>
 </body>
 </html>

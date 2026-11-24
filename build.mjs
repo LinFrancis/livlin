@@ -17,7 +17,7 @@
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, statSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { site, languages, baseLang, urlFor, absUrlFor } from './i18n.config.mjs';
+import { site, languages, baseLang, urlFor, absUrlFor, langsFor, esPaginaMultilingue } from './i18n.config.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const SRC = join(__dirname, 'src');
@@ -78,7 +78,8 @@ function isPageLink(path) { return /\.html$/i.test(path); }
 function rewriteUrl(value, pageDir, lang) {
   const r = resolvePath(pageDir, value);
   if (!r) return value; // externo / anchor / data
-  const prefix = (isPageLink(r.path) && lang.dir) ? `/${lang.dir}` : '';
+  // solo las páginas multilingües existen con prefijo de idioma; el resto del sitio es solo en español
+  const prefix = (isPageLink(r.path) && lang.dir && esPaginaMultilingue(r.path)) ? `/${lang.dir}` : '';
   return prefix + r.path + r.query + r.hash;
 }
 
@@ -245,8 +246,9 @@ function processHtml(html, ctx) {
 function buildSeoHead(pageRel, lang) {
   const canonical = absUrlFor(lang, pageRel);
   // con un solo idioma publicado no se anuncian alternativas (evita señalar páginas que no existen)
-  const multi = languages.length > 1;
-  const alts = multi ? languages.map(l =>
+  const LS = langsFor(pageRel);
+  const multi = LS.length > 1;
+  const alts = multi ? LS.map(l =>
     `  <link rel="alternate" hreflang="${l.hreflang}" href="${absUrlFor(l, pageRel)}">`
   ).join('\n') : '';
   const xdefault = multi ? `  <link rel="alternate" hreflang="x-default" href="${absUrlFor(baseLang, pageRel)}">` : '';
@@ -256,7 +258,7 @@ function buildSeoHead(pageRel, lang) {
     xdefault,
     `  <meta property="og:url" content="${canonical}">`,
     `  <meta property="og:locale" content="${lang.ogLocale}">`,
-    ...languages.filter(l => l.code !== lang.code).map(l =>
+    ...LS.filter(l => l.code !== lang.code).map(l =>
       `  <meta property="og:locale:alternate" content="${l.ogLocale}">`),
     `  <meta property="og:type" content="website">`,
     `  <meta property="og:image" content="${ogImageFor(pageRel, lang)}">`,
@@ -266,7 +268,7 @@ function buildSeoHead(pageRel, lang) {
 }
 
 function buildLangSwitch(pageRel, lang) {
-  const items = languages.map(l => {
+  const items = langsFor(pageRel).map(l => {
     const href = urlFor(l, pageRel);
     const active = l.code === lang.code ? ' aria-current="true"' : '';
     return `<li><a href="${href}" hreflang="${l.hreflang}" lang="${l.htmlLang}"${active} data-lang="${l.code}">${l.shortLabel} — ${l.label}</a></li>`;
@@ -284,7 +286,8 @@ function injectAll(html, pageRel, lang) {
   html = html.replace(/<\/head>/i, `${seo}\n</head>`);
   // selector de idioma: sale de .nav-links, se inserta como hermano del burger dentro de .nav-inner
   // (siempre visible, no queda escondido dentro del menú colapsable en mobile)
-  if (languages.length > 1) {
+  const multiPagina = langsFor(pageRel).length > 1;
+  if (multiPagina) {
     const sw = buildLangSwitch(pageRel, lang);
     html = html.replace(
       /(<button class="nav-toggle"[^>]*>[\s\S]*?<\/button>)/i,
@@ -294,11 +297,17 @@ function injectAll(html, pageRel, lang) {
   // globales + runtime antes de </body>
   const globals =
     `<script>window.LIVLIN_LANG=${JSON.stringify(lang.code)};` +
-    `window.LIVLIN_LANGS=${JSON.stringify(languages.map(l => ({ code: l.code, dir: l.dir, htmlLang: l.htmlLang, label: l.label })))};</script>`;
+    `window.LIVLIN_LANGS=${JSON.stringify(langsFor(pageRel).map(l => ({ code: l.code, dir: l.dir, htmlLang: l.htmlLang, label: l.label })))};</script>`;
   // analítica (inactiva hasta configurar el código en js/analitica.js)
   html = html.replace(/<\/body>/i, `  <script src="/js/analitica.js" defer></script>
 </body>`);
-  if (languages.length > 1) html = html.replace(/<\/body>/i, `  ${globals}\n  <script src="/js/i18n.js" defer></script>\n</body>`);
+  if (multiPagina) html = html.replace(/<\/body>/i, `  ${globals}\n  <script src="/js/i18n.js" defer></script>\n</body>`);
+  // idioma de la página y textos del reporte: van en el <head> para que existan antes de cualquier script de la página
+  // (casos.js, gestor-trabajos.js y el script del reporte los usan para armar sus textos con window.I18N_IMPACTO)
+  if (multiPagina) {
+    const tr = lang.base ? '' : `\n  <script src="/js/impacto-i18n.${lang.code}.js?v=1"></script>`;
+    html = html.replace(/<\/head>/i, `  <script>window.LIVLIN_LANG=${JSON.stringify(lang.code)};</script>${tr}\n</head>`);
+  }
   return html;
 }
 
@@ -328,9 +337,22 @@ function loadDict(code) {
 }
 
 let written = 0;
+function loadImpacto(code) {
+  const p = join(__dirname, 'locales', `impacto.${code}.json`);
+  if (!existsSync(p)) return {};
+  try { return JSON.parse(readFileSync(p, 'utf8')); } catch (e) { console.error(`Error en impacto.${code}.json:`, e.message); return {}; }
+}
 for (const lang of languages) {
-  const dict = lang.base ? {} : loadDict(lang.code);
+  const dictBase = lang.base ? {} : loadDict(lang.code);
+  const dictImp = lang.base ? {} : loadImpacto(lang.code);
+  if (!lang.base) {
+    // los mismos textos, para la parte que se arma en el navegador (js/impacto-i18n.<idioma>.js)
+    writeFileSync(join(OUT, 'js', `impacto-i18n.${lang.code}.js`),
+      `// Generado por build.mjs desde locales/impacto.${lang.code}.json. No editar a mano.\nwindow.I18N_IMPACTO=${JSON.stringify(dictImp)};\n`, 'utf8');
+  }
+  const dict = { ...dictBase, ...dictImp };
   for (const pageRel of pages) {
+    if (!langsFor(pageRel).includes(lang)) continue;   // solo las páginas multilingües se publican en otros idiomas
     const srcHtml = readFileSync(join(SRC, pageRel), 'utf8');
     const pageDir = dirname(pageRel) === '.' ? '' : dirname(pageRel);
     let html = processHtml(srcHtml, { lang, pageDir, dict, collect: null });
@@ -345,11 +367,12 @@ for (const lang of languages) {
 
 // sitemap.xml con alternates hreflang
 const urls = pages.filter(pr => pr !== '404.html').map(pageRel => {
-  const multi = languages.length > 1;
-  const alts = multi ? languages.map(l =>
+  const LS = langsFor(pageRel);
+  const multi = LS.length > 1;
+  const alts = multi ? LS.map(l =>
     `    <xhtml:link rel="alternate" hreflang="${l.hreflang}" href="${absUrlFor(l, pageRel)}"/>`
   ).join('\n') + `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${absUrlFor(baseLang, pageRel)}"/>\n` : '';
-  return languages.map(l =>
+  return LS.map(l =>
     `  <url>\n    <loc>${absUrlFor(l, pageRel)}</loc>\n${alts}  </url>`
   ).join('\n');
 }).join('\n');
@@ -360,4 +383,4 @@ writeFileSync(join(OUT, 'sitemap.xml'), sitemap, 'utf8');
 writeFileSync(join(OUT, 'robots.txt'),
   `User-agent: *\nAllow: /\n\nSitemap: ${site.domain}/sitemap.xml\n`, 'utf8');
 
-console.log(`Generadas ${written} páginas en ${languages.length} idiomas. sitemap.xml + robots.txt actualizados.`);
+console.log(`Generadas ${written} páginas (${languages.length} idiomas; fuera del español, solo el Reporte de Impacto). sitemap.xml + robots.txt actualizados.`);

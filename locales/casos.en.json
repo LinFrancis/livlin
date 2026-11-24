@@ -69,5 +69,10 @@
     "name": "Chengdu Café", "location": "Chengdu, China",
     "service": "Environmental Education · Water Efficiency · Urban Garden",
     "desc": "We ran a workshop for 16 people in the city of Chengdu, China. Two self-watering beds were built from recycled materials, along with a bottle-based capillary irrigation system for urban growing. The second-floor terrace of a café — with no water nearby — was turned into a productive space, significantly reducing watering frequency. The intergenerational workshop fostered exchange and eco-literacy."
+  },
+  "cecosf": {
+    "name": "CECOSF Villa Olímpica community garden", "location": "Ñuñoa",
+    "service": "Agroecological Garden · Regenerative Design · Environmental Education",
+    "desc": "An agroecological community garden at a family health centre, designed together with the community: agroecological growing beds, a three-zone compost bin and a medicinal garden. The project has its own logbook with the 3D master plan, the before and after of each space and the care rotas."
   }
 }

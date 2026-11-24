@@ -14,6 +14,10 @@ Salida:
   images/compartir/impacto-instagram-cuadrado.jpg 1080x1080 Publicacion cuadrada
   images/compartir/impacto-instagram-story.jpg   1080x1920 Historia / Reel (9:16, con zonas seguras)
 
+Idiomas: espanol (raiz), ingles, danes y chino. Cada idioma usa sus textos (TEXTOS) y sus formatos de numero y fecha;
+el chino usa la fuente Noto Sans SC. Salida por idioma: images/og/<dir>/og-impacto.jpg, images/og/<dir>/og-impacto-resumen.jpg
+e images/compartir/<dir>/impacto-instagram-*.jpg (dir = en, da, zh). El espanol queda en images/og/ e images/compartir/.
+
 Estilo: el mismo de las demas imagenes OG del sitio (foto de fondo, insignia circular con el logo,
 titulo en mayusculas Montserrat ExtraBold).
 """
@@ -27,9 +31,51 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 PHOTO = ROOT / "images/people/francis_bancal_completo.jpg"
 LOGO = ROOT / "images/ui/logo_livlin_with_text_circle.png"
-FONT = ROOT / "scripts/fonts/Montserrat-Variable.ttf"
+FONT_LATINA = ROOT / "scripts/fonts/Montserrat-Variable.ttf"
+FONT_CJK = ROOT / "scripts/fonts/NotoSansSC-Variable.ttf"
+FONT = FONT_LATINA   # cambia al generar cada idioma
 OUT_OG = ROOT / "images/og"
 OUT_SHARE = ROOT / "images/compartir"
+
+# Textos, formatos y carpeta de salida de cada idioma
+TEXTOS = {
+    "es": {
+        "dir": "", "fuente": FONT_LATINA, "miles": ".", "decimal": ",",
+        "titulo": ["REPORTE DE", "IMPACTO"], "primer_anio": "Primer año",
+        "meses": ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"],
+        "fecha": "{d} {m} {y}",
+        "metricas": ["proyectos\nacompañados", "personas ajustadas ·\ndiagnóstico y diseño", "personas ajustadas ·\nimplementación",
+                     "de cultivo agroecológico\nurbano implementado"],
+        "lema": "Un año ayudando a la naturaleza a sanar",
+    },
+    "en": {
+        "dir": "en", "fuente": FONT_LATINA, "miles": ",", "decimal": ".",
+        "titulo": ["IMPACT", "REPORT"], "primer_anio": "First year",
+        "meses": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "fecha": "{d} {m} {y}",
+        "metricas": ["projects\naccompanied", "adjusted people ·\ndiagnosis and design", "adjusted people ·\nimplementation",
+                     "of urban agroecological\ngrowing area implemented"],
+        "lema": "A year helping nature heal",
+    },
+    "da": {
+        "dir": "da", "fuente": FONT_LATINA, "miles": ".", "decimal": ",",
+        "titulo": ["EFFEKT", "RAPPORT"], "primer_anio": "Første år",
+        "meses": ["jan.", "feb.", "mar.", "apr.", "maj", "jun.", "jul.", "aug.", "sep.", "okt.", "nov.", "dec."],
+        "fecha": "{d}. {m} {y}",
+        "metricas": ["projekter\nfulgt", "justerede personer ·\ndiagnose og design", "justerede personer ·\nimplementering",
+                     "urban agroøkologisk\ndyrkningsareal gennemført"],
+        "lema": "Et år med at hjælpe naturen med at hele",
+    },
+    "zh": {
+        "dir": "zh", "fuente": FONT_CJK, "miles": ",", "decimal": ".",
+        "titulo": ["影响报告"], "primer_anio": "第一年",
+        "meses": None, "fecha": "{y}年{mn}月{d}日",
+        "metricas": ["陪伴的\n项目", "调整后人数 ·\n诊断与设计", "调整后人数 ·\n实施",
+                     "已建成的城市农业\n生态种植面积"],
+        "lema": "一年来帮助自然疗愈",
+    },
+}
+TXT = TEXTOS["es"]
 
 NAVY = (17, 46, 77)
 GREEN = (122, 218, 165)
@@ -47,20 +93,24 @@ def font(size, weight=800):
 
 def cargar_datos():
     t = (ROOT / "js/impacto-datos.js").read_text(encoding="utf-8")
-    d = json.loads(t[t.index("{"): t.rindex("}") + 1])
-    nf = lambda v: f"{v:,.0f}".replace(",", ".")
-    return d, [
-        (nf(d["espacios"]), "proyectos\nacompañados"),
-        (nf(d["personas_espacios"]), "personas ajustadas ·\ndiagnóstico y diseño"),
-        (nf(d["personas_impl"]), "personas ajustadas ·\nimplementación"),
-        (f"{d['cultivo']['nuevo_m2']:.1f}".replace(".", ",") + " m²", "de cultivo agroecológico\nurbano implementado"),
-    ]
+    return json.loads(t[t.index("{"): t.rindex("}") + 1])
+
+
+def metricas_de(d):
+    """Las cuatro cifras de las tarjetas, con el formato de número del idioma actual."""
+    miles, dec = TXT["miles"], TXT["decimal"]
+    nf = lambda v: f"{v:,.0f}".replace(",", miles)
+    m2 = f"{d['cultivo']['nuevo_m2']:.1f}".replace(".", dec) + " m²"
+    et = TXT["metricas"]
+    return [(nf(d["espacios"]), et[0]), (nf(d["personas_espacios"]), et[1]), (nf(d["personas_impl"]), et[2]), (m2, et[3])]
 
 
 def fecha_periodo(d):
-    meses = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
-    f = lambda iso: f"{int(iso[8:10])} {meses[int(iso[5:7]) - 1]} {iso[:4]}"
-    return f"Primer año · {f(d['periodo']['inicio'])} – {f(d['periodo']['aniversario'])}"
+    def f(iso):
+        y, mn, dd = iso[:4], int(iso[5:7]), int(iso[8:10])
+        m = TXT["meses"][mn - 1] if TXT["meses"] else ""
+        return TXT["fecha"].format(d=dd, m=m, y=y, mn=mn)
+    return f"{TXT['primer_anio']} · {f(d['periodo']['inicio'])} – {f(d['periodo']['aniversario'])}"
 
 
 def foto_recortada(w, h, foco_x=0.62, foco_y=0.0):
@@ -145,7 +195,7 @@ def og(d, metricas):
     f = font(22, 700)
     tw = dr.textlength(fecha_periodo(d), font=f)
     pill(dr, int(W - 44 - tw - 44), 52, fecha_periodo(d), f)
-    titulo(dr, 48, 232, ["REPORTE DE", "IMPACTO"], font(88))
+    titulo(dr, 48, 232, TXT["titulo"], font(88))
     mw, mh, gap, y = 265, 132, 17, H - 44 - 132
     for i, (n, e) in enumerate(metricas):
         tarjeta_metrica(c, 44 + i * (mw + gap), y, mw, mh, n, e, font(50), font(18, 600))
@@ -170,7 +220,7 @@ def feed(d, metricas, W=1080, H=1350):
     f = font(28, 700)
     tw = dr.textlength(fecha_periodo(d), font=f)
     pill(dr, int(W - 48 - tw - 44), 64, fecha_periodo(d), f)
-    y = titulo(dr, 56, 520, ["REPORTE DE", "IMPACTO"], font(104), 1.04)
+    y = titulo(dr, 56, 520, TXT["titulo"], font(104), 1.04)
     dr.text((58, y + 6), "Un año ayudando a la naturaleza a sanar", font=font(32, 600), fill=(210, 224, 234))
     gap, mh = 20, 190
     mw = (W - 56 * 2 - gap) // 2
@@ -190,7 +240,7 @@ def cuadrado(d, metricas, W=1080, H=1080):
     f = font(26, 700)
     tw = dr.textlength(fecha_periodo(d), font=f)
     pill(dr, int(W - 44 - tw - 44), 56, fecha_periodo(d), f)
-    y = titulo(dr, 50, 372, ["REPORTE DE", "IMPACTO"], font(96), 1.04)
+    y = titulo(dr, 50, 372, TXT["titulo"], font(96), 1.04)
     gap, mh = 18, 140
     mw = (W - 50 * 2 - gap) // 2
     top = y + 34
@@ -207,7 +257,7 @@ def story(d, metricas, W=1080, H=1920):
     insignia(c, 48, 250, 210)  # fuera de la zona superior de la interfaz de Instagram
     dr = ImageDraw.Draw(c, "RGBA")
     pill(dr, 48, 490, fecha_periodo(d), font(30, 700))
-    y = titulo(dr, 52, 880, ["REPORTE DE", "IMPACTO"], font(120), 1.03)
+    y = titulo(dr, 52, 880, TXT["titulo"], font(120), 1.03)
     gap, mh = 20, 200
     mw = (W - 52 * 2 - gap) // 2
     top = y + 40
@@ -223,16 +273,26 @@ def guardar(img, ruta, calidad=84):
     print(f"{ruta.relative_to(ROOT)}  {img.size[0]}x{img.size[1]}  {ruta.stat().st_size // 1024} KB")
 
 
-def main():
-    d, metricas = cargar_datos()
+def generar(idioma, d):
+    global FONT, TXT
+    TXT = TEXTOS[idioma]
+    FONT = TXT["fuente"]
+    sub = TXT["dir"]
+    metricas = metricas_de(d)
+    og_dir = OUT_OG / sub if sub else OUT_OG
+    sh_dir = OUT_SHARE / sub if sub else OUT_SHARE
     img = og(d, metricas)
-    guardar(img, OUT_OG / "og-impacto.jpg", 82)
-    for sub in ("en", "da", "zh"):
-        (OUT_OG / sub).mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(OUT_OG / "og-impacto.jpg", OUT_OG / sub / "og-impacto.jpg")
-    guardar(feed(d, metricas), OUT_SHARE / "impacto-instagram-feed.jpg")
-    guardar(cuadrado(d, metricas), OUT_SHARE / "impacto-instagram-cuadrado.jpg")
-    guardar(story(d, metricas), OUT_SHARE / "impacto-instagram-story.jpg")
+    guardar(img, og_dir / "og-impacto.jpg", 82)
+    guardar(img, og_dir / "og-impacto-resumen.jpg", 82)   # el resumen comparte la misma imagen
+    guardar(feed(d, metricas), sh_dir / "impacto-instagram-feed.jpg")
+    guardar(cuadrado(d, metricas), sh_dir / "impacto-instagram-cuadrado.jpg")
+    guardar(story(d, metricas), sh_dir / "impacto-instagram-story.jpg")
+
+
+def main():
+    d = cargar_datos()
+    for idioma in ("es", "en", "da", "zh"):
+        generar(idioma, d)
 
 
 if __name__ == "__main__":

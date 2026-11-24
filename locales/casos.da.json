@@ -69,5 +69,10 @@
     "name": "Chengdu Café", "location": "Chengdu, Kina",
     "service": "Miljøundervisning · Vandeffektivitet · Bymiljøhave",
     "desc": "Vi afholdt en workshop for 16 personer i byen Chengdu, Kina. Der blev bygget to selvvandende bede af genbrugsmaterialer samt et flaskebaseret kapillarvandingssystem til bydyrkning. Førstesalsterrassen på en café — uden vand i nærheden — blev forvandlet til et produktivt rum, hvilket reducerede vandingsfrekvensen markant. Den tværgenerationelle workshop fremmede udveksling og økologisk dannelse."
+  },
+  "cecosf": {
+    "name": "CECOSF Villa Olímpicas fælleshave", "location": "Ñuñoa",
+    "service": "Agroøkologisk have · Regenerativt design · Miljøundervisning",
+    "desc": "En agroøkologisk fælleshave ved et familiesundhedscenter, designet sammen med fællesskabet: agroøkologiske dyrkningsbede, en kompostbeholder med tre zoner og en lægeurtehave. Projektet har sin egen logbog med 3D-masterplanen, før og efter for hvert rum og plejevagterne."
   }
 }

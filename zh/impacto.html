@@ -1,15 +1,1177 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="zh-Hans">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LivLin</title>
-  <meta name="robots" content="noindex, follow">
-  <link rel="canonical" href="https://www.livlin.cl/impacto.html">
-  <meta http-equiv="refresh" content="0; url=/impacto.html">
-  <script>location.replace("/impacto.html" + location.search + location.hash);</script>
+  <title>影响报告 · LivLin</title>
+  <meta name="description" content="LivLin 影响报告：第一年（2025年11月30日 – 2026年11月30日）的成果、证据与地理影响。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="影响报告 · LivLin">
+  <meta property="og:description" content="LivLin 影响报告：第一年的成果、证据与地理影响。">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/images/ui/logo_livlin_no_text.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css?v=20">
+  <link rel="stylesheet" href="/css/casos.css?v=1">
+  <link rel="stylesheet" href="/css/gestor-trabajos.css?v=1">
+  <link rel="stylesheet" href="/css/espacios-ejemplos.css?v=3">
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <style>
+/* WhatsApp flotante */
+    .wa-float {
+      position: fixed; bottom: 28px; right: 28px; width: 60px; height: 60px;
+      border-radius: 50%; background: #25D366; display: flex; align-items: center;
+      justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.5);
+      z-index: 1000; text-decoration: none; transition: all 0.3s ease;
+      animation: float-bounce 3s ease-in-out infinite;
+    }
+    .wa-float:hover { transform: scale(1.1); animation: none; }
+    .wa-float svg { width: 32px; height: 32px; fill: #fff; }
+    @keyframes float-bounce { 0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)} }
+.ri{
+  --green-light:#7ADAA5; --green-dark:#4FB87E; --teal:#239BA7; --teal-dark:#1A7783;
+  --amber:#E1AA36; --text:#112E4D; --text-soft:#2A4868; --bg:#FAF9F4; --cream:#F6F3E9;
+  --card:#fff; --muted:#506477; --border:#E5E2D5;
+  --shadow:0 8px 32px rgba(17,46,77,.10); --r:20px; --max:1160px;
+}
+.ri *{box-sizing:border-box;margin:0;padding:0}
+.ri{font-family:'Montserrat',sans-serif;color:var(--text);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.ri img{max-width:100%;display:block}
+.ri .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.ri section{padding:clamp(56px,9vw,104px) 0;position:relative}
+.ri .ri-eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.ri h1,.ri h2,.ri h3{line-height:1.15;font-weight:800}
+.ri h2{font-size:clamp(1.7rem,4vw,2.6rem);margin:.4rem 0 1rem}
+.ri .ri-lead{font-size:clamp(1.02rem,1.6vw,1.2rem);color:var(--text-soft);max-width:760px}
+.ri .ri-center{text-align:center}
+.ri .ri-center .ri-lead{margin:0 auto}
+.ri /* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.ri /* hero */
+.ri-hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;
+  background:linear-gradient(180deg,rgba(17,46,77,.25) 0%,rgba(17,46,77,.82) 100%),url('/images/people/francis_bancal_completo.webp') center 20%/cover;padding:0}
+.ri .ri-hero .wrap{padding-bottom:clamp(40px,7vw,84px);padding-top:120px}
+.ri .ri-hero .ri-eyebrow{color:var(--green-light)}
+.ri .ri-hero h1{font-size:clamp(2.6rem,8vw,5.6rem);max-width:900px;margin:.6rem 0 1.2rem}
+.ri .ri-hero h1 em{font-style:normal;color:var(--green-light)}
+.ri .ri-hero p{font-size:clamp(1.05rem,2vw,1.35rem);max-width:700px;color:#EAF3EE;font-weight:400}
+.ri .ri-hero .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.ri .chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:7px 16px;font-size:.85rem;font-weight:600;backdrop-filter:blur(6px)}
+.ri /* big numbers */
+.numbers{background:var(--text);color:#fff}
+.ri .numbers .ri-eyebrow{color:var(--green-light)}
+.ri .grid-n{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:40px}
+.ri .n{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:26px 24px}
+.ri .n b{display:block;font-size:clamp(2.4rem,5vw,3.6rem);font-weight:900;line-height:1;color:var(--green-light)}
+.ri .n b small{font-size:.45em;font-weight:700;margin-left:4px;color:#fff}
+.ri .n span{display:block;margin-top:10px;font-weight:700;font-size:.98rem}
+.ri .n i{display:block;margin-top:4px;font-style:normal;font-size:.82rem;color:#B9CADB;line-height:1.5}
+.ri .note{font-size:.8rem;color:#9FB3C8;margin-top:22px;max-width:820px}
+.ri /* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.ri .story img{border-radius:var(--r);box-shadow:var(--shadow);width:100%;aspect-ratio:4/5;object-fit:cover}
+.ri .story p{margin-bottom:1em;color:var(--text-soft)}
+.ri blockquote.quote{margin:24px 0 24px clamp(0px,4vw,40px);padding:0;max-width:760px;font-size:1.05rem;font-weight:500;line-height:1.7;color:var(--text)}
+.ri blockquote.quote p{margin:0 0 8px;max-width:none;color:var(--text)}
+.ri blockquote.quote cite{display:block;font-style:normal;font-size:.95rem;color:var(--muted)}
+.ri /* timeline */
+.cream{background:var(--cream)}
+.ri .months{display:grid;grid-template-columns:repeat(12,1fr);gap:8px;align-items:end;height:260px;margin-top:40px;padding-bottom:6px;border-bottom:2px solid var(--border)}
+.ri .m{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:3px;position:relative}
+.ri .bar{width:100%;max-width:34px;border-radius:6px 6px 0 0;min-height:0}
+.ri .bar.o{background:var(--green-dark)}
+.ri .bar.t{background:var(--text)}
+.ri .m em{position:absolute;top:-2px;font-size:.7rem;font-weight:700;font-style:normal;color:var(--muted)}
+.ri .labels{display:grid;grid-template-columns:repeat(12,1fr);gap:8px;margin-top:8px;font-size:.72rem;font-weight:600;color:var(--muted);text-align:center}
+.ri .legend{display:flex;gap:20px;margin-top:18px;font-size:.85rem;font-weight:600}
+.ri .legend span:before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.ri .legend .lo:before{background:var(--green-dark)}
+.ri .legend .lt:before{background:var(--text)}
+.ri .hitos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:36px}
+.ri .hito{background:var(--card);border-radius:16px;padding:20px 22px;border:1px solid var(--border)}
+.ri .hito b{display:block;color:var(--teal);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+.ri .hito p{font-size:.92rem;margin-top:6px;color:var(--text-soft)}
+.ri /* services */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:18px;margin-top:40px}
+.ri .card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:26px;box-shadow:0 4px 20px rgba(17,46,77,.05)}
+.ri .card .big{font-size:2.5rem;font-weight:900;color:var(--teal);line-height:1}
+.ri .card h3{font-size:1.05rem;margin:10px 0 6px}
+.ri .card p{font-size:.9rem;color:var(--muted)}
+.ri .card .k{margin-top:12px;font-size:.85rem;font-weight:600;color:var(--text);border-top:1px solid var(--border);padding-top:10px}
+.ri /* before/after */
+.ba{margin-top:46px}
+.ri .ba h3{font-size:1.4rem}
+.ri .ba .sub{color:var(--muted);margin:4px 0 16px;font-size:.95rem}
+.ri .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ri .fig{position:relative;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);background:#ddd}
+.ri .fig img{width:100%;height:auto;display:block}
+.ri .pair .fig img{height:100%;object-fit:cover;aspect-ratio:4/3}
+.ri .fig b{position:absolute;left:12px;top:12px;background:rgba(17,46,77,.85);color:#fff;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:4px 12px;border-radius:99px}
+.ri .fig.hoy b{background:var(--green-dark)}
+.ri .full img{aspect-ratio:auto}
+.ri .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:20px;align-items:start}
+.ri figcaption{font-size:.85rem;color:var(--muted);padding:10px 4px 0}
+.ri /* sistemas naturales */
+.sys{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:36px}
+.ri .s{background:var(--card);border-radius:var(--r);padding:24px;text-align:center;border:1px solid var(--border)}
+.ri .s b{display:block;font-size:2.1rem;font-weight:900;color:var(--green-dark)}
+.ri .s span{font-size:.9rem;color:var(--text-soft);font-weight:600}
+.ri .s i{display:block;font-size:.78rem;color:var(--muted);font-style:normal;margin-top:4px}
+.ri /* cultivo bar */
+.cult{margin-top:30px;background:var(--card);border-radius:var(--r);padding:26px;border:1px solid var(--border)}
+.ri .cbar{display:flex;height:34px;border-radius:99px;overflow:hidden;margin:14px 0 10px;background:var(--cream)}
+.ri .cbar div{height:100%}
+.ri .cl{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:.85rem;font-weight:600}
+.ri .cl span:before{content:"";display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;background:var(--c)}
+.ri /* where */
+.where{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:start;margin-top:36px}
+.ri .tags{display:flex;flex-wrap:wrap;gap:8px}
+.ri .tag{background:var(--card);border:1px solid var(--border);border-radius:99px;padding:6px 14px;font-size:.84rem;font-weight:600}
+.ri .tag.imp{background:var(--green-light);border-color:var(--green-light)}
+.ri .tipos{list-style:none}
+.ri .tipos li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--border);font-weight:600;font-size:.95rem}
+.ri .tipos li b{color:var(--teal)}
+.ri /* next */
+.ri-next{background:linear-gradient(135deg,var(--teal-dark),var(--text));color:#fff}
+.ri .ri-next .ri-eyebrow{color:var(--green-light)}
+.ri .nx{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:36px}
+.ri .nx div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--r);padding:24px}
+.ri .nx h3{font-size:1.05rem;margin-bottom:6px;color:var(--green-light)}
+.ri .nx p{font-size:.92rem;color:#E4EEF4}
+.ri .ri-btn{display:inline-block;margin-top:32px;background:var(--green-light);color:var(--text);padding:14px 30px;border-radius:99px;font-weight:700;text-decoration:none}
+.ri .honest{font-size:.85rem;color:var(--muted);max-width:820px;margin-top:30px}
+.ri .reveal{opacity:0;transform:translateY(22px);transition:.7s ease}
+.ri .reveal.in{opacity:1;transform:none}
+@media(max-width:820px){.ri .story,.ri .where{grid-template-columns:1fr}
+.ri .story img{aspect-ratio:4/3}
+.ri .pair{grid-template-columns:1fr}
+.ri .months{height:200px;gap:4px}}
+.ri .ri-hero .sub1{font-size:clamp(1rem,1.8vw,1.2rem);color:#fff;margin-bottom:10px}
+.ri .ri-hero .corte{margin-top:22px;font-size:.82rem;color:#CFE0E8}
+.ri .geo-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:34px 0 22px}
+.ri .geo-kpi div{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px}
+.ri .geo-kpi b{display:block;font-size:2rem;font-weight:900;color:var(--teal);line-height:1.1}
+.ri .geo-kpi span{font-size:.82rem;color:var(--muted);font-weight:600;line-height:1.35;display:block}
+.ri .geo{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;align-items:stretch}
+.ri .mapbox{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--border);min-height:560px;background:#e8eef0}
+.ri #map{position:absolute;inset:0}
+.ri .maptools{position:absolute;top:12px;right:12px;z-index:500;display:flex;gap:8px;align-items:center;background:rgba(255,255,255,.95);border-radius:99px;padding:6px 14px;font-size:.8rem;font-weight:600;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.ri .maptools button{border:0;background:var(--text);color:#fff;border-radius:99px;padding:5px 12px;font:inherit;font-size:.78rem;cursor:pointer}
+.ri .mapleg{position:absolute;left:12px;bottom:12px;z-index:500;background:rgba(255,255,255,.95);border-radius:12px;padding:8px 14px;font-size:.78rem;font-weight:600;display:flex;flex-direction:column;gap:4px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.ri .d{display:inline-block;width:13px;height:13px;border-radius:50%;vertical-align:-2px;margin-right:6px}
+.ri .d.on{background:var(--text);border:3px solid #fff;box-shadow:0 0 0 1px var(--text)}
+.ri .d.off{background:#fff;border:3px solid var(--amber)}
+.ri .cuencas{display:flex;flex-direction:column;gap:12px}
+.ri .cuenca{all:unset;box-sizing:border-box;cursor:pointer;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;transition:.25s;display:block}
+.ri .cuenca:hover,.ri .cuenca.on{box-shadow:var(--shadow);transform:translateX(3px);background:#fff}
+.ri .ch{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.ri .ch b{font-size:1.02rem;font-weight:800}
+.ri .ch b:before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--c);margin-right:9px}
+.ri .ch span{margin-left:auto;font-size:.8rem;font-weight:700;color:var(--c)}
+.ri .cs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0 8px;font-size:.68rem;color:var(--muted);font-weight:600;line-height:1.25}
+.ri .cs b{display:block;font-size:1.25rem;color:var(--text);font-weight:900}
+.ri .cm{font-size:.78rem;color:var(--muted)}
+.ri .geo2{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;margin-top:40px}
+.ri .geo2 h3{margin-bottom:14px;font-size:1.1rem}
+.ri .hb{display:grid;grid-template-columns:130px 1fr 28px;gap:10px;align-items:center;font-size:.85rem;font-weight:600;margin-bottom:8px}
+.ri .hb>div{position:relative;height:16px;background:#ece8d8;border-radius:99px;overflow:hidden}
+.ri .hb i,.ri .hb u{position:absolute;left:0;top:0;bottom:0;border-radius:99px}
+.ri .hb i{background:var(--green-light)}
+.ri .hb u{background:var(--text)}
+.ri .hb b{text-align:right;color:var(--teal)}
+.ri .hbl{font-size:.75rem;color:var(--muted);margin-top:8px}
+.ri .hbl i,.ri .hbl u{display:inline-block;width:11px;height:11px;border-radius:3px;margin:0 5px 0 12px;vertical-align:-1px}
+.ri .hbl i{background:var(--green-light);margin-left:0}
+.ri .hbl u{background:var(--text)}
+.ri .tablewrap{overflow-x:auto;margin-top:12px}
+.ri .tbl{width:100%;border-collapse:collapse;font-size:.9rem;background:var(--card);border-radius:14px;overflow:hidden}
+.ri .tbl th{text-align:left;background:var(--text);color:#fff;padding:10px 14px;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+.ri .tbl td{padding:9px 14px;border-bottom:1px solid var(--border)}
+.ri .tbl tr.tc td{font-weight:800;background:#f3f1e6}
+.ri .tbl tr.tc i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--c);margin-right:8px}
+.ri .pop{font-family:'Montserrat',sans-serif;font-size:.82rem;line-height:1.45}
+.ri .pop span{color:#506477}
+.ri .pop hr{border:0;border-top:1px solid #e5e2d5;margin:6px 0}
+.ri .metodo{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:30px}
+.ri .metodo div{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 22px}
+.ri .metodo h3{font-size:1rem;color:var(--teal);margin-bottom:6px}
+.ri .metodo p{font-size:.9rem;color:var(--text-soft)}
+@media(max-width:900px){.ri .geo,.ri .geo2{grid-template-columns:1fr}
+.ri .mapbox{min-height:420px}
+.ri .leaflet-bar a{width:40px!important;height:40px!important;line-height:40px!important}
+.ri .maptools{padding:4px 6px 4px 14px;gap:12px}
+.ri .maptools label{padding:10px 0;display:inline-flex;align-items:center;gap:6px}
+.ri .maptools button{padding:11px 16px;font-size:.85rem}
+.ri .cuenca{padding:18px}
+.ri .tbl{table-layout:fixed}
+.ri .tbl th:nth-child(1){width:34%}
+.ri .tbl th:nth-child(2){width:32%}
+.ri .tbl th:nth-child(3),.ri .tbl th:nth-child(4){width:17%}
+.ri .tbl td{overflow-wrap:anywhere}
+.ri .tbl th,.ri .tbl td{padding:9px 6px;font-size:.78rem}
+.ri .tbl th{font-size:.64rem;letter-spacing:.02em}
+.ri .hb{grid-template-columns:105px 1fr 24px}}
+@media(max-width:600px){.ri .ri-hero .wrap{padding-bottom:110px}
+.ri .ri-hero{min-height:82vh}
+.ri .geo-kpi{grid-template-columns:repeat(2,1fr)}}
+.ri .hero-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px;max-width:1040px}
+.ri .hk{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.34);border-radius:18px;padding:18px 18px 16px;backdrop-filter:blur(8px)}
+.ri .hk b{display:block;font-size:clamp(2rem,4.6vw,3.2rem);font-weight:900;line-height:1;color:var(--green-light)}
+.ri .hk span{display:block;margin-top:8px;font-size:.88rem;font-weight:700;line-height:1.3}
+.ri .hk i{display:block;margin-top:4px;font-style:normal;font-size:.74rem;color:#D3E0EA;line-height:1.4}
+.ri .pregunta{font-size:clamp(1.25rem,2.4vw,1.7rem);font-weight:800;line-height:1.3;color:var(--text);margin-bottom:.8em}
+.ri .retos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:8px 0 26px}
+.ri .retos div{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px 20px}
+.ri .retos b{display:block;font-size:.98rem;line-height:1.3}
+.ri .retos span{display:block;margin-top:6px;font-size:.85rem;color:var(--muted)}
+.ri .story-p{max-width:820px;color:var(--text-soft);margin-bottom:10px}
+.ri .celebra{background:linear-gradient(135deg,#E7F6EE,#F6F3E9);border-radius:var(--r);padding:clamp(24px,4vw,44px);margin-top:20px}
+.ri .celebra p{max-width:820px;margin-bottom:.9em;color:var(--text-soft)}
+.ri .celebra blockquote.quote{font-size:clamp(1.05rem,1.8vw,1.2rem)}
+.ri .niveles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:32px}
+.ri .nivel{border:1px solid var(--border);background:var(--card);border-radius:16px;padding:16px 18px;opacity:.78}
+.ri .nivel b{display:block;font-size:1.05rem;color:var(--muted)}
+.ri .nivel span{display:block;margin-top:4px;font-size:.82rem;color:var(--muted);line-height:1.45}
+.ri .nivel.on{opacity:1;border-color:var(--green-dark)}
+.ri .nivel.on b{color:var(--green-dark)}
+.ri .nivel.on2{opacity:1;background:var(--text);border-color:var(--text)}
+.ri .nivel.on2 b{color:var(--green-light)}
+.ri .nivel.on2 span{color:#D3E0EA}
+.ri .sub-h{margin:40px 0 14px;font-size:1.25rem}
+.ri .premisas{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.ri .prem{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:22px}
+.ri .prem em{font-style:normal;font-size:.72rem;font-weight:800;letter-spacing:.12em;color:var(--teal)}
+.ri .prem h4{font-size:1.02rem;line-height:1.3;margin:6px 0 8px}
+.ri .prem p{font-size:.86rem;color:var(--muted);margin-bottom:10px}
+.ri .prem .ev{border-top:1px solid var(--border);padding-top:10px;font-size:.88rem;font-weight:600;color:var(--text)}
+.ri .prem .ev b{color:var(--teal)}
+.ri .ruta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.88rem;font-weight:700}
+.ri .ruta span{background:var(--card);border:1px solid var(--border);border-radius:99px;padding:8px 16px}
+.ri .ruta i{font-style:normal;color:var(--muted)}
+.ri .ruta .fin{background:var(--green-dark);border-color:var(--green-dark);color:#fff}
+.ri .flor{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin:30px 0 10px}
+.ri .flor-svg svg{width:100%;height:auto;max-width:520px;display:block;margin:0 auto}
+.ri .flor-leg{display:flex;flex-direction:column;gap:6px;font-size:.9rem;font-weight:700;margin-bottom:14px}
+.ri .flor-leg i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+.ri .flor-leg small{font-weight:500;color:var(--muted);margin-left:6px}
+.ri .flor-lista{list-style:none;counter-reset:p;display:grid;gap:4px;margin-bottom:14px}
+.ri .flor-lista li{counter-increment:p;font-size:.88rem;font-weight:600;display:flex;gap:10px;align-items:center}
+.ri .flor-lista li:before{content:counter(p);flex:none;width:24px;height:24px;border-radius:50%;background:var(--text);color:#fff;font-size:.74rem;font-weight:800;display:inline-flex;align-items:center;justify-content:center}
+.ri .flor-insight{background:#E7F6EE;border-radius:14px;padding:14px 16px;font-size:.9rem;font-weight:600;color:var(--text)}
+.ri .petalos{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:18px;margin-top:30px}
+.ri .pet{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:12px}
+.ri .pet-h{display:flex;gap:12px;align-items:flex-start}
+.ri .pet-h .pnum{flex:none;width:34px;height:34px;border-radius:50%;background:var(--text);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.ri .pet-h h3{font-size:1.08rem;line-height:1.25}
+.ri .pet-h small{display:block;font-size:.78rem;color:var(--muted);font-weight:500;margin-top:2px}
+.ri .etapa{font-size:.84rem;line-height:1.45}
+.ri .etapa .tt{display:flex;justify-content:space-between;gap:8px;font-weight:800;font-size:.8rem}
+.ri .etapa .tt b{color:var(--c)}
+.ri .etapa .bar2{height:8px;border-radius:99px;background:#ece8d8;margin:5px 0 6px;overflow:hidden}
+.ri .etapa .bar2 i{display:block;height:100%;background:var(--c);border-radius:99px}
+.ri .etapa p{color:var(--muted);font-size:.82rem}
+.ri .pet-casos{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.ri .pet-casos span{background:#E7F6EE;color:#1B6B45;border-radius:99px;padding:4px 11px;font-size:.74rem;font-weight:700}
+@media(max-width:900px){.ri .hero-kpis{grid-template-columns:repeat(2,1fr)}
+.ri .niveles{grid-template-columns:1fr 1fr}
+.ri .flor{grid-template-columns:1fr}
+.ri .petalos{grid-template-columns:1fr}}
+@media(max-width:600px){.ri .hk{padding:14px}
+.ri .hk i{display:none}
+.ri .hk span{font-size:.78rem}
+.ri .niveles{grid-template-columns:1fr}
+.ri .pet{padding:20px}}
+.ri .retos{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.ri .reto{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.ri .reto em{font-style:normal;font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ri .reto b{font-size:1rem;line-height:1.3}
+.ri .reto span{font-size:.85rem;color:var(--muted);line-height:1.45}
+.ri .reto .loc{margin-top:auto;border-top:1px solid var(--border);padding-top:10px;font-size:.86rem;font-weight:600;color:var(--text);line-height:1.4}
+.ri .reto .loc small{display:block;font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:3px}
+.ri .cierre-q{margin:44px auto 8px;font-weight:800;font-style:normal;color:var(--teal-dark);max-width:880px;text-align:center;font-size:clamp(1.5rem,3.4vw,2.3rem);line-height:1.25;letter-spacing:-.01em}
+.ri .trans-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 24px;margin-top:22px;align-items:start}
+.ri .trans{margin:0;background:var(--card);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.ri .trans img{display:block;width:100%;height:auto;background:#e9efe9}
+.ri .trans figcaption{display:flex;gap:14px;align-items:flex-start;padding:16px 20px 20px;font-size:.9rem;color:var(--text-soft);line-height:1.5}
+.ri .trans .tn{flex:none;font-weight:900;font-size:1.7rem;line-height:1;color:var(--green-dark)}
+.ri .trans b{display:block;font-size:1.05rem;color:var(--text)}
+.ri .trans small{display:block;font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--teal);font-weight:700;margin:3px 0 6px}
+.ri .trans p{margin:0}
+.ri .trans.wide{grid-column:1/-1}
+.ri .trans.vert{grid-column:1/-1;display:grid;grid-template-columns:minmax(220px,340px) 1fr;align-items:center}
+.ri .trans.vert figcaption{padding:28px 32px;font-size:1rem}
+.ri .trans.vert .tn{font-size:2.4rem}
+@media(max-width:760px){.ri .trans-grid{grid-template-columns:1fr}
+.ri .trans.vert{grid-template-columns:1fr}
+.ri .trans.vert img{max-width:340px;margin:0 auto}
+.ri .trans.vert figcaption{padding:16px 20px 20px;font-size:.9rem}
+.ri .trans.vert .tn{font-size:1.7rem}}
+.ri .flor-ref{margin-top:16px;font-weight:600;color:var(--text)}
+.ri .flor-ref a{color:var(--teal-dark);text-decoration:underline;text-underline-offset:3px}
+.ri .flor-ref small{display:block;margin-top:4px;font-weight:400;font-size:.8rem;color:var(--muted)}
+.ri .nivel em{display:block;font-style:normal;font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.ri .nivel.on2 em{color:var(--green-light)}
+.ri .nivel u{display:block;text-decoration:none;margin-top:10px;padding-top:8px;border-top:1px solid var(--border);font-size:.78rem;line-height:1.4;color:var(--text-soft)}
+.ri .nivel.on2 u{border-top-color:rgba(255,255,255,.25);color:#E4EEF4}
+.ri .flor-x{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:34px;align-items:start;margin:30px 0 10px}
+.ri .flor-x-izq{position:sticky;top:90px}
+.ri .flor-svg svg{width:100%;height:auto;max-width:540px;display:block;margin:0 auto}
+.ri .flor-hint{text-align:center;margin:4px 0 14px;font-size:.92rem;color:var(--text-soft)}
+.ri .petalo{cursor:pointer;transition:opacity .2s}
+.ri .petalo:not(.on){opacity:.78}
+.ri .petalo:hover{opacity:1}
+.ri .petalo:focus{outline:none}
+.ri .petalo:focus-visible ellipse:first-child{stroke:#4FB87E;stroke-width:3}
+.ri .flor-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;justify-content:center}
+.ri .fchip{border:1px solid var(--border);background:var(--card);border-radius:99px;padding:8px 14px 8px 8px;font:inherit;font-size:.8rem;font-weight:600;color:var(--text);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.ri .fchip b{width:24px;height:24px;border-radius:50%;background:var(--text);color:#fff;font-size:.74rem;display:inline-flex;align-items:center;justify-content:center}
+.ri .fchip.on{background:var(--text);color:#fff;border-color:var(--text)}
+.ri .fchip.on b{background:var(--green-dark)}
+.ri .flor-x-der{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:clamp(20px,3vw,30px);box-shadow:var(--shadow);min-height:420px}
+.ri .fp-h{display:flex;gap:12px;align-items:flex-start}
+.ri .fp-h h3{font-size:1.15rem;line-height:1.25}
+.ri .fp-h small{display:block;font-size:.76rem;color:var(--muted);font-weight:500;margin-top:3px;line-height:1.45}
+.ri .fp-intro{margin:12px 0 4px;font-size:.95rem;line-height:1.6;color:var(--text-soft)}
+.ri .fp-h .pnum{flex:none;width:36px;height:36px;border-radius:50%;background:var(--text);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.ri .ftabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ri .ftab{border:1px solid var(--border);background:#faf9f4;border-radius:14px;padding:10px 12px;text-align:left;font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:2px;transition:.2s}
+.ri .ftab b{font-size:.78rem;color:var(--text)}
+.ri .ftab span{font-size:.72rem;color:var(--muted);font-weight:600}
+.ri .ftab i{display:block;height:6px;border-radius:99px;background:#e6e2d2;margin-top:6px;overflow:hidden}
+.ri .ftab i u{display:block;height:100%;background:var(--c);text-decoration:none;border-radius:99px}
+.ri .ftab.on{background:#fff;border-color:var(--c);box-shadow:0 0 0 2px var(--c) inset}
+.ri .fp-desc{font-size:.84rem;color:var(--muted);margin:12px 0 10px;line-height:1.5}
+.ri .fp-desc b{color:var(--text)}
+.ri .fp-q{width:100%;height:42px;border:1px solid var(--border);border-radius:99px;padding:0 16px;font:inherit;font-size:.88rem;margin-bottom:10px;background:#fff}
+.ri .fp-q:focus{outline:2px solid var(--teal);outline-offset:1px}
+.ri .ac-lista{list-style:none;display:grid;gap:8px}
+.ri .ac-lista li{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;background:#faf9f4;border-radius:12px}
+.ri .ac-n{flex:none;min-width:30px;height:30px;border-radius:99px;color:#fff;font-weight:800;font-size:.82rem;display:flex;align-items:center;justify-content:center;padding:0 8px}
+.ri .ac-lista b{display:block;font-size:.9rem;line-height:1.35}
+.ri .ac-lista small{display:block;font-size:.74rem;color:var(--muted);margin-top:1px}
+.ri .ac-esp{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.ri .ac-esp em{font-style:normal;background:#E7F6EE;color:#1B6B45;border-radius:99px;padding:3px 10px;font-size:.72rem;font-weight:700}
+.ri .ac-vacio{font-size:.9rem;color:var(--muted);padding:14px 4px}
+.ri .fp-mas{margin-top:12px;border:0;background:var(--teal-dark);color:#fff;border-radius:99px;padding:11px 22px;font:inherit;font-weight:700;cursor:pointer}
+.ri .fp-mas:hover{background:var(--text)}
+@media(max-width:900px){.ri .flor-x{grid-template-columns:1fr}
+.ri .flor-x-izq{position:static}
+.ri .flor-x-der{min-height:0}}
+@media(max-width:520px){.ri .ftabs{grid-template-columns:1fr}
+.ri .ftab{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.ri .ftab i{flex-basis:100%;margin-top:2px}}
+.ri .ri-index{position:static !important;top:auto !important;transform:none !important;background:#FAF9F4;border-bottom:1px solid var(--border);border-top:1px solid var(--border)}
+.ri .ri-top{position:fixed;left:18px;bottom:22px;z-index:900;background:var(--text);color:#fff;font-weight:700;font-size:.85rem;padding:11px 16px;border-radius:999px;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.22);opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s}
+.ri .ri-top.on{opacity:1;pointer-events:auto;transform:none}
+.ri .ri-top:hover{background:var(--teal-dark);color:#fff}
+.ri .ri-index-in{max-width:var(--max);margin:0 auto;padding:0 20px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.ri .ri-index-in::-webkit-scrollbar{display:none}
+.ri .ri-index a{flex:none;padding:12px 12px;font-size:.8rem;font-weight:700;color:var(--text-soft);border-bottom:3px solid transparent;text-decoration:none}
+.ri .ri-index a:hover{color:var(--teal)}
+.ri .ri-index a.act{color:var(--text);border-bottom-color:var(--green-dark)}
+.ri .ri-index a.ri-index-res{margin-left:auto;color:var(--teal-dark)}
+.ri section[id]{scroll-margin-top:90px}
+.ri .ri-index{scroll-margin-top:90px}
+.ri .ri-hero .corte-link{display:inline-block;margin-top:10px;color:#7ADAA5;font-weight:700;font-size:.9rem;text-decoration:underline;text-underline-offset:3px}
+.ri .flor-svg svg{max-width:620px;filter:drop-shadow(0 8px 22px rgba(17,46,77,.10))}
+.ri .petalo{cursor:pointer;transition:opacity .2s,filter .2s}
+.ri .petalo:not(.on){opacity:.96}
+.ri .petalo:hover{filter:brightness(1.06) saturate(1.1)}
+.ri .petalo-nombre{font-family:'Montserrat',sans-serif;font-weight:800;font-size:15px;fill:#232323;paint-order:stroke;stroke:rgba(255,255,255,.55);stroke-width:3.5px;stroke-linejoin:round;letter-spacing:.01em}
+.ri .flor-leg .flor-leg-t{font-size:.82rem;color:var(--muted);margin:0 0 4px;font-weight:600}
+.ri .flor-leg i.ln{display:inline-block;width:30px;height:14px;border-radius:99px;margin-right:10px;vertical-align:-2px;background:#9aa3ad}
+.ri .flor-leg i.ln1{background:#c9d0d6}
+.ri .flor-leg i.ln2{background:#8a96a3}
+.ri .flor-leg i.ln3{background:#3a4654}
+.ri .fchip{border-color:var(--pc);background:color-mix(in srgb,var(--pc) 35%,#fff)}
+.ri .fchip b{background:var(--pd)}
+.ri .fchip.on{background:var(--pd);border-color:var(--pd);color:#fff}
+.ri .fchip.on b{background:var(--pc);color:#222}
+.ri .ftab.on{box-shadow:0 0 0 2px var(--c) inset}
+@media(max-width:520px){.ri .petalo-nombre{font-size:19px;stroke-width:5px}}
+.ri .flor-leg i.ln{width:34px;height:12px}
+.ri .petalo-nombre{font-size:12.5px;fill:#202020;stroke:rgba(255,255,255,.7);stroke-width:3px;letter-spacing:.01em}
+.ri .pet-num{font-family:'Montserrat',sans-serif;font-weight:800;font-size:13px;fill:#202020;paint-order:stroke;stroke:rgba(255,255,255,.75);stroke-width:3px}
+.ri .petalo.on .pet-base{filter:saturate(1.15)}
+@media(max-width:520px){.ri .petalo-nombre{font-size:16px;stroke-width:4px}
+.ri .pet-num{font-size:21px;stroke-width:4px}}
+.ri .ftab-n{font-size:1.15rem!important;font-weight:900;color:var(--text)!important;line-height:1.1}
+.ri .ftab-n small{font-size:.7rem;font-weight:600;color:var(--muted);margin-left:2px}
+.ri .flor-insight{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:20px 22px;margin-top:22px;font-weight:400}
+.ri .flor-insight .rk-t{font-size:.92rem;color:var(--text);margin:0 0 14px;font-weight:600}
+.ri .rk-g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ri .rk-g h4{font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dark);margin:0 0 6px}
+.ri .rk-g ol{margin:0 0 14px;padding-left:18px;font-size:.86rem}
+.ri .rk-g li{margin-bottom:3px}
+.ri .rk-g li span{float:right;font-weight:800;color:var(--text)}
+@media(max-width:800px){.ri .rk-g{grid-template-columns:1fr;gap:6px}}
+.ri .flor-leg i.cap{display:inline-block;width:34px;height:14px;border-radius:99px;margin-right:10px;vertical-align:-2px}
+.ri .flor-leg i.cap1{background:#6b6a52}
+.ri .flor-leg i.cap2{background:#b3b08a}
+.ri .flor-leg i.cap3{background:#e6e4c7;border:1.5px dashed #9a9878}
+.ri .petalo-nombre{font-size:13.5px;stroke-width:3.5px}
+.ri .flor-det{margin-top:18px}
+.ri .flor-det summary{cursor:pointer;font-weight:700;color:var(--teal-dark);padding:10px 4px;list-style:none}
+.ri .flor-det summary::before{content:"+ ";font-weight:900}
+.ri .flor-det[open] summary::before{content:"– "}
+.ri .flor-det .flor-insight{margin-top:8px}
+@media(max-width:520px){.ri .petalo-nombre{font-size:17px;stroke-width:4.5px}}
+.ri .flor-svg svg{max-width:640px;filter:none}
+.ri .petalo{cursor:pointer;transition:opacity .2s}
+.ri .petalo:hover path{fill-opacity:.5}
+.ri .petalo:focus{outline:none}
+.ri .petalo:focus-visible path{stroke:#2b2b2b;stroke-width:3}
+.ri .rad-nombre{font-family:'Montserrat',sans-serif;font-weight:800;font-size:15px;fill:var(--pc,#222);cursor:pointer}
+.ri .petalo-etq.on .rad-nombre{text-decoration:underline;text-underline-offset:4px}
+.ri .rad-esc{font-size:12px;fill:#8895a1;font-weight:700}
+.ri .flor-leg i.ln{width:34px;height:12px}
+@media(max-width:520px){.ri .rad-nombre{font-size:19px}
+.ri .rad-esc{font-size:18px}}
+.ri .retos{grid-template-columns:1fr;gap:14px}
+.ri .reto{flex-direction:row;align-items:stretch;gap:0;padding:0;overflow:hidden}
+.ri .reto .reto-ev{flex:1.7;border:0;border-radius:0;background:transparent;padding:20px 24px;display:flex;flex-direction:column;gap:6px}
+.ri .reto-ev b{font-size:1.1rem}
+.ri .reto-ev p{margin:0;font-size:.95rem;line-height:1.55;color:var(--text-soft)}
+.ri .reto .fuente{font-size:.78rem;color:var(--muted);line-height:1.4;margin-top:2px}
+.ri .reto .fuente a{color:var(--teal-dark);text-decoration:underline;text-underline-offset:2px}
+.ri .reto .loc{flex:1;margin:0;border:0;border-radius:0;border-left:1px solid var(--border);background:var(--cream);padding:20px 22px;display:flex;flex-direction:column;justify-content:center;font-size:.92rem}
+@media(max-width:720px){.ri .reto{flex-direction:column}
+.ri .reto .loc{border-left:0;border-top:1px solid var(--border)}}
+.ri{overflow-x:hidden}.ri p{color:inherit}.ri h1,.ri h2,.ri h3{color:inherit;letter-spacing:-.01em;font-family:'Montserrat',sans-serif}
+.ri .ri-hero h1{font-size:clamp(2.6rem,8vw,5.6rem)}.ri h2{font-size:clamp(1.7rem,4vw,2.6rem)}.ri h3{font-size:1.05rem}
+
+</style>
+  <link rel="canonical" href="https://www.livlin.cl/zh/impacto.html">
+  <link rel="alternate" hreflang="es" href="https://www.livlin.cl/impacto.html">
+  <link rel="alternate" hreflang="en" href="https://www.livlin.cl/en/impacto.html">
+  <link rel="alternate" hreflang="da" href="https://www.livlin.cl/da/impacto.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://www.livlin.cl/zh/impacto.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.livlin.cl/impacto.html">
+  <meta property="og:url" content="https://www.livlin.cl/zh/impacto.html">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="es_CL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="da_DK">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://www.livlin.cl/images/og/zh/og-impacto.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <script>window.LIVLIN_LANG="zh-CN";</script>
+  <script src="/js/impacto-i18n.zh-CN.js?v=1"></script>
 </head>
 <body>
-  <p>El sitio de LivLin está disponible en español: <a href="/impacto.html">continuar</a>.</p>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation">
+    <div class="nav-inner">
+      <span class="nav-logo" aria-label="LivLin">
+        <img src="/images/ui/logo_livlin_with_text.webp" alt="LivLin">
+      </span>
+      <button class="nav-toggle" aria-label="切换菜单" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+      <div class="nav-lang" data-lang-switch>
+          <button class="nav-lang-btn" aria-haspopup="listbox" aria-expanded="false">🌐 中文</button>
+          <ul class="nav-lang-dropdown" role="listbox"><li><a href="/impacto.html" hreflang="es" lang="es" data-lang="es">ES — Español</a></li><li><a href="/en/impacto.html" hreflang="en" lang="en" data-lang="en">EN — English</a></li><li><a href="/da/impacto.html" hreflang="da" lang="da" data-lang="da">DA — Dansk</a></li><li><a href="/zh/impacto.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="true" data-lang="zh-CN">中文 — 简体中文</a></li></ul>
+        </div>
+      <ul class="nav-links" id="primary-nav">
+        <li><a href="/index.html">首页</a></li>
+        <li class="nav-item-dropdown">
+          <a href="/index.html#lineas">行动方向</a>
+          <ul class="dropdown-menu">
+            <li><a href="/servicios/conversacion-orientacion.html">免费在线咨询</a></li>
+            <li><a href="/servicios/visita-diagnostica.html">诊断访问</a></li>
+            <li><a href="/servicios/diseno-regenerativo.html">再生设计</a></li>
+            <li><a href="/servicios/huerto-urbano.html">城市农业生态菜园</a></li>
+            <li><a href="/servicios/educacion-ambiental.html">环境教育</a></li>
+            <li><a href="/servicios/facilitacion-organizacional.html">组织引导促进</a></li>
+            <li><a href="/servicios/monitoreo.html">监测、评估与学习（MEL）</a></li>
+            <li><a href="/servicios/soluciones-digitales.html">数字解决方案开发</a></li>
+          
+            <li><a href="/servicios.html">查看所有服务</a></li>
+          </ul>
+        </li>
+        <li class="nav-item-dropdown">
+          <a href="/huertacomunitaria/cecosfvillaolimpica/index.html">项目日志</a>
+          <ul class="dropdown-menu">
+            <li><a href="/huertacomunitaria/cecosfvillaolimpica/index.html">CECOSF Villa Olímpica 社区菜园</a></li>
+            <li><a href="/bitacoras/plan-maestro-bancales.html">公寓中的自动灌溉种植畦</a></li>
+            <li><a href="/zh/impacto.html#casos">所有已完成的工作</a></li>
+          </ul>
+        </li>
+        <li><a href="/zh/impacto.html">影响报告</a></li>
+        <li><a href="/index.html#descarga">资源</a></li>
+        <li><a href="/contacto.html" class="nav-cta-green">联系</a></li>
+        <li><a href="https://livlin.streamlit.app/" target="_blank" rel="noopener" class="nav-cta-platform">会员入口</a></li>
+      </ul>
+    </div>
+  </nav>
+
+<div class="ri">
+<header class="ri-hero">
+<span id="inicio"></span>
+  <div class="wrap">
+    <div class="ri-eyebrow">LivLin</div>
+    <h1> <em>影响报告</em></h1>
+    <p class="sub1"><b id="h-periodo"></b></p>
+    <p>一年来帮助自然疗愈：我们做了什么、和谁一起、在哪里，以及每个空间发生了什么变化。</p>
+    <div class="hero-kpis" id="h-kpis"></div>
+    <div class="corte">数据更新至 <b id="h-corte"></b></div>
+    <p class="corte" id="h-ajuste" style="margin-top:6px"></p>
+    <a class="corte-link" href="/zh/impacto-resumen.html">用于申请的一页摘要 →</a>
+  </div>
+</header>
+
+<nav class="ri-index" id="ri-index" aria-label="报告内容">
+  <div class="ri-index-in">
+    <a href="#inicio">成果</a><a href="#tierra">种植</a><a href="#historia" data-s="historia marco">再生</a><a href="#petalos" data-s="petalos servicios">行动</a><a href="#territorio">区域</a><a href="#evidencia" data-s="evidencia casos">证据</a><a href="#metodo">方法</a>
+    <a href="/zh/impacto-resumen.html" class="ri-index-res">一页摘要 →</a>
+  </div>
+</nav>
+<a href="#ri-index" class="ri-top" id="ri-top" aria-label="返回报告目录">↑ 目录</a>
+
+<section class="numbers" id="numeros">
+  <div class="wrap">
+    <div class="ri-eyebrow">成果</div>
+    <h2>第一年的更多成果</h2>
+    <p class="ri-lead" style="color:#D3E0EA">每个数字都来自“再生探究”平台，我们在那里记录每个项目、工作坊和进展。</p>
+    <div class="grid-n" id="grid-n"></div>
+    <p class="note">“受影响人数”统计居住在每个空间的人：在诊断与设计层面，指所有陪伴过的空间；在实施层面，仅指已经建成或安装了设施的空间。免费在线咨询和工作坊另行统计，同一个人可能参与多项活动。</p>
+    <p class="note" id="n-ajuste"></p>
+  </div>
+</section>
+
+<!-- ============ LO QUE CAMBIÓ EN LA TIERRA ============ -->
+<section class="cream" id="tierra">
+  <div class="wrap reveal">
+    <div class="ri-eyebrow">种植 · 土地上发生的变化</div>
+    <h2>农业生态种植、堆肥、水与树木</h2>
+    <p class="ri-lead">城市农业生态种植的实践：不使用合成投入品的农业生态菜园和食物，在我们陪伴的空间里通过堆肥和节水来闭合循环。</p>
+    <div class="cult">
+      <b>我们陪伴的空间中的城市农业生态种植面积</b>
+      <div class="cbar" aria-label="种植面积"><div id="cb-base" style="background:#4FB87E"></div><div id="cb-nuevo" style="background:#112E4D"></div></div>
+      <div class="cl" id="cb-leg"></div>
+    </div>
+    <div class="sys" id="sys"></div>
+  </div>
+</section>
+
+<!-- ============ HISTORIA ============ -->
+<section id="historia">
+  <div class="wrap story reveal">
+    <div>
+      <div class="ri-eyebrow">再生 · LivLin 的故事</div>
+      <h2>我们从一个问题开始</h2>
+      <p class="pregunta">我们如何为解决气候危机的方案贡献力量？</p>
+      <p>主要是基于自然的解决方案。并在此基础上设计一种结构，推动我们迈向可持续、再生的当下愿景。对未来亦然。</p>
+      <p>LivLin 的初衷，是把世界各地正在尝试做这件事的人连接起来，从本地的解决方案出发，回应全球性的挑战。</p>
+    </div>
+    <img src="/images/hero/5_bancal_tomates_grandes.webp" alt="LivLin 种植的番茄畦">
+  </div>
+  <div class="wrap reveal">
+    <h3 class="sub-h">我们面对的全球挑战</h3>
+    <div class="retos" id="retos"></div>
+    <p class="cierre-q">我们的行动如何影响我们自己、社区和地球？</p>
+  </div>
+  <div class="wrap reveal">
+    <div class="celebra">
+      <div class="ri-eyebrow">这第一年</div>
+      <p>这一年里，所有项目都帮助强化了 LivLin 的工作工具：针对每种情况创建、测试并改进它们。流程一次比一次更顺畅、更快，也更有雄心，向更多可能性敞开。</p>
+      <p>LivLin 的所有工作领域都开展了行动。 <b>这值得庆祝。</b></p>
+      <blockquote class="quote"><p>愿景正在变为现实。有影响，有影响的证据，也有梦想正在推进的证据。与此同时，新的机会正在出现，让我们继续改进，进一步扩大影响。</p><cite>（Francis，2026年11月）</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARCO INTERPRETATIVO ============ -->
+<section class="cream" id="marco">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="ri-eyebrow">再生 · 解读框架</div>
+      <h2>我们如何解读这些影响：从维持到再生</h2>
+      <p class="ri-lead">为了解读这些成果，我们采用这篇出版物的视角： <i>再生理念导论</i> （Mason Bustos，2025，LivLin），该方法以再生设计（Mang &amp; Reed，2012）、永续农业（Holmgren，2020）和 Wahl（2020）的视角为基础。 <a href="https://doi.org/10.17605/OSF.IO/UCDEH" target="_blank" rel="noopener">阅读该出版物 →</a></p>
+      <p class="ri-lead" style="margin-top:12px">它的核心思想很简单：并非所有行动都以同样的方式改变一个地方。有些只是让一切照常运转；有些避免情况恶化；有些则开启新的可能。根据该出版物，行动分为四个层次：</p>
+    </div>
+
+    <div class="niveles reveal">
+      <div class="nivel"><em>第 1 级</em><b>运营</b><span>让一切照常运转。</span><u>例如：达到最低环保标准。</u></div>
+      <div class="nivel"><em>第 2 级</em><b>维持</b><span>通过小幅效率改进，避免情况恶化。</span><u>例如：基本的回收利用或偶尔的节能。</u></div>
+      <div class="nivel on"><em>第 3 级</em><b>改善</b><span>开启新的可能，让更多人加入并学习。</span><u>例如：学习使用菜园和堆肥的工作坊。</u></div>
+      <div class="nivel on2"><em>第 4 级</em><b>再生</b><span>提升场所的生命力，培育它的全部潜力。</span><u>例如：社区菜园和堆肥带来更有活力的土壤、更多物种和更多人与人的相遇。</u></div>
+    </div>
+    <p class="honest" style="margin-top:14px">再生，是从“让某样东西运转”转向培育它的潜力：不只是维持一座菜园，而是把它变成学习、生物多样性和相互关怀的场所；不只是处理废弃物，而是把它变成肥料，变成学习的机会。因此，在这份报告中，我们关注每个空间达到了哪个层次，以及它的潜力已经有多少开始绽放。</p>
+
+
+    <h3 class="sub-h reveal">四个前提，以及我们在第一年看到的</h3>
+    <div class="premisas reveal" id="premisas"></div>
+
+  </div>
+</section>
+
+<!-- ============ FLOR DE LA PERMACULTURA ============ -->
+<section id="petalos">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="ri-eyebrow">行动 · 永续农业之花</div>
+      <h2>七片花瓣：已发现的、已规划的与已实施的</h2>
+      <p class="ri-lead">大卫·霍姆格伦（David Holmgren）的永续农业之花，是一张按七个领域（即七片花瓣）组织的日常生活地图。中心是伦理与设计原则；从那里出发，路径呈螺旋式展开：从个人和本地开始，逐步走向集体与全球。</p>
+      <p class="ri-lead" style="margin-top:12px">在 LivLin，我们一片花瓣一片花瓣地解读每个空间。先诊断已有的，再设计可能绽放的，最后陪伴所实施的。计划是一张可能性地图；已实施的，则是它正在绽放的证明。</p>
+      <p class="flor-ref">想了解更多? <a href="https://files.permacultureprinciples.com/downloads/Pc_Flower_Poster_ES.pdf" target="_blank" rel="noopener">查看永续农业之花海报（西班牙语）→</a><br><small>海报改编自大卫·霍姆格伦（David Holmgren）的著作， <i>Permaculture: Principles &amp; Pathways Beyond Sustainability</i>.</small></p>
+    </div>
+    <div class="flor-x reveal">
+      <div class="flor-x-izq">
+        <div class="flor-svg" id="flor-svg"></div>
+        <p class="flor-hint"><b>点击一片花瓣</b> 即可逐一查看其中的行动。</p>
+        <div class="flor-leg">
+          <p class="flor-leg-t">离中心越远，花瓣越成熟（0 到 10）：</p>
+          <span><i class="ln" style="background:#E1AA36"></i><b>初始状态</b> <small>场所原有的</small></span>
+          <span><i class="ln" style="background:#112E4D"></i><b>当前状态</b> <small>已经取得的</small></span>
+          <span><i class="ln" style="background:#239BA7"></i><b>未来潜力</b> <small>可以成为的样子</small></span>
+        </div>
+        <div class="flor-chips" id="flor-lista" role="group" aria-label="选择花瓣"></div>
+      </div>
+      <div class="flor-x-der" id="flor-panel" aria-live="polite"></div>
+    </div>
+    <details class="flor-det"><summary>查看得分详情</summary><div class="flor-insight" id="flor-insight"></div></details>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="ri-center reveal">
+      <div class="ri-eyebrow">行动 · 行动领域</div>
+      <h2>陪伴一个空间的八种方式</h2>
+      <p class="ri-lead">LivLin 的每一条工作线在第一年都取得了成果。</p>
+    </div>
+    <div class="svc reveal" id="svc"></div>
+  </div>
+</section>
+
+<!-- ============ IMPACTO GEOGRÁFICO ============ -->
+<section class="cream" id="territorio">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="ri-eyebrow">地理影响</div>
+      <h2>发生在哪里：区域与流域</h2>
+      <p class="ri-lead">流域是雨水汇入同一条河流的区域。按流域来看这些工作，可以看出每个空间如何与周围的水和土壤相连。</p>
+    </div>
+
+    <div class="geo-kpi reveal" id="geo-kpi"></div>
+
+    <div class="geo reveal">
+      <div class="mapbox">
+        <div id="map"></div>
+        <div class="maptools">
+          <label><input type="checkbox" id="t-sub"> 子流域</label>
+          <button id="t-reset" type="button">查看全部</button>
+        </div>
+        <div class="mapleg">
+          <span><i class="d on"></i> 已实施</span>
+          <span><i class="d off"></i> 已诊断并设计</span>
+        </div>
+      </div>
+      <div class="cuencas" id="cuencas"></div>
+    </div>
+    <p class="honest">为保护家庭隐私，住宅仅显示大致位置，不显示名称。组织则显示名称。</p>
+
+    <div class="geo2 reveal">
+      <div>
+        <h3>各社区的空间数量</h3>
+        <div class="hbars" id="comunas"></div>
+      </div>
+      <div>
+        <h3>按空间类型</h3>
+        <ul class="tipos" id="tipos"></ul>
+        <h3 style="margin-top:28px">按地区</h3>
+        <ul class="tipos" id="regiones"></ul>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin-top:36px">
+      <h3>流域 → 子流域 → 空间</h3>
+      <div class="tablewrap"><table class="tbl" id="tabla-cuencas"></table></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. EVIDENCIA ============ -->
+<section class="cream" id="evidencia">
+  <div class="wrap">
+    <div class="ri-center reveal">
+      <div class="ri-eyebrow">证据 · 之前与之后</div>
+      <h2>土地上的前与后</h2>
+      <p class="ri-lead">数字背后是真实的面孔。这是一年中发生了变化的部分空间。</p>
+    </div>
+
+    <div class="ba reveal">
+      <h3>CECOSF Villa Olímpica · Ñuñoa</h3>
+      <p class="sub">一座社区卫生中心，如今有了菜园、堆肥箱和花园。</p>
+      <div class="pair">
+        <div class="fig"><b>之前</b><img src="/images/cecosf/huerta-antes.webp" alt="CECOSF 菜园 · 之前"></div>
+        <div class="fig hoy"><b>现在</b><img src="/images/cecosf/huerta-hoy.webp" alt="CECOSF 菜园 · 现在"></div>
+        <div class="fig"><b>之前</b><img src="/images/cecosf/compostera-antes.webp" alt="堆肥箱 · 之前"></div>
+        <div class="fig hoy"><b>现在</b><img src="/images/cecosf/compostera-hoy.webp" alt="堆肥箱 · 现在"></div>
+      </div>
+      <p class="sub" style="margin-top:14px"><span data-f="espacio.CECOSF Villa Olimpica.cultivo_nuevo_m2" data-d="1"></span> 平方米种植面积已建成，以及 <span data-f="espacio.CECOSF Villa Olimpica.acciones"></span> 项再生行动。 <span data-f="lugar.Cecosf.talleres"></span> 场工作坊，共有 <span data-f="lugar.Cecosf.asistentes"></span> 名参与者。</p>
+    </div>
+
+    <div class="ba reveal">
+      <h3>四个空间，四种转变</h3>
+      <p class="sub">每张图片都完整、按原始比例显示：每个地方的前与后。</p>
+      <div class="trans-grid">
+        <figure class="trans"><img src="/images/casos_reales/01_rendebu/01_antes_despues_muroverde.webp" width="2071" height="1695" loading="lazy" alt="Rende Bú Café 前后对比"><figcaption><span class="tn">01</span><div><b>Rende Bú Café</b><small>组织 · Providencia</small><p>一面绿墙和一个有产出的露台，顾客每天都能看到。</p></div></figcaption></figure>
+        <figure class="trans"><img src="/images/casos_reales/publico/hogar_parron.webp" width="1800" height="1239" loading="lazy" alt="气候适应型葡萄藤架改造前后"><figcaption><span class="tn">02</span><div><b>Las Condes 的住宅</b><small>带院子的住宅 · Las Condes</small><p>一座住宅院子里的生物气候葡萄棚架和自动灌溉种植系统。</p></div></figcaption></figure>
+        <figure class="trans wide"><img src="/images/casos_reales/04_Lavaseco/01_lavaseco_antes_despues.webp" width="4506" height="1965" loading="lazy" alt="Lavaseco Florencia 前后对比"><figcaption><span class="tn">03</span><div><b>Florencia 干洗店</b><small>社区商铺 · Providencia</small><p>一座从街上就能看到的农业生态菜园，引发邻居和顾客的好奇。</p></div></figcaption></figure>
+        <figure class="trans vert"><img src="/images/casos_reales/publico/depto_vermicompostera.jpg" width="1037" height="1794" loading="lazy" alt="公寓里的蚯蚓堆肥与种植"><figcaption><span class="tn">04</span><div><b>San Miguel 的公寓</b><small>带露台的公寓 · San Miguel</small><p>在小空间里进行蚯蚓堆肥和种植：有机废弃物就在公寓里变成肥料。</p></div></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="ba reveal">
+      <h3>一起学习</h3>
+      <p class="sub"><span data-f="talleres"></span> 场工作坊， <span data-f="asistentes"></span> 人。从 Talagante 的 Aucca 中心，到成都的一张桌子。</p>
+      <div class="gal">
+        <figure class="fig full"><img src="/images/talleres/taller_aucca_grupo.webp" alt="Aucca 的工作坊"><figcaption>Talagante 的 Aucca 工作坊。 <span data-f="lugar.Aucca.asistentes"></span> 名参与者，共 <span data-f="lugar.Aucca.talleres"></span> 场工作坊。</figcaption></figure>
+        <figure class="fig full"><img src="/images/casos_reales/11_Taller_China/taller_china.jpeg" alt="成都的工作坊"><figcaption>中国成都的节水工作坊。 <span data-f="lugar.Chengdu.asistentes"></span> 名参与者。</figcaption></figure>
+        <figure class="fig full"><img src="/images/talleres/taller_lombricera.png" alt="蚯蚓堆肥箱工作坊"><figcaption>蚯蚓养殖工作坊。</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="ba reveal">
+      <h3>先设计，再种植</h3>
+      <p class="sub"><span data-f="linea.diseno.realizados"></span> 份总体规划。这是 CECOSF 的 3D 版本。</p>
+      <div class="fig full"><img src="/images/cecosf/plan-maestro-3d.webp" alt="CECOSF 的 3D 总体规划"></div>
+    </div>
+
+    <div class="ba reveal">
+      <h3>从实践中学习</h3>
+      <p class="sub">在 Aucca，我们搭建了一套量身定制的监测与学习系统。</p>
+      <div class="fig full"><img src="/images/casos_reales/03_Aucca/03_intranet_graficos.png" alt="Aucca 监测面板"></div>
+    </div>
+  </div>
+</section>
+
+</div>
+  <!-- ============================================================
+       EXPLORA NUESTRO TRABAJO · gestor de trabajos realizados (js/gestor-trabajos.js)
+  ============================================================ -->
+  <section class="casos-section trabajos" id="casos" aria-label="浏览我们的工作">
+    <div class="container">
+      <div class="gestor">
+        <div class="casos-header fade-in">
+          <span class="eyebrow">证据 · 已完成的工作</span>
+          <h2>浏览我们的工作</h2>
+          <p id="gLead">浏览 LivLin 完成的工作：可按空间类型或服务筛选，也可按名称或社区搜索。出于隐私考虑，住宅不显示名称，只显示所在社区。</p>
+        </div>
+        <div class="gestor-bar" role="search">
+          <label class="gestor-search"><span class="sr-only" style="position:absolute;left:-9999px">搜索项目</span><input type="search" id="gSearch" placeholder="按名称、社区或服务搜索" autocomplete="off"></label>
+          <label><span class="sr-only" style="position:absolute;left:-9999px">按服务筛选</span><select id="gServ"></select></label>
+          <button type="button" class="gestor-clear" id="gClear" hidden>清除筛选</button>
+        </div>
+        <div class="gestor-tipos" id="gTipos" role="group" aria-label="按空间类型筛选"></div>
+        <div class="gestor-meta"><span id="gCount" aria-live="polite"></span></div>
+        <div class="proj-grid" id="gGrid"></div>
+        <p class="gestor-vacio" id="gVacio" hidden>没有找到符合这些筛选条件的项目。请尝试其他搜索，或清除筛选。</p>
+        <button type="button" class="gestor-more" id="gMore" hidden>查看更多项目</button>
+      </div>
+    </div>
+  </section>
+<div class="ri">
+<section class="cream" id="metodo">
+  <div class="wrap reveal">
+    <div class="ri-eyebrow">方法</div>
+    <h2>如何阅读本报告</h2>
+    <div class="metodo">
+      <div><h3>来源</h3><p>所有数字都来自 LivLin 的“再生探究”平台，每个空间都在其中记录诊断、设计、日志和进展。</p></div>
+      <div><h3>期间</h3><p>第一年从2025年11月30日到2026年11月30日。本报告每三个月更新一次，并在需要展示成果时随时更新。</p></div>
+      <div><h3>已实施的空间</h3><p>一个从设计走向行动的空间：至少记录了一项实施进展。</p></div>
+      <div><h3>新增种植面积</h3><p>LivLin 建造的种植畦面积（平方米）。原本已有的种植面积另行统计。</p></div>
+      <div><h3>日期</h3><p>部分活动日期为大致日期，已在各项目记录中注明。</p></div>
+      <div><h3>花瓣得分如何计算</h3><p>这与“再生探究”平台使用的方法相同。每片花瓣按行动数量打 0 到 10 分：没有为 0；1 至 2 项为 2；3 至 5 项为 4；6 至 9 项为 6；10 至 14 项为 8；15 项及以上为 10。 <b>初始状态</b> 统计原本已有的实践； <b>未来潜力</b> 累计已规划的行动，规模较大的行动权重更高；而 <b>当前状态</b> 会根据已实施的投入，从初始状态向潜力推进。报告显示的是已有诊断的项目的平均值。</p></div>
+      <div><h3>永续农业之花</h3><p>一张从伦理和设计原则（Holmgren）出发的七领域地图：土地与自然管理、人造环境、工具与技术、教育与文化、身心灵福祉、经济与金融，以及土地权属与社区治理。“已发现”指诊断记录的内容；“已规划”指总体规划设想的内容；“已实施”指日志中记录的内容。 <a href="https://files.permacultureprinciples.com/downloads/Pc_Flower_Poster_ES.pdf" target="_blank" rel="noopener">了解更多 →</a></p></div>
+      <div><h3>解读框架</h3><p>Mason Bustos, F.（2025）。 <i>再生理念导论。再生教学的辅助材料。</i> LivLin. <a href="https://doi.org/10.17605/OSF.IO/UCDEH" target="_blank" rel="noopener">doi.org/10.17605/OSF.IO/UCDEH</a></p></div>
+      <div><h3>隐私</h3><p>住宅显示大致位置，不显示名称。</p></div>
+    </div>
+  </div>
+</section>
+
+
+
+
+</div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="/images/ui/logo_livlin_no_text.png" alt="LivLin Logo">
+            <span>LivLin</span>
+          </div>
+          <p>在 LivLin，我们推动地域与组织的再生。</p>
+          <p style="font-style:italic; color:var(--green-light); margin-top:8px; line-height:1.6;">为再生的生活做更好的设计，就是为当下与未来、为整个生命共同体做出更好的决定。</p>
+          <a href="https://www.instagram.com/livlin.cl/" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:10px; margin-top:20px; background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); color:#fff; padding:10px 20px; border-radius:100px; text-decoration:none; font-family:'Montserrat',sans-serif; font-size:0.88rem; font-weight:600; transition:opacity 0.2s ease;" onmouseover="this.style.opacity='0.88'" onmouseout="this.style.opacity='1'">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" /></svg>
+            @livlin.cl
+          </a>
+          <div class="footer-social-links" style="margin-top:14px;">
+            <a href="https://www.linkedin.com/in/francismasonb/" target="_blank" rel="noopener" class="footer-social-link"><img loading="lazy" src="/images/icons/linkedin.svg" class="inline-icon" style="width:1.2em; height:1.2em; vertical-align:-0.2em;" alt=""> LinkedIn</a>
+            <a href="mailto:contacto.livlin@gmail.com" class="footer-social-link"><img loading="lazy" src="/images/icons/mail.svg" class="inline-icon" style="width:1.2em; height:1.2em; vertical-align:-0.2em;" alt=""> Email</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>行动方向</h5>
+          <ul>
+            <li><a href="/servicios/conversacion-orientacion.html">免费在线咨询</a></li>
+            <li><a href="/servicios/visita-diagnostica.html">诊断访问</a></li>
+            <li><a href="/servicios/diseno-regenerativo.html">再生设计</a></li>
+            <li><a href="/servicios/huerto-urbano.html">城市农业生态菜园</a></li>
+            <li><a href="/servicios/educacion-ambiental.html">环境教育</a></li>
+            <li><a href="/servicios/facilitacion-organizacional.html">组织引导促进</a></li>
+            <li><a href="/servicios/monitoreo.html">监测与评估</a></li>
+            <li><a href="/servicios/soluciones-digitales.html">数字解决方案</a></li>
+          
+            <li><a href="/servicios.html">查看所有服务</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>探索</h5>
+          <ul>
+            <li><a href="/index.html#lineas">行动方向</a></li>
+            <li><a href="/zh/impacto.html">影响报告</a></li>
+            <li><a href="/index.html#descarga">免费资源</a></li>
+            <li><a href="/contacto.html">联系</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>联系</h5>
+          <ul>
+            <li><a href="https://wa.me/56971657358" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="mailto:contacto.livlin@gmail.com">contacto.livlin@gmail.com</a></li>
+            <li><a href="https://www.livlin.cl" target="_blank">www.livlin.cl</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> LivLin &middot; www.livlin.cl</span>
+        <span>智利圣地亚哥</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/56971657358?text=Hola%20LivLin%2C%20quiero%20conversar%20mi%20proyecto." target="_blank" rel="noopener" class="wa-float" aria-label="通过 WhatsApp 联系">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" /></svg>
+  </a>
+
+  <!-- BOTÓN AGENDAR CONVERSACIÓN (CALENDLY) -->
+  <button type="button" class="calendly-float" aria-label="预约通话" onclick="Calendly.initPopupWidget({url:'https://calendly.com/livlin-contacto/conversar-la-idea-livlin'});return false;">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19a2 2 0 002 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z" /></svg>
+  </button>
+
+    <script src="/js/script.js?v=7"></script>
+  <script src="/js/impacto-datos.js?v=8"></script>
+  <script src="/js/casos.js"></script>
+  <script src="/js/gestor-trabajos.js?v=3"></script>
+  <script src="/js/impacto-geo.js?v=1"></script>
+  <script>
+const R=window.REPORTE, G=window.GEO;
+const $=id=>document.getElementById(id);
+// Idioma de la página (es, en, da, zh-CN) y textos traducidos (js/impacto-i18n.<idioma>.js). En español no hay diccionario: todo queda igual.
+const LG=window.LIVLIN_LANG||'es', D=window.I18N_IMPACTO||{};
+const LOC={es:'es-CL',en:'en-US',da:'da-DK','zh-CN':'zh-CN'}[LG]||'es-CL';
+// t(): texto exacto; si no está, un patrón (para textos con números que arma la plataforma); si no, el original en español
+const t=s=>{if(s==null)return s;if(D[s]!==undefined)return D[s];for(const [re,to] of (D.__p||[])){const r=new RegExp(re);if(r.test(s))return s.replace(r,to)}return s};
+const tf=(s,...a)=>t(s).replace(/\{(\d+)\}/g,(m,i)=>a[+i]);
+const nf=(v,d=0)=>(+v).toLocaleString(LOC,{minimumFractionDigits:d,maximumFractionDigits:d});
+const MES=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+const MESL=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const fechaIntl=(iso,mes)=>{const [y,m,d]=iso.split('-');return new Date(Date.UTC(+y,+m-1,+d)).toLocaleDateString(LOC,{day:'numeric',month:mes,year:'numeric',timeZone:'UTC'})};
+const fechaL=iso=>{if(LG!=='es')return fechaIntl(iso,'long');const [y,m,d]=iso.split('-');return `${+d} de ${MESL[+m-1]} de ${y}`};
+const fechaC=iso=>{if(LG!=='es')return fechaIntl(iso,'short');const [y,m,d]=iso.split('-');return `${+d} ${MES[+m-1].toLowerCase()} ${y}`};
+
+R.espacio={};R.lista_espacios.forEach(e=>R.espacio[e.nombre]=e);
+R.linea={};R.lineas.forEach(l=>R.linea[l.key]=l);
+R.lugar=R.talleres_por_lugar;
+
+// ---- Portada
+const per=R.periodo;
+$('h-periodo').textContent=`${t(per.nombre)} · ${fechaL(per.inicio)} ${t('al')} ${fechaL(per.aniversario)}`;
+$('h-corte').textContent=fechaL(per.corte);
+const DC=R.doble_conteo;
+window.__DC=DC;
+$('h-ajuste').textContent=tf('Las personas impactadas están ajustadas por doble conteo (−{0} %): {1} personas registradas en diagnóstico y diseño equivalen a {2}.',DC.pct,nf(R.personas_espacios_bruto),nf(R.personas_espacios));
+
+$('h-kpis').innerHTML=[
+ [R.espacios,0,t('Proyectos acompañados'),tf('{0} hogares y {1} organizaciones',R.hogares,R.organizaciones)],
+ [R.personas_espacios,0,t('Personas impactadas · diagnóstico y diseño'),tf('Quienes habitan los espacios que diagnosticamos y diseñamos · ajustado por doble conteo (−{0} %)',R.doble_conteo.pct)],
+ [R.personas_impl,0,t('Personas impactadas · implementación'),tf('Quienes ya viven espacios implementados ({0}% mujeres) · ajustado por doble conteo',R.pct_mujeres_impl)],
+ [R.cultivo.nuevo_m2,1,t('m² de cultivo agroecológico urbano implementados'),t('Camas de cultivo construidas por LivLin')]
+].map(([v,d,t,i])=>`<div class="hk"><b data-n="${v}" data-d="${d}">0</b><span>${t}</span><i>${i}</i></div>`).join('');
+
+$('n-ajuste').innerHTML=`<b>${t('Metodología.')}</b> ${t(DC.texto)} ${tf('En el primer año se descuentan {0} personas ({1} registradas → {2} contando espacios, asesorías y talleres).',nf(DC.descuento),nf(R.personas_bruto),nf(R.personas))}`;
+
+// ---- Números
+const NUM=[
+ [R.espacios_impl,0,t('Espacios con implementación'),tf('Pasaron del diseño a la tierra: {0} de {1} visitas diagnósticas ({2}%).',R.espacios_impl,R.visitas_diag,Math.round(R.espacios_impl/R.visitas_diag*100))],
+ [R.acciones,0,t('Acciones regenerativas implementadas'),t('Camas de cultivo, compostaje, captación de agua, árboles, rutas y más.')],
+ [R.orientaciones,0,t('Asesorías gratuitas online'),tf('El primer paso: una conversación de unos 20 minutos para entender tu visión y tu contexto. El {0}% de quienes llegaron son mujeres.',R.pct_mujeres_orient)],
+ [R.talleres,0,t('Talleres dictados'),tf('{0} asistentes en {1} lugares.',R.asistentes,Object.keys(R.lugar).length)],
+ [R.plataformas_total,0,t('Plataformas y sitios web'),tf('{0} plataformas y {1} sitios web a medida para organizaciones.',R.plataformas,R.sitios)],
+ [R.sistemas.compost_l,0,t('Litros de capacidad de compostaje'),tf('{0} obras de compostaje en distintos espacios.',R.sistemas.compost_obras)],
+];
+$('grid-n').innerHTML=NUM.map(([v,d,t,i])=>`<div class="n"><b data-n="${v}" data-d="${d}">0</b><span>${t}</span><i>${i}</i></div>`).join('');
+
+// ---- Líneas de acción
+$('svc').innerHTML=R.lineas.map(l=>`<div class="card"><div class="big">${l.realizados}</div><h3>${t(l.nombre)}</h3><p>${t(l.desc)}</p><div class="k">${t(l.clave)}</div></div>`).join('');
+
+// ---- Tierra
+const C=R.cultivo,S=R.sistemas;
+$('cb-base').style.width=(C.base_m2/C.total_m2*100)+'%';$('cb-nuevo').style.width=(C.nuevo_m2/C.total_m2*100)+'%';
+$('cb-leg').innerHTML=`<span style="--c:#4FB87E">${tf('{0} m² ya existían',nf(C.base_m2,1))}</span><span style="--c:#112E4D">${tf('{0} m² nuevos con LivLin',nf(C.nuevo_m2,1))}</span><span>${tf('Total hoy: {0} m² (+{1}%)',nf(C.total_m2,1),C.pct_crecimiento)}</span>`;
+$('sys').innerHTML=[[S.compost_l,t('litros de compostaje'),tf('{0} obras en distintos espacios',S.compost_obras)],[S.agua_l,t('litros de agua lluvia'),tf('{0} sistema(s) de captación',S.agua_obras)],[S.arboles,t('árboles frutales plantados'),t('Parte del plan de cada espacio')],[S.ruta_m2,t('m² de rutas'),t('Senderos y caminos diseñados')]]
+ .map(([v,t,i])=>`<div class="s"><b data-n="${v}">0</b><span>${t}</span><i>${i}</i></div>`).join('');
+
+// ---- Texto enlazado a datos: <span data-f="ruta.a.b">
+document.querySelectorAll('[data-f]').forEach(el=>{
+  const v=el.dataset.f.split('.').reduce((o,k)=>o&&o[k],R);
+  el.textContent=typeof v==='number'?nf(v,+(el.dataset.d||0)):(v??'');
+});
+
+// ================= IMPACTO GEOGRÁFICO =================
+const T=R.territorio, PAL=['#239BA7','#E1AA36','#4FB87E','#7A5CC7','#D9625E'];
+const col={};T.cuencas.forEach((c,i)=>col[c.nombre]=PAL[i%PAL.length]);
+const comunas=new Set(R.lista_espacios.map(e=>e.comuna)).size;
+$('geo-kpi').innerHTML=[[T.cuencas.length,t('cuencas hidrográficas')],[T.subcuencas.length,t('subcuencas')],[comunas,t('comunas')],[T.regiones.length,t('regiones de Chile')],[1,t('taller en el extranjero (Chengdu, China)')]]
+ .map(([n,t])=>`<div><b>${n}</b><span>${t}</span></div>`).join('');
+
+let map=null,subLayer=null,mapaListo=null;const polys={},marks=[];
+const todo=()=>{if(map)map.fitBounds(L.featureGroup(marks).getBounds().pad(.25))};
+function iniciarMapa(){
+  map=L.map('map',{scrollWheelZoom:false,dragging:!L.Browser.mobile,tap:false}).setView([-33.45,-70.9],9);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',{attribution:'Tiles © Esri',maxZoom:16}).addTo(map);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{maxZoom:16}).addTo(map);
+  L.geoJSON(G.cuencas,{style:f=>({color:col[f.properties.nombre]||'#888',weight:2,fillColor:col[f.properties.nombre]||'#888',fillOpacity:.14}),
+    onEachFeature:(f,l)=>{polys[f.properties.nombre]=l;l.bindTooltip(t(f.properties.nombre),{sticky:true});l.on('click',()=>enfocar(f.properties.nombre))}}).addTo(map);
+  subLayer=L.geoJSON(G.subcuencas,{style:{color:'#112E4D',weight:1,dashArray:'4 4',fill:false},
+    onEachFeature:(f,l)=>l.bindTooltip(tf('Subcuenca {0}',t(f.properties.nombre)),{sticky:true})});
+  const seen={};
+  R.lista_espacios.forEach(e=>{
+    const k=e.lat+','+e.lon;seen[k]=(seen[k]||0)+1;const n=seen[k]-1;
+    const a=n*2.4,r=0.0016*Math.ceil(n/3),dx=n?Math.cos(a)*r:0,dy=n?Math.sin(a)*r:0;
+    const m=L.circleMarker([e.lat+dy,e.lon+dx],{radius:9,weight:3,color:e.implementa?'#fff':'#E1AA36',fillColor:e.implementa?'#112E4D':'#fff',fillOpacity:1});
+    m.bindPopup(`<div class="pop"><b>${t(e.nombre)}</b><br>${t(e.comuna)} · ${t(e.tipo)}<br><span>${tf('Cuenca {0}',t(e.cuenca))}<br>${tf('Subcuenca {0}',t(e.subcuenca))}</span><hr>${e.implementa?`<b>${t('Con implementación')}</b><br>${tf('{0} acciones',e.acciones)}${e.cultivo_nuevo_m2?` · ${tf('{0} m² de cultivo nuevo',nf(e.cultivo_nuevo_m2,1))}`:''}`:t('Con diagnóstico y diseño')}</div>`);
+    m.espacio=e;m.addTo(map);marks.push(m);
+  });
+  todo();
+  setTimeout(()=>{map.invalidateSize();todo()},200);
+  map.on('click',()=>map.scrollWheelZoom.enable());map.on('mouseout',()=>map.scrollWheelZoom.disable());
+}
+// Leaflet y los mapas base se cargan solo cuando la persona se acerca al mapa (ahorra peso y datos)
+function asegurarMapa(){
+  if(mapaListo)return mapaListo;
+  mapaListo=new Promise(res=>{
+    const css=document.createElement('link');css.rel='stylesheet';css.href='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css';document.head.appendChild(css);
+    const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js';
+    sc.onload=()=>{iniciarMapa();res()};document.head.appendChild(sc);
+  });
+  return mapaListo;
+}
+new IntersectionObserver((es,ob)=>{if(es.some(e=>e.isIntersecting)){asegurarMapa();ob.disconnect()}},{rootMargin:'900px'}).observe($('map'));
+function enfocar(nombre){
+  asegurarMapa().then(()=>{
+    document.querySelectorAll('.cuenca').forEach(c=>c.classList.toggle('on',c.dataset.cu===nombre));
+    Object.entries(polys).forEach(([n,l])=>l.setStyle({fillOpacity:n===nombre?.3:.1,weight:n===nombre?3:1.5}));
+    map.fitBounds(L.featureGroup(marks.filter(m=>m.espacio.cuenca===nombre)).getBounds().pad(.4),{maxZoom:13});
+    if(innerWidth<=900)$('map').scrollIntoView({behavior:'smooth',block:'center'});
+  });
+}
+$('t-sub').onchange=e=>asegurarMapa().then(()=>e.target.checked?subLayer.addTo(map):map.removeLayer(subLayer));
+$('t-reset').onclick=()=>asegurarMapa().then(()=>{document.querySelectorAll('.cuenca').forEach(c=>c.classList.remove('on'));Object.values(polys).forEach(l=>l.setStyle({fillOpacity:.14,weight:2}));todo()});
+
+$('cuencas').innerHTML=T.cuencas.map(c=>`
+ <button class="cuenca" data-cu="${c.nombre}" style="--c:${col[c.nombre]}" type="button">
+  <div class="ch"><b>${t(c.nombre)}</b><span>${tf(c.espacios>1?'{0} espacios':'{0} espacio',c.espacios)}</span></div>
+  <div class="cs"><div><b>${c.implementados}</b>${t('con implementación')}</div><div><b>${nf(c.personas)}</b>${t('personas')}</div><div><b>${nf(c.cultivo_nuevo_m2,1)}</b>${t('m² nuevos')}</div><div><b>${c.acciones}</b>${t('acciones')}</div></div>
+  <div class="cm">${c.comunas.map(x=>t(x)).join(' · ')}</div>
+ </button>`).join('');
+document.querySelectorAll('.cuenca').forEach(b=>b.onclick=()=>enfocar(b.dataset.cu));
+
+const maxC=Math.max(...T.comunas.map(c=>c.espacios));
+$('comunas').innerHTML=T.comunas.map(c=>`<div class="hb"><span>${t(c.nombre)}</span><div><i style="width:${c.espacios/maxC*100}%"></i><u style="width:${c.implementados/maxC*100}%"></u></div><b>${c.espacios}</b></div>`).join('')+`<p class="hbl"><i></i>${t('Espacios acompañados')} <u></u>${t('Con implementación')}</p>`;
+$('tipos').innerHTML=R.tipos.map(x=>`<li>${t(x.nombre)} <b>${x.n}</b></li>`).join('');
+$('regiones').innerHTML=T.regiones.map(x=>`<li>${t(x.nombre)} <b>${x.espacios}</b></li>`).join('');
+$('tabla-cuencas').innerHTML=`<thead><tr><th>${t('Cuenca')}</th><th>${t('Subcuenca')}</th><th>${t('Espacios')}</th><th>${t('Con implementación')}</th></tr></thead><tbody>`+
+ T.cuencas.map(c=>{
+   const subs=T.subcuencas.filter(s=>R.lista_espacios.some(e=>e.cuenca===c.nombre&&e.subcuenca===s.nombre));
+   return `<tr class="tc" style="--c:${col[c.nombre]}"><td><i></i>${t(c.nombre)}</td><td></td><td>${c.espacios}</td><td>${c.implementados}</td></tr>`+
+     subs.map(s=>{const es=R.lista_espacios.filter(e=>e.cuenca===c.nombre&&e.subcuenca===s.nombre);return `<tr><td></td><td>${t(s.nombre)}</td><td>${es.length}</td><td>${es.filter(e=>e.implementa).length}</td></tr>`}).join('');
+ }).join('')+'</tbody>';
+
+
+
+// ---- Desafíos globales (marco del taller): desafío global + respuesta local con datos
+(function(){
+  const P0=(R.petalos&&R.petalos[0])||{espacios_impl:0};
+  const FUENTE=(x,u)=>`<a href="${u}" target="_blank" rel="noopener">${t(x)}</a>`;
+  $('retos').innerHTML=[
+   [t('Cambio climático'),
+    t('Las actividades humanas han calentado el planeta 1,1 °C respecto de 1850-1900. Con las políticas vigentes, el calentamiento superaría 1,5 °C este siglo.'),
+    FUENTE('IPCC, Sexto Informe de Evaluación (2023)','https://www.wri.org/insights/2023-ipcc-ar6-synthesis-report-climate-change-findings'),
+    tf('{0} árboles frutales plantados y {1} m² de cultivo agroecológico urbano nuevo.',R.sistemas.arboles,nf(R.cultivo.nuevo_m2,1))],
+   [t('Pérdida de biodiversidad'),
+    t('Las poblaciones de vertebrados monitoreadas cayeron en promedio un 73 % entre 1970 y 2020; en América Latina y el Caribe, un 95 %.'),
+    FUENTE('WWF, Informe Planeta Vivo (2024)','https://www.worldwildlife.org/news/press-releases/catastrophic-73-decline-in-the-average-size-of-global-wildlife-populations-in-just-50-years-reveals-a-system-in-peril/'),
+    tf('{0} de {1} espacios con diagnóstico ya implementan acciones de manejo de la tierra y la naturaleza.',P0.espacios_impl,P0.espacios_total)],
+   [t('Contaminación en todo el mundo'),
+    t('La contaminación causa cerca de 9 millones de muertes al año, una de cada seis en el mundo.'),
+    FUENTE('The Lancet Planetary Health, Comisión sobre contaminación y salud (2022)','https://weforum.org/agenda/2022/05/pollution-largest-existential-threat-humans-9-million-deaths/'),
+    tf('{0} L de capacidad de compostaje: los residuos se vuelven abono.',nf(R.sistemas.compost_l))],
+   [t('Pérdida de lazos comunitarios'),
+    t('Una de cada seis personas en el mundo vive con soledad, asociada a unas 871.000 muertes al año.'),
+    FUENTE('OMS, Comisión de Conexión Social (2025)','https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death'),
+    tf('{0} talleres con {1} asistentes, en comunidades y hogares.',R.talleres,R.asistentes)],
+   [t('Declive nutricional de los alimentos'),
+    t('Entre 1950 y 1999, 43 hortalizas mostraron descensos aparentes en seis nutrientes (de 6 % a 38 %), atribuidos sobre todo a variedades que priorizan el rendimiento. Es un tema en debate.'),
+    FUENTE('Davis, Epp y Riordan, J. Am. Coll. Nutr. (2004)','https://pubmed.ncbi.nlm.nih.gov/15637215/'),
+    t('Alimentos agroecológicos, cultivados cerca de quien los come, con suelo vivo y sin insumos sintéticos.')]
+  ].map(([ti,e,f,l])=>`<div class="reto"><div class="reto-ev"><em>${t('Desafío global')}</em><b>${ti}</b><p>${e}</p><small class="fuente">${t('Fuente')}: ${f}</small></div><div class="loc"><small>${t('Respuesta local')}</small>${l}</div></div>`).join('');
+})();
+
+// ---- Premisas del marco interpretativo
+const rp=(n)=>`<b>${n}</b>`;
+$('premisas').innerHTML=[
+ ['1',t('Reconocer el rol de la humanidad'),t('Volver a sabernos parte de la naturaleza y asumir un rol activo en la salud del territorio que habitamos.'),tf('{0} acciones regenerativas implementadas en {1} espacios.',rp(R.acciones),rp(R.espacios_impl))],
+ ['2',t('Ver sistemas vivos, no cosas'),t('Preguntarnos cómo se conectan el agua, el suelo, las personas, los residuos y la energía en cada lugar.'),tf('Compostaje, cultivo y agua en los mismos espacios: {0} L de compostaje y {1} m² de cultivo agroecológico nuevo.',rp(nf(R.sistemas.compost_l)),rp(nf(R.cultivo.nuevo_m2,1)))],
+ ['3',t('Co-diseñar con la comunidad y con el lugar'),t('Pasar del «experto que viene a resolver» al facilitador que diseña junto a las personas y con el lugar.'),tf('{0} talleres con {1} asistentes, {2} asesorías gratuitas online y procesos de facilitación.',rp(R.talleres),rp(R.asistentes),rp(R.orientaciones))],
+ ['4',t('Pensar en generaciones, no solo en proyectos'),t('Dejar suelo, árboles y acuerdos para que otros puedan continuar, adaptar y mejorar.'),tf('{0} árboles frutales plantados y {1} espacios con diagnóstico y seguimiento en la plataforma.',rp(R.sistemas.arboles),rp(R.espacios))]
+].map(([n,ti,p,e])=>`<div class="prem"><em>${t('PREMISA')} ${n}</em><h4>${ti}</h4><p>${p}</p><div class="ev">${e}</div></div>`).join('');
+
+// ---- Flor de la Permacultura interactiva: pétalos clicables con sus acciones
+const PET=R.petalos, NP=PET.length;
+const CORTO=PET.map(p=>t(p.nombre));
+const INTRO_ES=[
+ 'Cómo cuidamos y producimos con el suelo, el agua, las plantas y los ecosistemas. Reúne los huertos biointensivos, los bosques comestibles, la conservación de semillas, la agroecología, la agroforestería y la cosecha de agua.',
+ 'Cómo diseñamos y construimos los lugares donde vivimos. Reúne el diseño solar pasivo y los materiales de construcción natural.',
+ 'Las herramientas simples y apropiadas que nos hacen menos dependientes de lo fósil. Reúne la reutilización y el reciclaje creativo, las herramientas manuales, las bicicletas, las cocinas eficientes, el biochar y las energías renovables a pequeña escala.',
+ 'Cómo aprendemos juntos y cambiamos la cultura. Reúne la educación alternativa, las artes y la música participativa, la ecología social, la investigación activa y la cultura de la transición.',
+ 'El cuidado del cuerpo, la mente y el espíritu. Reúne la medicina complementaria e integral, el yoga, el tai chi y otras disciplinas del bienestar.',
+ 'Economías locales y colaborativas, que ponen la vida al centro. Reúne los mercados de agricultores, la agricultura sostenida por la comunidad, el comercio justo y las redes de trabajo voluntario en granjas orgánicas.',
+ 'Cómo nos organizamos y quién decide sobre el territorio. Reúne las cooperativas, las decisiones por consenso, la vivienda compartida, las ecoaldeas y los derechos de uso tradicionales.'
+];
+const INTRO=INTRO_ES.map(x=>t(x));
+// Colores del póster original de la Flor de la Permacultura (tonos vivos, con transparencia entre pétalos)
+const COLP=['#A9D28D','#F3EE8F','#FBBA6E','#EE8189','#C28BCB','#8D8FD0','#8ED0E4'];
+const dark=(hex,f)=>{const n=parseInt(hex.slice(1),16),r=n>>16,g=(n>>8)&255,b=n&255,m=1-f;return '#'+[r,g,b].map(v=>Math.round(v*m).toString(16).padStart(2,'0')).join('')};
+// Mismo cálculo que el «Análisis por dimensión» del dashboard de la plataforma (puntajes 0-10, promedio de los proyectos con diagnóstico)
+// Series del radar: estado inicial, estado actual y potencial futuro (mismos colores en leyenda, panel y gráfico)
+const COLS={o:'#E1AA36',i:'#112E4D',p:'#239BA7'};
+const colE=(i,k)=>COLS[k];
+const LINEAS_RADAR=[['Manejo de la Tierra','y la Naturaleza'],['Ambientes','Construidos'],['Herramientas','y Tecnología'],['Educación','y Cultura'],['Bienestar Físico','y Espiritual'],['Economía','y Finanzas'],['Tenencia de','la Tierra y Gobierno','Comunitario']].map(L=>{const T=D.__radar&&D.__radar[L.join('|')];return T||L});
+const num=v=>(+v).toLocaleString(LOC,{maximumFractionDigits:2});
+// o = Estado inicial (ERP), i = Estado actual (AIMP), p = Potencial futuro (HRP)
+const ETAPA={
+ o:{t:t('Estado inicial'),sc:'ini',k:'espacios_obs',a:'acciones_obs',lista:t('Prácticas que el espacio ya tenía'),d:t('La línea base: lo que ya crecía al iniciar el acompañamiento.')},
+ i:{t:t('Estado actual'),sc:'act',k:'espacios_impl',a:'acciones_impl',lista:t('Acciones ya implementadas'),d:t('El resultado acumulado de todas las acciones implementadas.')},
+ p:{t:t('Potencial futuro'),sc:'pot',k:'espacios_pot',a:'acciones_pot',lista:t('Acciones que propone el plan maestro'),d:t('La capacidad máxima del lugar: lo que el plan maestro propone que florezca.')}
+};
+const ORDEN_E=['o','i','p'];
+const FL={sel:0,etapa:'i',todas:false,q:''};
+function florSVG(){
+  const cx=380,cy=340,R=185,paso=2*Math.PI/NP,a0=-Math.PI/2;
+  const A=i=>a0+i*paso;
+  const pt=(i,v)=>[cx+Math.cos(A(i))*R*Math.min(v,10)/10,cy+Math.sin(A(i))*R*Math.min(v,10)/10];
+  const poly=f=>PET.map((p,i)=>pt(i,f(p)).map(n=>n.toFixed(1)).join(',')).join(' ');
+  let g='';
+  // sectores de color (uno por pétalo, con el color del póster) que también sirven para elegir
+  PET.forEach((p,i)=>{
+    const on=i===FL.sel,r=R+14,x1=cx+Math.cos(A(i)-paso/2)*r,y1=cy+Math.sin(A(i)-paso/2)*r,x2=cx+Math.cos(A(i)+paso/2)*r,y2=cy+Math.sin(A(i)+paso/2)*r;
+    g+=`<g class="petalo${on?' on':''}" data-p="${i}" tabindex="0" role="button" aria-pressed="${on}" aria-label="${tf('Pétalo {0}: {1}. Estado inicial {2} de 10, estado actual {3} y potencial futuro {4}',i+1,t(p.nombre),num(p.ini),num(p.act),num(p.pot))}"><path d="M${cx} ${cy} L${x1.toFixed(1)} ${y1.toFixed(1)} A${r} ${r} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)} Z" fill="${COLP[i]}" fill-opacity="${on?.55:.30}" stroke="#fff" stroke-width="2"/></g>`;
+  });
+  // anillos y ejes
+  [2,4,6,8,10].forEach(v=>{g+=`<polygon points="${PET.map((_,i)=>pt(i,v).map(n=>n.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="${v===10?'#9aa5b1':'#cfd6dc'}" stroke-width="${v===10?1.6:1}" pointer-events="none"/>`});
+  PET.forEach((_,i)=>{const [x,y]=pt(i,10);g+=`<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="#cfd6dc" pointer-events="none"/>`});
+  g+=`<text x="${cx+6}" y="${(cy-R*.5+4).toFixed(1)}" class="rad-esc" pointer-events="none">5</text><text x="${cx+6}" y="${(cy-R+4).toFixed(1)}" class="rad-esc" pointer-events="none">10</text>`;
+  // series: potencial (la más grande), actual e inicial
+  const serie=(f,col,fo,extra)=>`<polygon points="${poly(f)}" fill="${col}" fill-opacity="${fo}" stroke="${col}" stroke-width="2.5" stroke-linejoin="round" ${extra||''} pointer-events="none"/>`;
+  g+=serie(p=>p.pot,COLS.p,.12,'stroke-dasharray="7 5"')+serie(p=>p.act,COLS.i,.28)+serie(p=>p.ini,COLS.o,.55);
+  // puntos con su valor al pasar el cursor
+  [['pot','p'],['act','i'],['ini','o']].forEach(([f,k])=>PET.forEach((p,i)=>{const [x,y]=pt(i,p[f]);g+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5" fill="#fff" stroke="${COLS[k]}" stroke-width="2.5"><title>${tf('{0}: {1} de 10',ETAPA[k].t,num(p[f]))}</title></circle>`}));
+  // nombres (con el color del póster), fuera del radar
+  PET.forEach((p,i)=>{
+    const on=i===FL.sel,t=A(i),x=cx+Math.cos(t)*(R+30),y=cy+Math.sin(t)*(R+30),L=LINEAS_RADAR[i],lh=18;
+    const c=Math.cos(t),anc=Math.abs(c)<.3?'middle':(c>0?'start':'end');
+    const y0=Math.abs(Math.sin(t))>.8?(Math.sin(t)<0?y-(L.length-1)*lh:y+12):y-(L.length-1)*lh/2+5;
+    g+=`<g class="petalo-etq${on?' on':''}" data-p="${i}"><text class="rad-nombre" x="${x.toFixed(1)}" y="${y0.toFixed(1)}" text-anchor="${anc}" style="--pc:${dark(COLP[i],.45)}">${L.map((l,k)=>`<tspan x="${x.toFixed(1)}" dy="${k?lh:0}">${l}</tspan>`).join('')}</text></g>`;
+  });
+  return `<svg viewBox="0 55 760 540" role="group" aria-label="${t('Gráfico radar de la Flor de la Permacultura: estado inicial, estado actual y potencial futuro de cada pétalo, de 0 a 10')}">${g}</svg>`;
+}
+function florPanel(){
+  const p=PET[FL.sel],n=p.espacios_total,E=ETAPA[FL.etapa],key=FL.etapa;
+  const tabs=ORDEN_E.map(k=>{const e=ETAPA[k];return `<button type="button" class="ftab${k===FL.etapa?' on':''}" data-e="${k}" style="--c:${colE(p.i,k)}" aria-pressed="${k===FL.etapa}"><b>${e.t}</b><span class="ftab-n">${num(p[e.sc])}<small>/10</small></span><i><u style="width:${Math.min(100,p[e.sc]*10)}%"></u></i></button>`}).join('');
+  const q=FL.q.trim().toLowerCase();
+  const lista=p.acciones.filter(a=>a[key]>0&&(!q||t(a.a).toLowerCase().includes(q))).sort((a,b)=>b[key]-a[key]||t(a.a).localeCompare(t(b.a),LOC));
+  const total=lista.length, vis=FL.todas?lista:lista.slice(0,8);
+  const filas=vis.map(a=>{const c=a[key];return `<li><span class="ac-n" style="background:${colE(p.i,key)}">${c}</span><div><b>${t(a.a)}</b><small>${tf(c>1?'en {0} de {1} espacios':'en {0} de {1} espacio',c,n)}</small>${key==='i'&&a.esp.length?`<div class="ac-esp">${a.esp.map(e=>`<em>${t(e)}</em>`).join('')}</div>`:''}</div></li>`}).join('');
+  const vacio=!total?`<p class="ac-vacio">${q?t('No hay acciones que coincidan con la búsqueda.'):(key==='i'?t('Aún no hay acciones implementadas en este pétalo: es una oportunidad abierta.'):t('Sin registros en esta etapa.'))}</p>`:'';
+  return `<div class="fp-h"><div class="pnum">${p.i+1}</div><div><h3>${t(p.nombre)}</h3></div></div>
+   <p class="fp-intro">${INTRO[p.i]}</p>
+   <div class="ftabs">${tabs}</div>
+   <p class="fp-desc"><b>${tf('{0}: {1} de 10.',E.t,num(p[E.sc]))}</b> ${E.d} ${tf('{0}: <b>{1}</b>, en {2} de {3} espacios con diagnóstico.',E.lista,p[E.a],p[E.k],n)}</p>
+   <input type="search" class="fp-q" id="fp-q" placeholder="${t('Buscar una acción de este pétalo')}" value="${FL.q.replace(/"/g,'&quot;')}" aria-label="${t('Buscar una acción')}">
+   <ul class="ac-lista">${filas}</ul>${vacio}
+   ${total>8?`<button type="button" class="fp-mas" id="fp-mas">${FL.todas?t('Ver menos'):tf('Ver las {0} acciones',total)}</button>`:''}`;
+}
+function florPintar(foco){
+  const fn=$('flor-n');if(fn)fn.textContent=PET[0].espacios_total;
+  $('flor-svg').innerHTML=florSVG();
+  $('flor-lista').innerHTML=CORTO.map((n,i)=>`<button type="button" class="fchip${i===FL.sel?' on':''}" data-p="${i}" aria-pressed="${i===FL.sel}" style="--pc:${COLP[i]};--pd:${dark(COLP[i],.45)}"><b>${i+1}</b>${n}</button>`).join('');
+  $('flor-panel').innerHTML=florPanel();
+  if(foco==='q'){const e=$('fp-q');e.focus();e.setSelectionRange(e.value.length,e.value.length)}
+}
+function florElegir(i){FL.sel=i;FL.todas=false;FL.q='';const p=PET[i];FL.etapa=p.acciones_impl>0?'i':'p';florPintar()}
+const florRaiz=document.querySelector('.flor-x');
+florRaiz.addEventListener('click',e=>{
+  const pe=e.target.closest('[data-p]');
+  if(pe){florElegir(+pe.dataset.p); if(innerWidth<=900){$('flor-panel').scrollIntoView({behavior:'smooth',block:'nearest'})} return}
+  const tb=e.target.closest('.ftab'); if(tb){FL.etapa=tb.dataset.e;FL.todas=false;FL.q='';florPintar();return}
+  if(e.target.closest('#fp-mas')){FL.todas=!FL.todas;florPintar()}
+});
+florRaiz.addEventListener('input',e=>{if(e.target.id==='fp-q'){FL.q=e.target.value;FL.todas=false;florPintar('q')}});
+florRaiz.addEventListener('keydown',e=>{const pe=e.target.closest('.petalo');if(pe&&(e.key==='Enter'||e.key===' ')){e.preventDefault();florElegir(+pe.dataset.p)}});
+florElegir(0);
+(function(){
+  const F=R.flor||{}, ord=(f,desc=true)=>[...PET].sort((a,b)=>desc?f(b)-f(a):f(a)-f(b));
+  const li=(arr,f)=>arr.map(p=>`<li><b>${CORTO[p.i]}</b> <span>${f(p)}</span></li>`).join('');
+  const act=ord(p=>p.ini), opp=ord(p=>p.pot-p.ini), imp=ord(p=>p.acc_impl).filter(p=>p.acc_impl>0);
+  $('flor-insight').innerHTML=`<p class="rk-t">${tf('Promedio de los {0} proyectos con diagnóstico: <b>estado inicial {1}</b> · <b>estado actual {2}</b> · <b>potencial futuro {3}</b> (de 10).',F.n,num(F.erp),num(F.aimp),num(F.hrp))}</p>
+   <div class="rk-g">
+    <div><h4>${t('Más activado al empezar')}</h4><ol>${li(act.slice(0,3),p=>num(p.ini))}</ol><h4>${t('Menos activado al empezar')}</h4><ol>${li(act.slice(-3),p=>num(p.ini))}</ol></div>
+    <div><h4>${t('Mayor oportunidad (potencial − inicial)')}</h4><ol>${li(opp.slice(0,3),p=>'+'+num(Math.round((p.pot-p.ini)*10)/10))}</ol></div>
+    <div><h4>${t('Más implementado (acciones ejecutadas)')}</h4><ol>${imp.length?li(imp.slice(0,3),p=>tf('{0} acción(es)',p.acc_impl)):`<li>${t('Aún no hay acciones implementadas.')}</li>`}</ol></div>
+   </div>`;
+})();
+
+// ---- Menú del reporte (dentro de la página) y botón «↑ Menú» al bajar
+(function(){
+  const idx=$('ri-index'), btn=$('ri-top');
+  const mostrar=()=>btn.classList.toggle('on',idx.getBoundingClientRect().bottom<0);
+  mostrar();window.addEventListener('scroll',mostrar,{passive:true});
+})();
+
+// ---- Contadores y reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;const el=e.target;io.unobserve(el);
+  const to=parseFloat(el.dataset.n),d=+(el.dataset.d||0),t0=performance.now();
+  (function f(t){const p=Math.min((t-t0)/1400,1);el.textContent=nf(to*(1-Math.pow(1-p,3)),d);if(p<1)requestAnimationFrame(f)})(t0);
+}),{threshold:.4});
+document.querySelectorAll('[data-n]').forEach(e=>io.observe(e));
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(e=>ro.observe(e));
+</script>
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+  <script src="/js/analitica.js" defer></script>
+  <script>window.LIVLIN_LANG="zh-CN";window.LIVLIN_LANGS=[{"code":"es","dir":"","htmlLang":"es","label":"Español"},{"code":"en","dir":"en","htmlLang":"en","label":"English"},{"code":"da","dir":"da","htmlLang":"da","label":"Dansk"},{"code":"zh-CN","dir":"zh","htmlLang":"zh-Hans","label":"简体中文"}];</script>
+  <script src="/js/i18n.js" defer></script>
 </body>
 </html>

@@ -17,7 +17,12 @@ export const site = {
 // HTML fuente en /src y se publica en la raíz del sitio.
 // Idiomas disponibles (los diccionarios siguen en /locales). Solo los de IDIOMAS_ACTIVOS se publican.
 // Por ahora el sitio es solo en español; para volver a publicar otro idioma, agrégalo aquí y corre `node build.mjs`.
-const IDIOMAS_ACTIVOS = ['es'];
+const IDIOMAS_ACTIVOS = ['es', 'en', 'da', 'zh-CN'];
+
+// El sitio es solo en español, salvo estas páginas (el Reporte de Impacto), que se publican también en
+// inglés, danés y chino. En las demás, los idiomas siguen apuntando al español (carpetas en/da/zh con
+// redirección, generadas por scripts/redirecciones_idiomas.py).
+export const PAGINAS_MULTILINGUES = ['impacto.html', 'impacto-resumen.html'];
 
 const todosLosIdiomas = [
   {
@@ -60,6 +65,16 @@ const todosLosIdiomas = [
 ];
 
 export const languages = todosLosIdiomas.filter(l => IDIOMAS_ACTIVOS.includes(l.code));
+
+// Idiomas en que se publica una página: todos en las páginas multilingües, solo el base en el resto.
+export function langsFor(pageRel) {
+  return PAGINAS_MULTILINGUES.includes(pageRel) ? languages : [languages[0]];
+}
+
+// ¿Esta ruta de página (p. ej. "/impacto.html") existe en todos los idiomas?
+export function esPaginaMultilingue(path) {
+  return PAGINAS_MULTILINGUES.some(p => path === '/' + p);
+}
 
 // El idioma base es el primero (es).
 languages[0].base = true;
