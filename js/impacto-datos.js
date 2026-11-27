@@ -4,13 +4,13 @@ window.REPORTE = {
   "nombre": "Primer año",
   "inicio": "2025-11-30",
   "aniversario": "2026-11-30",
-  "corte": "2026-11-23",
-  "respaldo": "backup_visits_para_web_impacto_2026-11-23.json"
+  "corte": "2026-11-27",
+  "respaldo": "backup_visits_para_web_impacto_2026-11-27.json"
  },
- "personas": 659,
- "personas_bruto": 694,
- "personas_espacios": 501,
- "personas_espacios_bruto": 527,
+ "personas": 662,
+ "personas_bruto": 697,
+ "personas_espacios": 504,
+ "personas_espacios_bruto": 530,
  "doble_conteo": {
   "pct": 5,
   "tasa": 0.05,
@@ -19,12 +19,12 @@ window.REPORTE = {
  },
  "orientaciones": 27,
  "asistentes": 140,
- "espacios": 21,
+ "espacios": 22,
  "hogares": 14,
- "organizaciones": 7,
+ "organizaciones": 8,
  "espacios_impl": 14,
  "visitas_diag": 19,
- "acciones": 68,
+ "acciones": 71,
  "pct_mujeres_orient": 89,
  "talleres": 11,
  "plataformas_total": 13,
@@ -32,8 +32,8 @@ window.REPORTE = {
  "sitios": 2,
  "cultivo": {
   "base_m2": 191.67,
-  "nuevo_m2": 34.76,
-  "total_m2": 226.43,
+  "nuevo_m2": 34.41,
+  "total_m2": 226.08,
   "pct_crecimiento": 18,
   "por_implementar_m2": 112.72
  },
@@ -136,7 +136,7 @@ window.REPORTE = {
    "key": "diseno",
    "nombre": "Diseño regenerativo",
    "realizados": 13,
-   "clave": "13 planes completos · 4 con vuelo de dron",
+   "clave": "13 planes completos · 5 con vuelo de dron",
    "desc": "Diseño y plan maestro del espacio, con servicio de dron opcional.",
    "url": "https://www.livlin.cl/servicios/diseno-regenerativo.html"
   },
@@ -144,7 +144,7 @@ window.REPORTE = {
    "key": "huerto",
    "nombre": "Huerta agroecológica urbana",
    "realizados": 12,
-   "clave": "34,8 m² de cultivo agroecológico urbano · 6 árboles frutales",
+   "clave": "34,4 m² de cultivo agroecológico urbano · 6 árboles frutales",
    "desc": "Asesoría e implementación de huerta agroecológica y tecnologías apropiadas para tu espacio.",
    "url": "https://www.livlin.cl/servicios/huerto-urbano.html"
   },
@@ -168,7 +168,7 @@ window.REPORTE = {
    "key": "mel",
    "nombre": "Monitoreo, evaluación y aprendizaje (MEL)",
    "realizados": 3,
-   "clave": "20 espacios con seguimiento · 30 avances registrados",
+   "clave": "21 espacios con seguimiento · 30 avances registrados",
    "desc": "Plataforma colaborativa para acompañar el avance de un proyecto.",
    "url": "https://www.livlin.cl/servicios/monitoreo.html"
   },
@@ -187,6 +187,10 @@ window.REPORTE = {
    "n": 10
   },
   {
+   "nombre": "Organización o institución",
+   "n": 3
+  },
+  {
    "nombre": "Departamento con terraza",
    "n": 2
   },
@@ -195,19 +199,11 @@ window.REPORTE = {
    "n": 2
   },
   {
-   "nombre": "Organización o institución",
-   "n": 2
-  },
-  {
-   "nombre": "Terreno urbano en recuperación",
-   "n": 1
-  },
-  {
-   "nombre": "Comunidad / copropiedad",
-   "n": 1
-  },
-  {
    "nombre": "Huerto comunitario",
+   "n": 1
+  },
+  {
+   "nombre": "Escuela / jardín infantil",
    "n": 1
   },
   {
@@ -215,7 +211,11 @@ window.REPORTE = {
    "n": 1
   },
   {
-   "nombre": "Escuela / jardín infantil",
+   "nombre": "Comunidad / copropiedad",
+   "n": 1
+  },
+  {
+   "nombre": "Terreno urbano en recuperación",
    "n": 1
   }
  ],
@@ -223,11 +223,11 @@ window.REPORTE = {
   "cuencas": [
    {
     "nombre": "Río Maipo",
-    "espacios": 16,
+    "espacios": 17,
     "implementados": 12,
-    "personas": 485,
-    "cultivo_nuevo_m2": 32.25,
-    "acciones": 57,
+    "personas": 487,
+    "cultivo_nuevo_m2": 31.9,
+    "acciones": 61,
     "comunas": [
      "La Pintana",
      "La Reina",
@@ -242,7 +242,7 @@ window.REPORTE = {
     "hijos": [
      {
       "nombre": "Mapocho Bajo",
-      "espacios": 16
+      "espacios": 17
      }
     ]
    },
@@ -252,7 +252,7 @@ window.REPORTE = {
     "implementados": 1,
     "personas": 5,
     "cultivo_nuevo_m2": 0.51,
-    "acciones": 8,
+    "acciones": 7,
     "comunas": [
      "Algarrobo",
      "El Quisco",
@@ -261,11 +261,7 @@ window.REPORTE = {
     ],
     "hijos": [
      {
-      "nombre": "E. Marga-Marga",
-      "espacios": 1
-     },
-     {
-      "nombre": "E. del Rosario (Incl.) a R. Maipo",
+      "nombre": "E. Casablanca y E. San Jeronimo (Incl.)",
       "espacios": 1
      },
      {
@@ -273,7 +269,11 @@ window.REPORTE = {
       "espacios": 1
      },
      {
-      "nombre": "E. Casablanca y E. San Jeronimo (Incl.)",
+      "nombre": "E. del Rosario (Incl.) a R. Maipo",
+      "espacios": 1
+     },
+     {
+      "nombre": "E. Marga-Marga",
       "espacios": 1
      }
     ]
@@ -299,11 +299,11 @@ window.REPORTE = {
   "subcuencas": [
    {
     "nombre": "Mapocho Bajo",
-    "espacios": 16,
+    "espacios": 17,
     "implementados": 12,
-    "personas": 485,
-    "cultivo_nuevo_m2": 32.25,
-    "acciones": 57,
+    "personas": 487,
+    "cultivo_nuevo_m2": 31.9,
+    "acciones": 61,
     "comunas": [
      "La Pintana",
      "La Reina",
@@ -318,26 +318,26 @@ window.REPORTE = {
     "hijos": []
    },
    {
-    "nombre": "E. Marga-Marga",
+    "nombre": "E. Casablanca y E. San Jeronimo (Incl.)",
     "espacios": 1,
-    "implementados": 0,
-    "personas": 2,
-    "cultivo_nuevo_m2": 0.0,
-    "acciones": 0,
+    "implementados": 1,
+    "personas": 1,
+    "cultivo_nuevo_m2": 0.51,
+    "acciones": 7,
     "comunas": [
-     "Reñaca"
+     "Algarrobo"
     ],
     "hijos": []
    },
    {
-    "nombre": "E. del Rosario (Incl.) a R. Maipo",
+    "nombre": "Estero Yali",
     "espacios": 1,
-    "implementados": 0,
-    "personas": 1,
-    "cultivo_nuevo_m2": 0.0,
-    "acciones": 0,
+    "implementados": 1,
+    "personas": 11,
+    "cultivo_nuevo_m2": 2.0,
+    "acciones": 3,
     "comunas": [
-     "El Quisco"
+     "Santo Domingo"
     ],
     "hijos": []
    },
@@ -354,26 +354,26 @@ window.REPORTE = {
     "hijos": []
    },
    {
-    "nombre": "E. Casablanca y E. San Jeronimo (Incl.)",
+    "nombre": "E. del Rosario (Incl.) a R. Maipo",
     "espacios": 1,
-    "implementados": 1,
+    "implementados": 0,
     "personas": 1,
-    "cultivo_nuevo_m2": 0.51,
-    "acciones": 8,
+    "cultivo_nuevo_m2": 0.0,
+    "acciones": 0,
     "comunas": [
-     "Algarrobo"
+     "El Quisco"
     ],
     "hijos": []
    },
    {
-    "nombre": "Estero Yali",
+    "nombre": "E. Marga-Marga",
     "espacios": 1,
-    "implementados": 1,
-    "personas": 11,
-    "cultivo_nuevo_m2": 2.0,
-    "acciones": 3,
+    "implementados": 0,
+    "personas": 2,
+    "cultivo_nuevo_m2": 0.0,
+    "acciones": 0,
     "comunas": [
-     "Santo Domingo"
+     "Reñaca"
     ],
     "hijos": []
    }
@@ -404,12 +404,24 @@ window.REPORTE = {
     "hijos": []
    },
    {
+    "nombre": "Talagante",
+    "espacios": 2,
+    "implementados": 1,
+    "personas": 11,
+    "cultivo_nuevo_m2": 0.0,
+    "acciones": 5,
+    "comunas": [
+     "Talagante"
+    ],
+    "hijos": []
+   },
+   {
     "nombre": "Las Condes",
     "espacios": 2,
     "implementados": 1,
     "personas": 6,
-    "cultivo_nuevo_m2": 3.0,
-    "acciones": 3,
+    "cultivo_nuevo_m2": 2.65,
+    "acciones": 5,
     "comunas": [
      "Las Condes"
     ],
@@ -428,42 +440,6 @@ window.REPORTE = {
     "hijos": []
    },
    {
-    "nombre": "San Miguel",
-    "espacios": 1,
-    "implementados": 1,
-    "personas": 2,
-    "cultivo_nuevo_m2": 0.25,
-    "acciones": 9,
-    "comunas": [
-     "San Miguel"
-    ],
-    "hijos": []
-   },
-   {
-    "nombre": "Santiago",
-    "espacios": 1,
-    "implementados": 0,
-    "personas": 14,
-    "cultivo_nuevo_m2": 0.0,
-    "acciones": 0,
-    "comunas": [
-     "Santiago"
-    ],
-    "hijos": []
-   },
-   {
-    "nombre": "Talagante",
-    "espacios": 1,
-    "implementados": 1,
-    "personas": 9,
-    "cultivo_nuevo_m2": 0.0,
-    "acciones": 3,
-    "comunas": [
-     "Talagante"
-    ],
-    "hijos": []
-   },
-   {
     "nombre": "La Pintana",
     "espacios": 1,
     "implementados": 0,
@@ -476,14 +452,14 @@ window.REPORTE = {
     "hijos": []
    },
    {
-    "nombre": "Reñaca",
+    "nombre": "Algarrobo",
     "espacios": 1,
-    "implementados": 0,
-    "personas": 2,
-    "cultivo_nuevo_m2": 0.0,
-    "acciones": 0,
+    "implementados": 1,
+    "personas": 1,
+    "cultivo_nuevo_m2": 0.51,
+    "acciones": 7,
     "comunas": [
-     "Reñaca"
+     "Algarrobo"
     ],
     "hijos": []
    },
@@ -500,14 +476,14 @@ window.REPORTE = {
     "hijos": []
    },
    {
-    "nombre": "El Quisco",
+    "nombre": "Santo Domingo",
     "espacios": 1,
-    "implementados": 0,
-    "personas": 1,
-    "cultivo_nuevo_m2": 0.0,
-    "acciones": 0,
+    "implementados": 1,
+    "personas": 11,
+    "cultivo_nuevo_m2": 2.0,
+    "acciones": 3,
     "comunas": [
-     "El Quisco"
+     "Santo Domingo"
     ],
     "hijos": []
    },
@@ -524,26 +500,50 @@ window.REPORTE = {
     "hijos": []
    },
    {
-    "nombre": "Algarrobo",
+    "nombre": "San Miguel",
     "espacios": 1,
     "implementados": 1,
-    "personas": 1,
-    "cultivo_nuevo_m2": 0.51,
-    "acciones": 8,
+    "personas": 2,
+    "cultivo_nuevo_m2": 0.25,
+    "acciones": 9,
     "comunas": [
-     "Algarrobo"
+     "San Miguel"
     ],
     "hijos": []
    },
    {
-    "nombre": "Santo Domingo",
+    "nombre": "El Quisco",
     "espacios": 1,
-    "implementados": 1,
-    "personas": 11,
-    "cultivo_nuevo_m2": 2.0,
-    "acciones": 3,
+    "implementados": 0,
+    "personas": 1,
+    "cultivo_nuevo_m2": 0.0,
+    "acciones": 0,
     "comunas": [
-     "Santo Domingo"
+     "El Quisco"
+    ],
+    "hijos": []
+   },
+   {
+    "nombre": "Reñaca",
+    "espacios": 1,
+    "implementados": 0,
+    "personas": 2,
+    "cultivo_nuevo_m2": 0.0,
+    "acciones": 0,
+    "comunas": [
+     "Reñaca"
+    ],
+    "hijos": []
+   },
+   {
+    "nombre": "Santiago",
+    "espacios": 1,
+    "implementados": 0,
+    "personas": 14,
+    "cultivo_nuevo_m2": 0.0,
+    "acciones": 0,
+    "comunas": [
+     "Santiago"
     ],
     "hijos": []
    }
@@ -551,11 +551,11 @@ window.REPORTE = {
   "regiones": [
    {
     "nombre": "Región Metropolitana",
-    "espacios": 16,
+    "espacios": 17,
     "implementados": 12,
-    "personas": 485,
-    "cultivo_nuevo_m2": 32.25,
-    "acciones": 57,
+    "personas": 487,
+    "cultivo_nuevo_m2": 31.9,
+    "acciones": 61,
     "comunas": [
      "La Pintana",
      "La Reina",
@@ -575,7 +575,7 @@ window.REPORTE = {
     "implementados": 2,
     "personas": 16,
     "cultivo_nuevo_m2": 2.51,
-    "acciones": 11,
+    "acciones": 10,
     "comunas": [
      "Algarrobo",
      "El Quisco",
@@ -601,14 +601,14 @@ window.REPORTE = {
    "ini": 3.26,
    "act": 5.53,
    "pot": 8.63,
-   "acc_impl": 39,
+   "acc_impl": 41,
    "espacios_total": 19,
    "espacios_obs": 15,
    "espacios_pot": 19,
    "espacios_impl": 13,
    "acciones_obs": 112,
    "acciones_pot": 296,
-   "acciones_impl": 39,
+   "acciones_impl": 41,
    "top_obs": [
     {
      "accion": "Cerrar la llave al lavar platos",
@@ -625,19 +625,27 @@ window.REPORTE = {
    ],
    "top_pot": [
     {
-     "accion": "Huertos en macetas recicladas",
-     "n": 9
-    },
-    {
      "accion": "Jardines comestibles en patios pequeños",
      "n": 9
     },
     {
-     "accion": "Huertos verticales en muros o cercos",
+     "accion": "Huertos en macetas recicladas",
+     "n": 9
+    },
+    {
+     "accion": "Jardines para abejas nativas",
      "n": 8
     }
    ],
    "impl": [
+    {
+     "accion": "Plantación de árboles frutales urbanos",
+     "n": 3
+    },
+    {
+     "accion": "Camas de cultivo autorregantes",
+     "n": 3
+    },
     {
      "accion": "Vermicompostaje doméstico",
      "n": 3
@@ -647,8 +655,8 @@ window.REPORTE = {
      "n": 3
     },
     {
-     "accion": "Plantación de árboles frutales urbanos",
-     "n": 3
+     "accion": "Guardar semillas en casa",
+     "n": 2
     },
     {
      "accion": "Jardines medicinales urbanos",
@@ -659,81 +667,73 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Camas de cultivo autorregantes",
-     "n": 2
-    },
-    {
-     "accion": "Huertos en balcones y terrazas",
+     "accion": "Macetas de cultivo de lechugas",
      "n": 1
     },
     {
-     "accion": "Habilitación de espacio de cultivo en el patio exterior con riego con manguera",
+     "accion": "germinar semillas para su cultivo",
      "n": 1
     },
     {
-     "accion": "Habilitación de espacio de cultivo en la logia del patio interior con riego con manguera",
+     "accion": "Riego por goteo casero",
      "n": 1
     },
     {
-     "accion": "Cobertura del suelo con residuos orgánicos",
+     "accion": "Restauración de quebrada o corredor ripariano",
      "n": 1
     },
     {
-     "accion": "Habilitación de la jardinera de cultivo con hortalizas",
-     "n": 1
-    },
-    {
-     "accion": "Girasoles en el jardín exterior",
+     "accion": "Macetas de cultivo en geotextil",
      "n": 1
     }
    ],
    "casos": [
     {
-     "espacio": "Hogar en San Miguel",
-     "comuna": "San Miguel",
-     "accion": "Huertos en balcones y terrazas",
+     "espacio": "Hogar en Las Condes",
+     "comuna": "Las Condes",
+     "accion": "Camas de cultivo autorregantes",
      "publico": false
     },
     {
-     "espacio": "Hogar en San Miguel",
-     "comuna": "San Miguel",
-     "accion": "Vermicompostaje doméstico",
+     "espacio": "Hogar en Las Condes",
+     "comuna": "Las Condes",
+     "accion": "Guardar semillas en casa",
      "publico": false
     },
     {
-     "espacio": "Hogar en La Reina",
-     "comuna": "La Reina",
-     "accion": "Habilitación de espacio de cultivo en el patio exterior con riego con manguera",
+     "espacio": "Hogar en Las Condes",
+     "comuna": "Las Condes",
+     "accion": "Macetas de cultivo de lechugas",
      "publico": false
     },
     {
-     "espacio": "Hogar en La Reina",
-     "comuna": "La Reina",
-     "accion": "Habilitación de espacio de cultivo en la logia del patio interior con riego con manguera",
+     "espacio": "Hogar en Las Condes",
+     "comuna": "Las Condes",
+     "accion": "Plantación de árboles frutales urbanos",
      "publico": false
     },
     {
-     "espacio": "Hogar en La Reina",
-     "comuna": "La Reina",
-     "accion": "Cobertura del suelo con residuos orgánicos",
+     "espacio": "Hogar en Algarrobo",
+     "comuna": "Algarrobo",
+     "accion": "Macetas de cultivo en geotextil",
      "publico": false
     },
     {
-     "espacio": "Hogar en La Reina",
-     "comuna": "La Reina",
-     "accion": "Girasoles en el jardín exterior",
+     "espacio": "Hogar en Algarrobo",
+     "comuna": "Algarrobo",
+     "accion": "Restauración de quebrada o corredor ripariano",
      "publico": false
     },
     {
-     "espacio": "Hogar en La Reina",
-     "comuna": "La Reina",
-     "accion": "Habilitación de la jardinera de cultivo con hortalizas",
+     "espacio": "Hogar en Algarrobo",
+     "comuna": "Algarrobo",
+     "accion": "Riego por goteo casero",
      "publico": false
     },
     {
-     "espacio": "Hogar en La Reina",
-     "comuna": "La Reina",
-     "accion": "Mantención del patio ordenado",
+     "espacio": "Hogar en Algarrobo",
+     "comuna": "Algarrobo",
+     "accion": "germinar semillas para su cultivo",
      "publico": false
     }
    ],
@@ -772,6 +772,27 @@ window.REPORTE = {
      ]
     },
     {
+     "a": "Camas de cultivo autorregantes",
+     "o": 0,
+     "p": 2,
+     "i": 3,
+     "esp": [
+      "Hogar en La Reina",
+      "Hogar en Las Condes",
+      "Hogar en Providencia"
+     ]
+    },
+    {
+     "a": "Guardar semillas en casa",
+     "o": 4,
+     "p": 7,
+     "i": 2,
+     "esp": [
+      "Hogar en Las Condes",
+      "Hogar en Providencia"
+     ]
+    },
+    {
      "a": "Jardines medicinales urbanos",
      "o": 3,
      "p": 6,
@@ -785,16 +806,6 @@ window.REPORTE = {
      "a": "Compostera doméstica",
      "o": 1,
      "p": 3,
-     "i": 2,
-     "esp": [
-      "Hogar en La Reina",
-      "Hogar en Providencia"
-     ]
-    },
-    {
-     "a": "Camas de cultivo autorregantes",
-     "o": 0,
-     "p": 2,
      "i": 2,
      "esp": [
       "Hogar en La Reina",
@@ -820,15 +831,6 @@ window.REPORTE = {
      ]
     },
     {
-     "a": "Guardar semillas en casa",
-     "o": 4,
-     "p": 7,
-     "i": 1,
-     "esp": [
-      "Hogar en Providencia"
-     ]
-    },
-    {
      "a": "Huertos en balcones y terrazas",
      "o": 3,
      "p": 6,
@@ -844,15 +846,6 @@ window.REPORTE = {
      "i": 1,
      "esp": [
       "Edificio Nova"
-     ]
-    },
-    {
-     "a": "Mejorar sistema de recolección de agua. Ponerle un filtro.",
-     "o": 0,
-     "p": 5,
-     "i": 1,
-     "esp": [
-      "Hogar en Las Condes"
      ]
     },
     {
@@ -988,6 +981,15 @@ window.REPORTE = {
      "i": 1,
      "esp": [
       "Hogar en Maipú"
+     ]
+    },
+    {
+     "a": "Macetas de cultivo de lechugas",
+     "o": 0,
+     "p": 0,
+     "i": 1,
+     "esp": [
+      "Hogar en Las Condes"
      ]
     },
     {
@@ -1139,6 +1141,13 @@ window.REPORTE = {
     {
      "a": "Cultivo de hongos comestibles",
      "o": 1,
+     "p": 5,
+     "i": 0,
+     "esp": []
+    },
+    {
+     "a": "Mejorar sistema de recolección de agua. Ponerle un filtro.",
+     "o": 0,
      "p": 5,
      "i": 0,
      "esp": []
@@ -1600,11 +1609,11 @@ window.REPORTE = {
      "n": 5
     },
     {
-     "accion": "Patios interiores con vegetación",
+     "accion": "Construcción con materiales reciclados",
      "n": 4
     },
     {
-     "accion": "Diseño solar pasivo",
+     "accion": "Patios interiores con vegetación",
      "n": 4
     }
    ],
@@ -1628,11 +1637,11 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Jardines verticales comestibles",
+     "accion": "Construcción con materiales reciclados",
      "n": 1
     },
     {
-     "accion": "Balcones verdes",
+     "accion": "Escaleras y senderos con materiales reutilizados",
      "n": 1
     },
     {
@@ -1640,15 +1649,39 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Construcción con materiales reciclados",
+     "accion": "Jardines verticales comestibles",
      "n": 1
     },
     {
-     "accion": "Escaleras y senderos con materiales reutilizados",
+     "accion": "Balcones verdes",
      "n": 1
     }
    ],
    "casos": [
+    {
+     "espacio": "Hogar en Algarrobo",
+     "comuna": "Algarrobo",
+     "accion": "Construcción con materiales reciclados",
+     "publico": false
+    },
+    {
+     "espacio": "Hogar en Algarrobo",
+     "comuna": "Algarrobo",
+     "accion": "Escaleras y senderos con materiales reutilizados",
+     "publico": false
+    },
+    {
+     "espacio": "Hogar en Maipú",
+     "comuna": "Maipú",
+     "accion": "Mejora de la puerta que separa la zona del gas de los artículos (orden del espacio)",
+     "publico": false
+    },
+    {
+     "espacio": "Hogar en Providencia",
+     "comuna": "Providencia",
+     "accion": "Muros verdes",
+     "publico": false
+    },
     {
      "espacio": "Hogar en San Miguel",
      "comuna": "San Miguel",
@@ -1666,30 +1699,6 @@ window.REPORTE = {
      "comuna": "Providencia",
      "accion": "Muros verdes",
      "publico": true
-    },
-    {
-     "espacio": "Hogar en Maipú",
-     "comuna": "Maipú",
-     "accion": "Mejora de la puerta que separa la zona del gas de los artículos (orden del espacio)",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en Providencia",
-     "comuna": "Providencia",
-     "accion": "Muros verdes",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en Algarrobo",
-     "comuna": "Algarrobo",
-     "accion": "Construcción con materiales reciclados",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en Algarrobo",
-     "comuna": "Algarrobo",
-     "accion": "Escaleras y senderos con materiales reutilizados",
-     "publico": false
     }
    ],
    "acciones": [
@@ -1963,11 +1972,11 @@ window.REPORTE = {
    ],
    "top_pot": [
     {
-     "accion": "Deshidratación solar",
+     "accion": "Paneles solares domésticos",
      "n": 10
     },
     {
-     "accion": "Paneles solares domésticos",
+     "accion": "Deshidratación solar",
      "n": 10
     },
     {
@@ -1977,7 +1986,7 @@ window.REPORTE = {
    ],
    "impl": [
     {
-     "accion": "Página web del espacio",
+     "accion": "Sistemas de riego automatizado de bajo consumo",
      "n": 1
     },
     {
@@ -1985,11 +1994,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Paneles solares domésticos",
-     "n": 1
-    },
-    {
-     "accion": "Aerogenerador eólico doméstico",
+     "accion": "Reciclaje",
      "n": 1
     },
     {
@@ -2001,20 +2006,24 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Reciclaje",
+     "accion": "Aerogenerador eólico doméstico",
      "n": 1
     },
     {
-     "accion": "Sistemas de riego automatizado de bajo consumo",
+     "accion": "Paneles solares domésticos",
+     "n": 1
+    },
+    {
+     "accion": "Página web del espacio",
      "n": 1
     }
    ],
    "casos": [
     {
-     "espacio": "Aucca",
-     "comuna": "Talagante",
-     "accion": "Página web del espacio",
-     "publico": true
+     "espacio": "Hogar en Algarrobo",
+     "comuna": "Algarrobo",
+     "accion": "Sistemas de riego automatizado de bajo consumo",
+     "publico": false
     },
     {
      "espacio": "Hogar en Maipú",
@@ -2023,18 +2032,6 @@ window.REPORTE = {
      "publico": false
     },
     {
-     "espacio": "Hogar en Providencia",
-     "comuna": "Providencia",
-     "accion": "Aerogenerador eólico doméstico",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en Providencia",
-     "comuna": "Providencia",
-     "accion": "Paneles solares domésticos",
-     "publico": false
-    },
-    {
      "espacio": "Hogar en La Reina",
      "comuna": "La Reina",
      "accion": "Deshidratación solar",
@@ -2053,10 +2050,22 @@ window.REPORTE = {
      "publico": false
     },
     {
-     "espacio": "Hogar en Algarrobo",
-     "comuna": "Algarrobo",
-     "accion": "Sistemas de riego automatizado de bajo consumo",
+     "espacio": "Hogar en Providencia",
+     "comuna": "Providencia",
+     "accion": "Aerogenerador eólico doméstico",
      "publico": false
+    },
+    {
+     "espacio": "Hogar en Providencia",
+     "comuna": "Providencia",
+     "accion": "Paneles solares domésticos",
+     "publico": false
+    },
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Página web del espacio",
+     "publico": true
     }
    ],
    "acciones": [
@@ -2314,23 +2323,23 @@ window.REPORTE = {
    "nombre": "Educación y Cultura",
    "subtitulo": "educación alternativa, artes y música participativa, ecología social, investigación activa y cultura de la transición",
    "ini": 2.21,
-   "act": 2.65,
+   "act": 2.62,
    "pot": 6.0,
-   "acc_impl": 8,
+   "acc_impl": 7,
    "espacios_total": 19,
    "espacios_obs": 13,
    "espacios_pot": 12,
-   "espacios_impl": 4,
+   "espacios_impl": 3,
    "acciones_obs": 46,
    "acciones_pot": 130,
-   "acciones_impl": 8,
+   "acciones_impl": 7,
    "top_obs": [
     {
      "accion": "Aprendizaje basado en huertos",
      "n": 4
     },
     {
-     "accion": "Talleres de huertos urbanos",
+     "accion": "Arte con materiales reciclados",
      "n": 3
     },
     {
@@ -2340,11 +2349,11 @@ window.REPORTE = {
    ],
    "top_pot": [
     {
-     "accion": "Talleres de huertos urbanos",
+     "accion": "Redes de huertos urbanos",
      "n": 9
     },
     {
-     "accion": "Redes de huertos urbanos",
+     "accion": "Talleres de huertos urbanos",
      "n": 9
     },
     {
@@ -2358,10 +2367,6 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Aprendizaje basado en huertos",
-     "n": 1
-    },
-    {
      "accion": "Intercambio de plantas con la Red de Agroecología",
      "n": 1
     },
@@ -2370,31 +2375,19 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Material educativo e infografías",
-     "n": 1
-    },
-    {
      "accion": "Taller de cultura regenerativa",
      "n": 1
     },
     {
-     "accion": "germinar semillas para su cultivo",
+     "accion": "Material educativo e infografías",
+     "n": 1
+    },
+    {
+     "accion": "Aprendizaje basado en huertos",
      "n": 1
     }
    ],
    "casos": [
-    {
-     "espacio": "Hogar en San Miguel",
-     "comuna": "San Miguel",
-     "accion": "Aprendizaje basado en huertos",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en San Miguel",
-     "comuna": "San Miguel",
-     "accion": "Talleres de huertos urbanos",
-     "publico": false
-    },
     {
      "espacio": "Hogar en La Reina",
      "comuna": "La Reina",
@@ -2426,9 +2419,15 @@ window.REPORTE = {
      "publico": true
     },
     {
-     "espacio": "Hogar en Algarrobo",
-     "comuna": "Algarrobo",
-     "accion": "germinar semillas para su cultivo",
+     "espacio": "Hogar en San Miguel",
+     "comuna": "San Miguel",
+     "accion": "Aprendizaje basado en huertos",
+     "publico": false
+    },
+    {
+     "espacio": "Hogar en San Miguel",
+     "comuna": "San Miguel",
+     "accion": "Talleres de huertos urbanos",
      "publico": false
     }
    ],
@@ -2486,15 +2485,6 @@ window.REPORTE = {
      "i": 1,
      "esp": [
       "Hogar en La Reina"
-     ]
-    },
-    {
-     "a": "germinar semillas para su cultivo",
-     "o": 0,
-     "p": 0,
-     "i": 1,
-     "esp": [
-      "Hogar en Algarrobo"
      ]
     },
     {
@@ -2758,11 +2748,11 @@ window.REPORTE = {
      "n": 4
     },
     {
-     "accion": "Grupos de apoyo comunitario",
+     "accion": "Deporte",
      "n": 3
     },
     {
-     "accion": "Preparación de infusiones",
+     "accion": "Consumo de alimentos locales",
      "n": 3
     }
    ],
@@ -2776,7 +2766,7 @@ window.REPORTE = {
      "n": 9
     },
     {
-     "accion": "Meditación en huertos",
+     "accion": "Cultivo de plantas medicinales",
      "n": 8
     }
    ],
@@ -3005,25 +2995,25 @@ window.REPORTE = {
    ],
    "top_pot": [
     {
-     "accion": "Compras colectivas de alimentos",
-     "n": 7
-    },
-    {
      "accion": "Producción de alimentos locales",
      "n": 7
     },
     {
-     "accion": "Comprar a granel",
+     "accion": "Compras colectivas de alimentos",
+     "n": 7
+    },
+    {
+     "accion": "Mercados agroecológicos",
      "n": 6
     }
    ],
    "impl": [
     {
-     "accion": "Producción de alimentos locales",
+     "accion": "Compras colectivas de alimentos",
      "n": 1
     },
     {
-     "accion": "Compras colectivas de alimentos",
+     "accion": "Producción de alimentos locales",
      "n": 1
     }
    ],
@@ -3269,7 +3259,7 @@ window.REPORTE = {
      "n": 3
     },
     {
-     "accion": "Redes de agroecología urbana",
+     "accion": "Acuerdos de uso y subdivisión del terreno compartido",
      "n": 2
     }
    ],
@@ -3279,11 +3269,11 @@ window.REPORTE = {
      "n": 10
     },
     {
-     "accion": "Creación de huertos comunitarios",
+     "accion": "Organizar actividades de barrio",
      "n": 6
     },
     {
-     "accion": "Organizar actividades de barrio",
+     "accion": "Defensa de áreas verdes",
      "n": 6
     }
    ],
@@ -3495,40 +3485,100 @@ window.REPORTE = {
  },
  "lista_espacios": [
   {
-   "nombre": "Hogar en San Miguel",
-   "publico": false,
-   "comuna": "San Miguel",
+   "nombre": "Huerto Observatorio al Sur",
+   "publico": true,
+   "comuna": "La Pintana",
    "region": "Región Metropolitana",
-   "tipo": "Departamento con terraza",
-   "lat": -33.51,
-   "lon": -70.66,
+   "tipo": "Huerto comunitario",
+   "lat": -33.564526,
+   "lon": -70.643425,
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
-   "implementa": true,
-   "personas": 2,
-   "cultivo_nuevo_m2": 0.25,
-   "cultivo_base_m2": 0.07,
-   "acciones": 9,
-   "compost_l": 60.0,
+   "implementa": false,
+   "personas": 7,
+   "cultivo_nuevo_m2": 0.0,
+   "cultivo_base_m2": 0.0,
+   "acciones": 0,
+   "compost_l": 0.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
    "arboles": 0
   },
   {
-   "nombre": "Hogar en La Reina",
+   "nombre": "Pewmacultores",
+   "publico": true,
+   "comuna": "Talagante",
+   "region": "Región Metropolitana",
+   "tipo": "Organización o institución",
+   "lat": -33.684417,
+   "lon": -70.950789,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": false,
+   "personas": 3,
+   "cultivo_nuevo_m2": 0.0,
+   "cultivo_base_m2": 0.0,
+   "acciones": 2,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
+  {
+   "nombre": "Hogar en Las Condes",
    "publico": false,
-   "comuna": "La Reina",
+   "comuna": "Las Condes",
    "region": "Región Metropolitana",
    "tipo": "Casa con patio/jardín",
-   "lat": -33.44,
+   "lat": -33.42,
    "lon": -70.57,
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
    "personas": 3,
-   "cultivo_nuevo_m2": 2.19,
+   "cultivo_nuevo_m2": 2.65,
    "cultivo_base_m2": 0.0,
-   "acciones": 3,
+   "acciones": 5,
+   "compost_l": 0.0,
+   "agua_l": 180.0,
+   "ruta_m2": 0.0,
+   "arboles": 1
+  },
+  {
+   "nombre": "Hogar en Algarrobo",
+   "publico": false,
+   "comuna": "Algarrobo",
+   "region": "Región de Valparaíso",
+   "tipo": "Casa con patio/jardín",
+   "lat": -33.32,
+   "lon": -71.65,
+   "cuenca": "Costeras entre Aconcagua y Maipo",
+   "subcuenca": "E. Casablanca y E. San Jeronimo (Incl.)",
+   "implementa": true,
+   "personas": 1,
+   "cultivo_nuevo_m2": 0.51,
+   "cultivo_base_m2": 0.0,
+   "acciones": 7,
+   "compost_l": 2000.0,
+   "agua_l": 0.0,
+   "ruta_m2": 237.9,
+   "arboles": 0
+  },
+  {
+   "nombre": "Hogar en Maipú",
+   "publico": false,
+   "comuna": "Maipú",
+   "region": "Región Metropolitana",
+   "tipo": "Casa con patio/jardín",
+   "lat": -33.53,
+   "lon": -70.76,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": true,
+   "personas": 3,
+   "cultivo_nuevo_m2": 3.99,
+   "cultivo_base_m2": 5.0,
+   "acciones": 7,
    "compost_l": 0.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
@@ -3555,197 +3605,97 @@ window.REPORTE = {
    "arboles": 0
   },
   {
-   "nombre": "Hogar en Santiago",
+   "nombre": "Hogar en La Reina",
    "publico": false,
-   "comuna": "Santiago",
-   "region": "Región Metropolitana",
-   "tipo": "Terreno urbano en recuperación",
-   "lat": -33.41,
-   "lon": -70.63,
-   "cuenca": "Río Maipo",
-   "subcuenca": "Mapocho Bajo",
-   "implementa": false,
-   "personas": 15,
-   "cultivo_nuevo_m2": 0.0,
-   "cultivo_base_m2": 0.0,
-   "acciones": 0,
-   "compost_l": 0.0,
-   "agua_l": 0.0,
-   "ruta_m2": 0.0,
-   "arboles": 0
-  },
-  {
-   "nombre": "Aucca",
-   "publico": true,
-   "comuna": "Talagante",
-   "region": "Región Metropolitana",
-   "tipo": "Centro comunitario",
-   "lat": -33.68427425294481,
-   "lon": -70.95047790538419,
-   "cuenca": "Río Maipo",
-   "subcuenca": "Mapocho Bajo",
-   "implementa": true,
-   "personas": 9,
-   "cultivo_nuevo_m2": 0.0,
-   "cultivo_base_m2": 186.6,
-   "acciones": 3,
-   "compost_l": 0.0,
-   "agua_l": 0.0,
-   "ruta_m2": 0.0,
-   "arboles": 0
-  },
-  {
-   "nombre": "Edificio Nova",
-   "publico": true,
-   "comuna": "Providencia",
-   "region": "Región Metropolitana",
-   "tipo": "Comunidad / copropiedad",
-   "lat": -33.4424744,
-   "lon": -70.5906562,
-   "cuenca": "Río Maipo",
-   "subcuenca": "Mapocho Bajo",
-   "implementa": true,
-   "personas": 5,
-   "cultivo_nuevo_m2": 3.0,
-   "cultivo_base_m2": 0.0,
-   "acciones": 2,
-   "compost_l": 0.0,
-   "agua_l": 0.0,
-   "ruta_m2": 0.0,
-   "arboles": 0
-  },
-  {
-   "nombre": "Rende Bú Café",
-   "publico": true,
-   "comuna": "Providencia",
-   "region": "Región Metropolitana",
-   "tipo": "Organización o institución",
-   "lat": -33.440582,
-   "lon": -70.591927,
-   "cuenca": "Río Maipo",
-   "subcuenca": "Mapocho Bajo",
-   "implementa": true,
-   "personas": 7,
-   "cultivo_nuevo_m2": 2.4,
-   "cultivo_base_m2": 0.0,
-   "acciones": 3,
-   "compost_l": 0.0,
-   "agua_l": 0.0,
-   "ruta_m2": 0.0,
-   "arboles": 0
-  },
-  {
-   "nombre": "Hogar en Las Condes",
-   "publico": false,
-   "comuna": "Las Condes",
+   "comuna": "La Reina",
    "region": "Región Metropolitana",
    "tipo": "Casa con patio/jardín",
-   "lat": -33.42,
+   "lat": -33.44,
    "lon": -70.57,
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
-   "implementa": false,
-   "personas": 3,
-   "cultivo_nuevo_m2": 0.0,
-   "cultivo_base_m2": 0.0,
-   "acciones": 0,
-   "compost_l": 0.0,
-   "agua_l": 0.0,
-   "ruta_m2": 0.0,
-   "arboles": 0
-  },
-  {
-   "nombre": "Huerto Observatorio al Sur",
-   "publico": true,
-   "comuna": "La Pintana",
-   "region": "Región Metropolitana",
-   "tipo": "Huerto comunitario",
-   "lat": -33.564526,
-   "lon": -70.643425,
-   "cuenca": "Río Maipo",
-   "subcuenca": "Mapocho Bajo",
-   "implementa": false,
-   "personas": 7,
-   "cultivo_nuevo_m2": 0.0,
-   "cultivo_base_m2": 0.0,
-   "acciones": 0,
-   "compost_l": 0.0,
-   "agua_l": 0.0,
-   "ruta_m2": 0.0,
-   "arboles": 0
-  },
-  {
-   "nombre": "Lavaseco Florencia",
-   "publico": true,
-   "comuna": "Providencia",
-   "region": "Región Metropolitana",
-   "tipo": "Organización o institución",
-   "lat": -33.440582,
-   "lon": -70.591927,
-   "cuenca": "Río Maipo",
-   "subcuenca": "Mapocho Bajo",
    "implementa": true,
-   "personas": 5,
-   "cultivo_nuevo_m2": 2.4,
+   "personas": 3,
+   "cultivo_nuevo_m2": 2.19,
    "cultivo_base_m2": 0.0,
-   "acciones": 2,
+   "acciones": 3,
    "compost_l": 0.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
    "arboles": 0
   },
   {
-   "nombre": "Hogar en Reñaca",
+   "nombre": "Hogar en Santo Domingo",
    "publico": false,
-   "comuna": "Reñaca",
+   "comuna": "Santo Domingo",
    "region": "Región de Valparaíso",
-   "tipo": "Ecobarrio / terreno subdividido",
-   "lat": -32.96,
-   "lon": -71.54,
-   "cuenca": "Costeras entre Aconcagua y Maipo",
-   "subcuenca": "E. Marga-Marga",
-   "implementa": false,
-   "personas": 2,
-   "cultivo_nuevo_m2": 0.0,
+   "tipo": "Casa con patio/jardín",
+   "lat": -33.79,
+   "lon": -71.68,
+   "cuenca": "Costeras entre Maipo y Rapel",
+   "subcuenca": "Estero Yali",
+   "implementa": true,
+   "personas": 12,
+   "cultivo_nuevo_m2": 2.0,
    "cultivo_base_m2": 0.0,
-   "acciones": 0,
-   "compost_l": 0.0,
+   "acciones": 3,
+   "compost_l": 1000.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
-   "arboles": 0
+   "arboles": 1
   },
   {
-   "nombre": "Hogar en Maipú",
+   "nombre": "Hogar en La Reina",
    "publico": false,
-   "comuna": "Maipú",
+   "comuna": "La Reina",
    "region": "Región Metropolitana",
    "tipo": "Casa con patio/jardín",
-   "lat": -33.53,
-   "lon": -70.76,
+   "lat": -33.44,
+   "lon": -70.57,
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
    "personas": 3,
-   "cultivo_nuevo_m2": 3.99,
-   "cultivo_base_m2": 5.0,
-   "acciones": 7,
-   "compost_l": 0.0,
+   "cultivo_nuevo_m2": 0.3,
+   "cultivo_base_m2": 0.0,
+   "acciones": 6,
+   "compost_l": 60.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
    "arboles": 0
   },
   {
-   "nombre": "Liceo Experimental Manuel de Salas",
-   "publico": true,
-   "comuna": "Ñuñoa",
+   "nombre": "Hogar en Providencia",
+   "publico": false,
+   "comuna": "Providencia",
    "region": "Región Metropolitana",
-   "tipo": "Escuela / jardín infantil",
-   "lat": -33.4540994,
-   "lon": -70.5911306,
+   "tipo": "Departamento con terraza",
+   "lat": -33.44,
+   "lon": -70.59,
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
+   "implementa": true,
+   "personas": 2,
+   "cultivo_nuevo_m2": 2.12,
+   "cultivo_base_m2": 0.0,
+   "acciones": 8,
+   "compost_l": 110.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 4
+  },
+  {
+   "nombre": "Hogar en Valparaíso",
+   "publico": false,
+   "comuna": "Valparaíso",
+   "region": "Región de Valparaíso",
+   "tipo": "Casa con patio/jardín",
+   "lat": -33.06,
+   "lon": -71.57,
+   "cuenca": "Costeras entre Aconcagua y Maipo",
+   "subcuenca": "Lago Peñuelas",
    "implementa": false,
-   "personas": 418,
+   "personas": 1,
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
    "acciones": 0,
@@ -3775,24 +3725,64 @@ window.REPORTE = {
    "arboles": 0
   },
   {
-   "nombre": "Hogar en Providencia",
+   "nombre": "Liceo Experimental Manuel de Salas",
+   "publico": true,
+   "comuna": "Ñuñoa",
+   "region": "Región Metropolitana",
+   "tipo": "Escuela / jardín infantil",
+   "lat": -33.4540994,
+   "lon": -70.5911306,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": false,
+   "personas": 418,
+   "cultivo_nuevo_m2": 0.0,
+   "cultivo_base_m2": 0.0,
+   "acciones": 0,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
+  {
+   "nombre": "Hogar en Las Condes",
    "publico": false,
-   "comuna": "Providencia",
+   "comuna": "Las Condes",
+   "region": "Región Metropolitana",
+   "tipo": "Casa con patio/jardín",
+   "lat": -33.42,
+   "lon": -70.57,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": false,
+   "personas": 3,
+   "cultivo_nuevo_m2": 0.0,
+   "cultivo_base_m2": 0.0,
+   "acciones": 0,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
+  {
+   "nombre": "Hogar en San Miguel",
+   "publico": false,
+   "comuna": "San Miguel",
    "region": "Región Metropolitana",
    "tipo": "Departamento con terraza",
-   "lat": -33.44,
-   "lon": -70.59,
+   "lat": -33.51,
+   "lon": -70.66,
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
    "personas": 2,
-   "cultivo_nuevo_m2": 2.12,
-   "cultivo_base_m2": 0.0,
-   "acciones": 8,
-   "compost_l": 110.0,
+   "cultivo_nuevo_m2": 0.25,
+   "cultivo_base_m2": 0.07,
+   "acciones": 9,
+   "compost_l": 60.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
-   "arboles": 4
+   "arboles": 0
   },
   {
    "nombre": "Hogar en El Quisco",
@@ -3815,37 +3805,17 @@ window.REPORTE = {
    "arboles": 0
   },
   {
-   "nombre": "Hogar en Las Condes",
+   "nombre": "Hogar en Reñaca",
    "publico": false,
-   "comuna": "Las Condes",
-   "region": "Región Metropolitana",
-   "tipo": "Casa con patio/jardín",
-   "lat": -33.42,
-   "lon": -70.57,
-   "cuenca": "Río Maipo",
-   "subcuenca": "Mapocho Bajo",
-   "implementa": true,
-   "personas": 3,
-   "cultivo_nuevo_m2": 3.0,
-   "cultivo_base_m2": 0.0,
-   "acciones": 3,
-   "compost_l": 0.0,
-   "agua_l": 180.0,
-   "ruta_m2": 0.0,
-   "arboles": 1
-  },
-  {
-   "nombre": "Hogar en Valparaíso",
-   "publico": false,
-   "comuna": "Valparaíso",
+   "comuna": "Reñaca",
    "region": "Región de Valparaíso",
-   "tipo": "Casa con patio/jardín",
-   "lat": -33.06,
-   "lon": -71.57,
+   "tipo": "Ecobarrio / terreno subdividido",
+   "lat": -32.96,
+   "lon": -71.54,
    "cuenca": "Costeras entre Aconcagua y Maipo",
-   "subcuenca": "Lago Peñuelas",
+   "subcuenca": "E. Marga-Marga",
    "implementa": false,
-   "personas": 1,
+   "personas": 2,
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
    "acciones": 0,
@@ -3855,64 +3825,104 @@ window.REPORTE = {
    "arboles": 0
   },
   {
-   "nombre": "Hogar en La Reina",
-   "publico": false,
-   "comuna": "La Reina",
+   "nombre": "Lavaseco Florencia",
+   "publico": true,
+   "comuna": "Providencia",
    "region": "Región Metropolitana",
-   "tipo": "Casa con patio/jardín",
-   "lat": -33.44,
-   "lon": -70.57,
+   "tipo": "Organización o institución",
+   "lat": -33.440582,
+   "lon": -70.591927,
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
-   "personas": 3,
-   "cultivo_nuevo_m2": 0.3,
+   "personas": 5,
+   "cultivo_nuevo_m2": 2.4,
    "cultivo_base_m2": 0.0,
-   "acciones": 6,
-   "compost_l": 60.0,
+   "acciones": 2,
+   "compost_l": 0.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
    "arboles": 0
   },
   {
-   "nombre": "Hogar en Algarrobo",
-   "publico": false,
-   "comuna": "Algarrobo",
-   "region": "Región de Valparaíso",
-   "tipo": "Casa con patio/jardín",
-   "lat": -33.32,
-   "lon": -71.65,
-   "cuenca": "Costeras entre Aconcagua y Maipo",
-   "subcuenca": "E. Casablanca y E. San Jeronimo (Incl.)",
+   "nombre": "Rende Bú Café",
+   "publico": true,
+   "comuna": "Providencia",
+   "region": "Región Metropolitana",
+   "tipo": "Organización o institución",
+   "lat": -33.440582,
+   "lon": -70.591927,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
    "implementa": true,
-   "personas": 1,
-   "cultivo_nuevo_m2": 0.51,
-   "cultivo_base_m2": 0.0,
-   "acciones": 8,
-   "compost_l": 2000.0,
-   "agua_l": 0.0,
-   "ruta_m2": 237.9,
-   "arboles": 0
-  },
-  {
-   "nombre": "Hogar en Santo Domingo",
-   "publico": false,
-   "comuna": "Santo Domingo",
-   "region": "Región de Valparaíso",
-   "tipo": "Casa con patio/jardín",
-   "lat": -33.79,
-   "lon": -71.68,
-   "cuenca": "Costeras entre Maipo y Rapel",
-   "subcuenca": "Estero Yali",
-   "implementa": true,
-   "personas": 12,
-   "cultivo_nuevo_m2": 2.0,
+   "personas": 7,
+   "cultivo_nuevo_m2": 2.4,
    "cultivo_base_m2": 0.0,
    "acciones": 3,
-   "compost_l": 1000.0,
+   "compost_l": 0.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
-   "arboles": 1
+   "arboles": 0
+  },
+  {
+   "nombre": "Edificio Nova",
+   "publico": true,
+   "comuna": "Providencia",
+   "region": "Región Metropolitana",
+   "tipo": "Comunidad / copropiedad",
+   "lat": -33.4424744,
+   "lon": -70.5906562,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": true,
+   "personas": 5,
+   "cultivo_nuevo_m2": 3.0,
+   "cultivo_base_m2": 0.0,
+   "acciones": 2,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
+  {
+   "nombre": "Aucca",
+   "publico": true,
+   "comuna": "Talagante",
+   "region": "Región Metropolitana",
+   "tipo": "Centro comunitario",
+   "lat": -33.68427425294481,
+   "lon": -70.95047790538419,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": true,
+   "personas": 9,
+   "cultivo_nuevo_m2": 0.0,
+   "cultivo_base_m2": 186.6,
+   "acciones": 3,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
+  {
+   "nombre": "Hogar en Santiago",
+   "publico": false,
+   "comuna": "Santiago",
+   "region": "Región Metropolitana",
+   "tipo": "Terreno urbano en recuperación",
+   "lat": -33.41,
+   "lon": -70.63,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": false,
+   "personas": 15,
+   "cultivo_nuevo_m2": 0.0,
+   "cultivo_base_m2": 0.0,
+   "acciones": 0,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
   }
  ]
 };
