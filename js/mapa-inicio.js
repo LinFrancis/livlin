@@ -18,7 +18,7 @@
   var sub = document.getElementById('mapaInicioSub');
   if (sub) sub.textContent = cu.length + (cu.length === 1 ? ' cuenca hidrográfica, ' : ' cuencas hidrográficas, ') + nCom + (nCom === 1 ? ' comuna' : ' comunas');
   var arriba = document.getElementById('mapaInicioLeyendaArriba');
-  if (arriba) arriba.innerHTML = '<li><i class="d on"></i><span>Con implementación</span></li><li><i class="d off"></i><span>Con diagnóstico y diseño</span></li>';
+  if (arriba) arriba.innerHTML = '<li><i class="d on"></i><span>Con implementación</span></li><li><i class="d off"></i><span>Con diagnóstico y diseño</span></li><li><i class="d sv"></i><span>Solo un servicio, sin diagnóstico</span></li>';
   var leg = document.getElementById('mapaInicioLeyenda');
   if (leg) {
     leg.innerHTML = cu.map(function (c) {
@@ -44,7 +44,8 @@
     R.lista_espacios.forEach(function (e) {
       var k = e.lat + ',' + e.lon; seen[k] = (seen[k] || 0) + 1; var n = seen[k] - 1;
       var a = n * 2.4, r = 0.0016 * Math.ceil(n / 3), dx = n ? Math.cos(a) * r : 0, dy = n ? Math.sin(a) * r : 0;
-      var m = L.circleMarker([e.lat + dy, e.lon + dx], { radius: 7, weight: 2.5, color: e.implementa ? '#fff' : '#E1AA36', fillColor: e.implementa ? '#112E4D' : '#fff', fillOpacity: 1, interactive: false });
+      var sv = e.estado === 'servicio';
+      var m = L.circleMarker([e.lat + dy, e.lon + dx], sv ? { radius: 7, weight: 2.5, color: '#7C8FA3', dashArray: '3 3', fillColor: '#E8EDF2', fillOpacity: 1, interactive: false } : { radius: 7, weight: 2.5, color: e.implementa ? '#fff' : '#E1AA36', fillColor: e.implementa ? '#112E4D' : '#fff', fillOpacity: 1, interactive: false });
       m.espacio = e; m.addTo(map); marks.push(m);
     });
     todo(); setTimeout(todo, 250); setTimeout(todo, 900);

@@ -35,7 +35,7 @@
 
   $('res-kpis').innerHTML = [
     [R.espacios, t('Proyectos acompañados'), tf('{0} hogares y {1} organizaciones', R.hogares, R.organizaciones)],
-    [nf(R.personas_espacios), t('Personas beneficiarias · diagnóstico y diseño'), tf('Quienes habitan los espacios acompañados · ajustado por doble conteo (−{0} %)', R.doble_conteo.pct)],
+    [nf(R.personas_espacios), t('Personas beneficiarias · espacios acompañados'), tf('Quienes habitan los espacios acompañados · ajustado por doble conteo (−{0} %)', R.doble_conteo.pct)],
     [nf(R.personas_impl), t('Personas beneficiarias · implementación'), t('Espacios donde ya se construyó o instaló algo · ajustado por doble conteo')],
     [nf(R.cultivo.nuevo_m2, 1) + ' m²', t('Cultivo agroecológico urbano implementado'), t('Camas de cultivo nuevas con LivLin')]
   ].map(function (k) { return '<div class="rk"><b>' + k[0] + '</b><span>' + k[1] + '</span><i>' + k[2] + '</i></div>'; }).join('');

@@ -64,3 +64,5 @@
 
 /* Lo que ya hemos realizado: una sola tarjeta, centrada */
 .impacto-thumbs.lo-realizado { grid-template-columns: minmax(0, 620px); justify-content: center; margin-top: 28px; }
+
+.mapa-inicio-leyenda i.d.sv { background: #E8EDF2; border: 3px dashed #7C8FA3; }

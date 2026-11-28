@@ -19,7 +19,7 @@
   if (m) {
     var items = [
       [nf(R.espacios), 'Proyectos'],
-      [nf(R.personas_espacios), 'Personas beneficiarias: Etapas Diagnóstico y Diseño'],
+      [nf(R.personas_espacios), 'Personas beneficiarias: espacios acompañados'],
       [nf(R.personas_impl), 'Personas beneficiarias: Etapa Implementación'],
       [nf1(R.cultivo.nuevo_m2) + ' m²', 'Cultivo agroecológico urbano implementado']
     ];

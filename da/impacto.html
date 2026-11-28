@@ -265,6 +265,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 .ri .d{display:inline-block;width:13px;height:13px;border-radius:50%;vertical-align:-2px;margin-right:6px}
 .ri .d.on{background:var(--text);border:3px solid #fff;box-shadow:0 0 0 1px var(--text)}
 .ri .d.off{background:#fff;border:3px solid var(--amber)}
+.ri .d.sv{background:#E8EDF2;border:3px dashed #7C8FA3}
 .ri .cuencas{display:flex;flex-direction:column;gap:12px}
 .ri .cuenca{all:unset;box-sizing:border-box;cursor:pointer;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;transition:.25s;display:block}
 .ri .cuenca:hover,.ri .cuenca.on{box-shadow:var(--shadow);transform:translateX(3px);background:#fff}
@@ -714,6 +715,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
         <div class="mapleg">
           <span><i class="d on"></i> Med implementering</span>
           <span><i class="d off"></i> Med diagnose og design</span>
+          <span><i class="d sv"></i> Kun én tjeneste, ingen diagnose</span>
         </div>
       </div>
       <div class="cuencas" id="cuencas"></div>
@@ -952,7 +954,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=7"></script>
-  <script src="/js/impacto-datos.js?v=43"></script>
+  <script src="/js/impacto-datos.js?v=44"></script>
   <script src="/js/video-fondos.js?v=5"></script>
   <script src="/js/casos.js"></script>
   <script src="/js/gestor-trabajos.js?v=3"></script>
@@ -990,7 +992,7 @@ const cuadro=([v,d,ti,i,p])=>`<div class="n${p?' n--pers n--p'+p:''}">${p?PERS:'
 const comunasN=new Set(R.lista_espacios.map(e=>e.comuna)).size;
 $('grid-main').innerHTML=[
  [R.espacios,0,t('Proyectos acompañados'),t('Hogares y organizaciones acompañados')],
- [R.personas_espacios,0,t('Personas beneficiarias · diagnóstico y diseño'),tf('Quienes habitan los espacios que diagnosticamos y diseñamos · ajustado por doble conteo (−{0} %)',R.doble_conteo.pct),1],
+ [R.personas_espacios,0,t('Personas beneficiarias · espacios acompañados'),tf('{0} en espacios con diagnóstico y diseño y {1} en espacios con un solo servicio (drone o facilitación) · ajustado por doble conteo (−{2} %)',R.personas_diag,R.personas_servicio,R.doble_conteo.pct),1],
  [R.personas_impl,0,t('Personas beneficiarias · implementación'),tf('Quienes ya viven espacios implementados ({0}% mujeres) · ajustado por doble conteo',R.pct_mujeres_impl),2]
 ].map(cuadro).join('');
 $('grid-acc').innerHTML=[[R.acciones,0,t('Acciones regenerativas implementadas'),t('Camas de cultivo, compostaje, captación de agua, árboles, rutas y más.')]].map(cuadro).join('');
@@ -1013,7 +1015,7 @@ $('grid-b2').innerHTML=[
  [R.dron?R.dron.total:0,0,t('Servicios de drone'),R.dron?tf('{0} con registro audiovisual · {1} solo fotografía de terreno',R.dron.audiovisual,R.dron.fotografia):'']
 ].map(cuadro).join('');
 
-$('n-nota').textContent=tf('Cifras de la plataforma de Indagación Regenerativa. «Personas beneficiarias» son quienes habitan cada espacio (en diagnóstico y diseño, todos los acompañados; en implementación, solo donde ya se construyó algo), con un ajuste de {0} % por doble conteo ({1} registradas → {2}). Asesorías y talleres se cuentan aparte.',DC.pct,nf(R.personas_espacios_bruto),nf(R.personas_espacios));
+$('n-nota').textContent=tf('Cifras de la plataforma de Indagación Regenerativa. «Personas beneficiarias» son quienes habitan cada espacio (todos los acompañados, incluidos los que recibieron un solo servicio; en implementación, solo donde ya se construyó algo), con un ajuste de {0} % por doble conteo ({1} registradas → {2}). Asesorías y talleres se cuentan aparte.',DC.pct,nf(R.personas_espacios_bruto),nf(R.personas_espacios));
 $('metodo-dc').innerHTML=`${t(DC.texto)} ${tf('En el primer año se descuentan {0} personas ({1} registradas → {2} contando espacios, asesorías y talleres).',nf(DC.descuento),nf(R.personas_bruto),nf(R.personas))}`;
 
 // ---- Qué cambió en la tierra
@@ -1056,8 +1058,8 @@ function iniciarMapa(){
   R.lista_espacios.forEach(e=>{
     const k=e.lat+','+e.lon;seen[k]=(seen[k]||0)+1;const n=seen[k]-1;
     const a=n*2.4,r=0.0016*Math.ceil(n/3),dx=n?Math.cos(a)*r:0,dy=n?Math.sin(a)*r:0;
-    const m=L.circleMarker([e.lat+dy,e.lon+dx],{radius:9,weight:3,color:e.implementa?'#fff':'#E1AA36',fillColor:e.implementa?'#112E4D':'#fff',fillOpacity:1});
-    m.bindPopup(`<div class="pop"><b>${t(e.nombre)}</b><br>${t(e.comuna)} · ${t(e.tipo)}<br><span>${tf('Cuenca {0}',t(e.cuenca))}<br>${tf('Subcuenca {0}',t(e.subcuenca))}</span><hr>${e.implementa?`<b>${t('Con implementación')}</b><br>${tf('{0} acciones',e.acciones)}${e.cultivo_nuevo_m2?` · ${tf('{0} m² de cultivo nuevo',nf(e.cultivo_nuevo_m2,1))}`:''}`:t('Con diagnóstico y diseño')}</div>`);
+    const m=L.circleMarker([e.lat+dy,e.lon+dx],(e.estado==='servicio'?{radius:9,weight:3,color:'#7C8FA3',dashArray:'3 3',fillColor:'#E8EDF2',fillOpacity:1}:{radius:9,weight:3,color:e.implementa?'#fff':'#E1AA36',fillColor:e.implementa?'#112E4D':'#fff',fillOpacity:1}));
+    m.bindPopup(`<div class="pop"><b>${t(e.nombre)}</b><br>${t(e.comuna)} · ${t(e.tipo)}<br><span>${tf('Cuenca {0}',t(e.cuenca))}<br>${tf('Subcuenca {0}',t(e.subcuenca))}</span><hr>${e.implementa?`<b>${t('Con implementación')}</b><br>${tf('{0} acciones',e.acciones)}${e.cultivo_nuevo_m2?` · ${tf('{0} m² de cultivo nuevo',nf(e.cultivo_nuevo_m2,1))}`:''}`:(e.estado==='servicio'?`<b>${t('Solo un servicio, sin diagnóstico')}</b><br>${t(e.servicio)}`:t('Con diagnóstico y diseño'))}</div>`);
     m.espacio=e;m.addTo(map);marks.push(m);
   });
   todo();

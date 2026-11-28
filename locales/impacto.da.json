@@ -533,5 +533,11 @@
  "Chengdu · China": "Chengdu · Kina",
  "Lombricultura": "Regnormekompostering",
  "CECOSF · Ñuñoa": "CECOSF · Ñuñoa",
- "Taller de compostaje en el CECOSF Villa Olímpica.": "Kompostværksted på CECOSF Villa Olímpica."
+ "Taller de compostaje en el CECOSF Villa Olímpica.": "Kompostværksted på CECOSF Villa Olímpica.",
+ "Solo un servicio, sin diagnóstico": "Kun én tjeneste, ingen diagnose",
+ "Servicio de drone y registro audiovisual": "Droneservice og audiovisuel optagelse",
+ "Acompañamiento en Teoría de Cambio (3 sesiones online, proceso detenido)": "Støtte til Forandringsteori (3 online sessioner, processen er sat på pause)",
+ "Personas beneficiarias · espacios acompañados": "Modtagere · fulgte rum",
+ "{0} en espacios con diagnóstico y diseño y {1} en espacios con un solo servicio (drone o facilitación) · ajustado por doble conteo (−{2} %)": "{0} i rum med diagnose og design og {1} i rum med kun én tjeneste (drone eller facilitering) · justeret for dobbelttælling (−{2} %)",
+ "Cifras de la plataforma de Indagación Regenerativa. «Personas beneficiarias» son quienes habitan cada espacio (todos los acompañados, incluidos los que recibieron un solo servicio; en implementación, solo donde ya se construyó algo), con un ajuste de {0} % por doble conteo ({1} registradas → {2}). Asesorías y talleres se cuentan aparte.": "Tal fra platformen for Regenerativ Undersøgelse. “Modtagere” er dem, der bor i hvert rum (alle rum, vi har fulgt, også dem, der kun fik én tjeneste; i implementering kun hvor noget allerede er bygget), justeret med {0} % for dobbelttælling ({1} registrerede → {2}). Rådgivning og værksteder tælles separat."
 }

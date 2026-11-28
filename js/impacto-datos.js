@@ -11,6 +11,10 @@ window.REPORTE = {
  "personas_bruto": 697,
  "personas_espacios": 504,
  "personas_espacios_bruto": 530,
+ "personas_diag": 480,
+ "personas_servicio": 24,
+ "espacios_diag": 19,
+ "espacios_servicio": 3,
  "doble_conteo": {
   "pct": 5,
   "tasa": 0.05,
@@ -640,7 +644,7 @@ window.REPORTE = {
      "n": 9
     },
     {
-     "accion": "Jardines para abejas nativas",
+     "accion": "Camas de cultivo biointensivo",
      "n": 8
     }
    ],
@@ -678,11 +682,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Macetas de cultivo en geotextil",
+     "accion": "Restauración de quebrada o corredor ripariano",
      "n": 1
     },
     {
-     "accion": "Restauración de quebrada o corredor ripariano",
+     "accion": "germinar semillas para su cultivo",
      "n": 1
     },
     {
@@ -690,7 +694,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "germinar semillas para su cultivo",
+     "accion": "Macetas de cultivo en geotextil",
      "n": 1
     }
    ],
@@ -1620,7 +1624,7 @@ window.REPORTE = {
      "n": 4
     },
     {
-     "accion": "Patios interiores con vegetación",
+     "accion": "Diseño solar pasivo",
      "n": 4
     }
    ],
@@ -1656,11 +1660,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Balcones verdes",
+     "accion": "Jardines verticales comestibles",
      "n": 1
     },
     {
-     "accion": "Jardines verticales comestibles",
+     "accion": "Balcones verdes",
      "n": 1
     }
    ],
@@ -2001,7 +2005,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Usar ampolletas LED",
+     "accion": "Deshidratación solar",
      "n": 1
     },
     {
@@ -2009,15 +2013,15 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Deshidratación solar",
-     "n": 1
-    },
-    {
-     "accion": "Paneles solares domésticos",
+     "accion": "Usar ampolletas LED",
      "n": 1
     },
     {
      "accion": "Aerogenerador eólico doméstico",
+     "n": 1
+    },
+    {
+     "accion": "Paneles solares domésticos",
      "n": 1
     },
     {
@@ -2346,11 +2350,11 @@ window.REPORTE = {
      "n": 4
     },
     {
-     "accion": "Intercambio de plantas",
+     "accion": "Arte con materiales reciclados",
      "n": 3
     },
     {
-     "accion": "Arte con materiales reciclados",
+     "accion": "Talleres de compostaje",
      "n": 3
     }
    ],
@@ -2364,7 +2368,7 @@ window.REPORTE = {
      "n": 9
     },
     {
-     "accion": "Talleres de agroecología urbana",
+     "accion": "Redes de semillas",
      "n": 8
     }
    ],
@@ -2378,15 +2382,15 @@ window.REPORTE = {
      "n": 1
     },
     {
+     "accion": "Capacitación comunitaria en manejo de huerta, compostera y plantas medicinales",
+     "n": 1
+    },
+    {
      "accion": "Material educativo e infografías",
      "n": 1
     },
     {
      "accion": "Taller de cultura regenerativa",
-     "n": 1
-    },
-    {
-     "accion": "Capacitación comunitaria en manejo de huerta, compostera y plantas medicinales",
      "n": 1
     },
     {
@@ -2755,11 +2759,11 @@ window.REPORTE = {
      "n": 4
     },
     {
-     "accion": "Deporte",
+     "accion": "Consumo de alimentos locales",
      "n": 3
     },
     {
-     "accion": "Consumo de alimentos locales",
+     "accion": "Deporte",
      "n": 3
     }
    ],
@@ -2773,7 +2777,7 @@ window.REPORTE = {
      "n": 9
     },
     {
-     "accion": "Meditación en huertos",
+     "accion": "Cultivo de plantas medicinales",
      "n": 8
     }
    ],
@@ -2992,11 +2996,11 @@ window.REPORTE = {
      "n": 7
     },
     {
-     "accion": "Evitar plásticos de un solo uso",
+     "accion": "Reparación de objetos",
      "n": 4
     },
     {
-     "accion": "Reparación de objetos",
+     "accion": "Evitar plásticos de un solo uso",
      "n": 4
     }
    ],
@@ -3502,6 +3506,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": false,
+   "estado": "servicio",
+   "servicio": "Servicio de drone y registro audiovisual",
    "personas": 7,
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
@@ -3522,6 +3528,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": false,
+   "estado": "servicio",
+   "servicio": "Servicio de drone y registro audiovisual",
    "personas": 3,
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
@@ -3542,6 +3550,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 3,
    "cultivo_nuevo_m2": 2.65,
    "cultivo_base_m2": 0.0,
@@ -3562,6 +3572,8 @@ window.REPORTE = {
    "cuenca": "Costeras entre Aconcagua y Maipo",
    "subcuenca": "E. Casablanca y E. San Jeronimo (Incl.)",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 1,
    "cultivo_nuevo_m2": 0.51,
    "cultivo_base_m2": 0.0,
@@ -3582,6 +3594,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 3,
    "cultivo_nuevo_m2": 3.99,
    "cultivo_base_m2": 5.0,
@@ -3602,6 +3616,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 5,
    "cultivo_nuevo_m2": 2.4,
    "cultivo_base_m2": 0.0,
@@ -3622,6 +3638,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 3,
    "cultivo_nuevo_m2": 2.19,
    "cultivo_base_m2": 0.0,
@@ -3642,6 +3660,8 @@ window.REPORTE = {
    "cuenca": "Costeras entre Maipo y Rapel",
    "subcuenca": "Estero Yali",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 12,
    "cultivo_nuevo_m2": 2.0,
    "cultivo_base_m2": 0.0,
@@ -3662,6 +3682,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 3,
    "cultivo_nuevo_m2": 0.3,
    "cultivo_base_m2": 0.0,
@@ -3682,6 +3704,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 2,
    "cultivo_nuevo_m2": 2.12,
    "cultivo_base_m2": 0.0,
@@ -3702,6 +3726,8 @@ window.REPORTE = {
    "cuenca": "Costeras entre Aconcagua y Maipo",
    "subcuenca": "Lago Peñuelas",
    "implementa": false,
+   "estado": "diagnostico",
+   "servicio": "",
    "personas": 1,
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
@@ -3722,6 +3748,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 20,
    "cultivo_nuevo_m2": 10.2,
    "cultivo_base_m2": 0.0,
@@ -3742,6 +3770,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": false,
+   "estado": "diagnostico",
+   "servicio": "",
    "personas": 418,
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
@@ -3762,6 +3792,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": false,
+   "estado": "diagnostico",
+   "servicio": "",
    "personas": 3,
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
@@ -3782,6 +3814,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 2,
    "cultivo_nuevo_m2": 0.25,
    "cultivo_base_m2": 0.07,
@@ -3802,6 +3836,8 @@ window.REPORTE = {
    "cuenca": "Costeras entre Aconcagua y Maipo",
    "subcuenca": "E. del Rosario (Incl.) a R. Maipo",
    "implementa": false,
+   "estado": "diagnostico",
+   "servicio": "",
    "personas": 1,
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
@@ -3822,6 +3858,8 @@ window.REPORTE = {
    "cuenca": "Costeras entre Aconcagua y Maipo",
    "subcuenca": "E. Marga-Marga",
    "implementa": false,
+   "estado": "diagnostico",
+   "servicio": "",
    "personas": 2,
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
@@ -3842,6 +3880,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 5,
    "cultivo_nuevo_m2": 2.4,
    "cultivo_base_m2": 0.0,
@@ -3862,6 +3902,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 7,
    "cultivo_nuevo_m2": 2.4,
    "cultivo_base_m2": 0.0,
@@ -3882,6 +3924,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 5,
    "cultivo_nuevo_m2": 3.0,
    "cultivo_base_m2": 0.0,
@@ -3902,6 +3946,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
    "personas": 9,
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 186.6,
@@ -3922,6 +3968,8 @@ window.REPORTE = {
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": false,
+   "estado": "servicio",
+   "servicio": "Acompañamiento en Teoría de Cambio (3 sesiones online, proceso detenido)",
    "personas": 15,
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
