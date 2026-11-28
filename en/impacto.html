@@ -456,6 +456,8 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 .ri .reto .reto-ev{flex:1.7;border:0;border-radius:0;background:transparent;padding:20px 24px;display:flex;flex-direction:column;gap:6px}
 .ri .reto-ev b{font-size:1.1rem}
 .ri .reto-ev p{margin:0;font-size:.95rem;line-height:1.55;color:var(--text-soft)}
+.ri .reto .reto-img{display:block;width:100%;height:170px;object-fit:cover;border-radius:12px;margin-bottom:12px;background:#e9efe9}
+@media(max-width:720px){.ri .reto .reto-img{height:190px}}
 .ri .reto .fuente{font-size:.78rem;color:var(--muted);line-height:1.4;margin-top:2px}
 .ri .reto .fuente a{color:var(--teal-dark);text-decoration:underline;text-underline-offset:2px}
 .ri .reto .loc{flex:1;margin:0;border:0;border-radius:0;border-left:1px solid var(--border);background:var(--cream);padding:20px 22px;display:flex;flex-direction:column;justify-content:center;font-size:.92rem}
@@ -544,7 +546,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 
 <nav class="ri-index" id="ri-index" aria-label="Report contents">
   <div class="ri-index-in">
-    <a href="#inicio">Results</a><a href="#tierra">Growing</a><a href="#historia" data-s="historia marco">Regeneration</a><a href="#petalos" data-s="petalos servicios">Actions</a><a href="#territorio">Territory</a><a href="#evidencia" data-s="evidencia casos">Evidence</a><a href="#metodo">Method</a>
+    <a href="#inicio">Results</a><a href="#tierra">Growing</a><a href="#historia" data-s="historia">Regeneration</a><a href="#petalos" data-s="petalos servicios">Actions</a><a href="#territorio">Territory</a><a href="#evidencia" data-s="evidencia casos">Evidence</a><a href="#metodo">Method</a>
     <a href="/en/impacto-resumen.html" class="ri-index-res">1-page summary →</a>
   </div>
 </nav>
@@ -570,14 +572,13 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 <section id="historia">
   <div class="wrap story reveal">
     <div>
-      <h2>How can we help advance solutions to the climate crisis?</h2>
+      <h2>What kind of solutions inspire us?</h2>
       <p>Mainly nature-based solutions. And from there, designing a structure that helps move toward the vision of a sustainable and regenerative present. The same goes for the future.</p>
-      <p>LivLin was born with the intention of connecting the people who are trying to do this in different territories around the world, starting from local solutions to global challenges.</p>
     </div>
     <img src="/images/hero/5_bancal_tomates_grandes.webp" alt="Tomato bed grown by LivLin">
   </div>
   <div class="wrap reveal">
-    <h3 class="sub-h">Global challenges we face</h3>
+    <h3 class="sub-h">Facing global challenges</h3>
     <div class="retos" id="retos"></div>
     <p class="cierre-q">How do our actions affect us, the community and the planet?</p>
   </div>
@@ -588,14 +589,6 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
       <p>Actions were carried out across all of LivLin's work areas. <b>And that is worth celebrating.</b></p>
       <blockquote class="quote"><p>The vision is becoming reality. There is impact, there is evidence of impact, evidence that the dream is moving forward. At the same time, new opportunities are opening up to keep improving and increase the impact even more.</p><cite>(Francis, Nov 2026)</cite></blockquote>
     </div>
-  </div>
-</section>
-
-<!-- ============ MARCO INTERPRETATIVO ============ -->
-<section class="cream" id="marco">
-  <div class="wrap">
-    <div class="premisas reveal" id="premisas"></div>
-
   </div>
 </section>
 
@@ -874,7 +867,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=7"></script>
-  <script src="/js/impacto-datos.js?v=14"></script>
+  <script src="/js/impacto-datos.js?v=15"></script>
   <script src="/js/video-fondos.js?v=5"></script>
   <script src="/js/casos.js"></script>
   <script src="/js/gestor-trabajos.js?v=3"></script>
@@ -1021,6 +1014,7 @@ $('tabla-cuencas').innerHTML=`<thead><tr><th>${t('Cuenca')}</th><th>${t('Subcuen
 (function(){
   const P0=(R.petalos&&R.petalos[0])||{espacios_impl:0};
   const FUENTE=(x,u)=>`<a href="${u}" target="_blank" rel="noopener">${t(x)}</a>`;
+  const RETO_IMG=["images/casos_reales/publico/hogar_parron.webp", "images/cecosf/jardin-hoy.webp", "images/cecosf/compostera-hoy.webp", "images/talleres/taller_aucca_grupo.webp", "images/projects/bancales.webp"];
   $('retos').innerHTML=[
    [t('Cambio climático'),
     t('Las actividades humanas han calentado el planeta 1,1 °C respecto de 1850-1900. Con las políticas vigentes, el calentamiento superaría 1,5 °C este siglo.'),
@@ -1042,17 +1036,8 @@ $('tabla-cuencas').innerHTML=`<thead><tr><th>${t('Cuenca')}</th><th>${t('Subcuen
     t('Entre 1950 y 1999, 43 hortalizas mostraron descensos aparentes en seis nutrientes (de 6 % a 38 %), atribuidos sobre todo a variedades que priorizan el rendimiento. Es un tema en debate.'),
     FUENTE('Davis, Epp y Riordan, J. Am. Coll. Nutr. (2004)','https://pubmed.ncbi.nlm.nih.gov/15637215/'),
     t('Alimentos agroecológicos, cultivados cerca de quien los come, con suelo vivo y sin insumos sintéticos.')]
-  ].map(([ti,e,f,l])=>`<div class="reto"><div class="reto-ev"><em>${t('Desafío global')}</em><b>${ti}</b><p>${e}</p><small class="fuente">${t('Fuente')}: ${f}</small></div><div class="loc"><small>${t('Respuesta local')}</small>${l}</div></div>`).join('');
+  ].map(([ti,e,f,l],i)=>`<div class="reto"><div class="reto-ev"><em>${t('Desafío global')}</em><b>${ti}</b><p>${e}</p><small class="fuente">${t('Fuente')}: ${f}</small></div><div class="loc"><img class="reto-img" loading="lazy" decoding="async" alt="" src="${RETO_IMG[i]}"><small>${t('Respuesta local')}</small>${l}</div></div>`).join('');
 })();
-
-// ---- Premisas del marco interpretativo
-const rp=(n)=>`<b>${n}</b>`;
-$('premisas').innerHTML=[
- ['1',t('Reconocer el rol de la humanidad'),t('Volver a sabernos parte de la naturaleza y asumir un rol activo en la salud del territorio que habitamos.'),tf('{0} acciones regenerativas implementadas en {1} espacios.',rp(R.acciones),rp(R.espacios_impl))],
- ['2',t('Ver sistemas vivos, no cosas'),t('Preguntarnos cómo se conectan el agua, el suelo, las personas, los residuos y la energía en cada lugar.'),tf('Compostaje, cultivo y agua en los mismos espacios: {0} L de compostaje y {1} m² de cultivo agroecológico nuevo.',rp(nf(R.sistemas.compost_l)),rp(nf(R.cultivo.nuevo_m2,1)))],
- ['3',t('Co-diseñar con la comunidad y con el lugar'),t('Pasar del «experto que viene a resolver» al facilitador que diseña junto a las personas y con el lugar.'),tf('{0} talleres con {1} asistentes, {2} asesorías gratuitas online y procesos de facilitación.',rp(R.talleres),rp(R.asistentes),rp(R.orientaciones))],
- ['4',t('Pensar en generaciones, no solo en proyectos'),t('Dejar suelo, árboles y acuerdos para que otros puedan continuar, adaptar y mejorar.'),tf('{0} árboles frutales plantados y {1} espacios con diagnóstico y seguimiento en la plataforma.',rp(R.sistemas.arboles),rp(R.espacios))]
-].map(([n,ti,p,e])=>`<div class="prem"><em>${t('PREMISA')} ${n}</em><h4>${ti}</h4><p>${p}</p><div class="ev">${e}</div></div>`).join('');
 
 // ---- Flor de la Permacultura interactiva: pétalos clicables con sus acciones
 const PET=R.petalos, NP=PET.length;
