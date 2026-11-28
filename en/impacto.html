@@ -434,6 +434,27 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 .ri .flor-leg i.cap2{background:#b3b08a}
 .ri .flor-leg i.cap3{background:#e6e4c7;border:1.5px dashed #9a9878}
 .ri .petalo-nombre{font-size:13.5px;stroke-width:3.5px}
+.ri .fchip-all{--pc:#112E4D;--pd:#112E4D;background:#112E4D;color:#fff;border-color:#112E4D;font-weight:800}
+.ri .fchip-all:not(.on){background:#fff;color:#112E4D}
+.ri .fp-back{all:unset;box-sizing:border-box;cursor:pointer;font-size:.82rem;font-weight:700;color:var(--teal-dark);margin-bottom:10px;display:inline-block}
+.ri .fp-back:hover,.ri .fp-back:focus-visible{text-decoration:underline}
+.ri .ov-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 6px}
+.ri .ov-stats div{border-top:4px solid var(--c);background:var(--cream);border-radius:12px;padding:12px 12px 10px}
+.ri .ov-stats b{display:block;font-size:1.7rem;font-weight:900;line-height:1;color:var(--c)}
+.ri .ov-stats b small{font-size:.5em;color:var(--muted);font-weight:700;margin-left:2px}
+.ri .ov-stats span{display:block;margin-top:5px;font-size:.78rem;font-weight:700;color:var(--text)}
+.ri .ov-t{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-dark);margin:20px 0 8px}
+.ri .ov-rank{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.ri .ov-rank button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:26px minmax(0,1.3fr) minmax(0,1fr) auto;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;background:#fff;border:1px solid var(--border);font-size:.84rem}
+.ri .ov-rank button:hover,.ri .ov-rank button:focus-visible{border-color:var(--pc);box-shadow:0 2px 10px rgba(17,46,77,.08)}
+.ri .ov-rank .ov-n{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:99px;background:var(--pc);color:#fff;font-weight:800;font-size:.72rem;padding:0 4px}
+.ri .ov-rank b{font-weight:700;line-height:1.25}
+.ri .ov-rank i{display:block;height:8px;border-radius:99px;background:#ece8d8;overflow:hidden}
+.ri .ov-rank i u{display:block;height:100%;background:var(--pc);border-radius:99px}
+.ri .ov-rank em{font-style:normal;color:var(--muted);font-size:.74rem;white-space:nowrap}
+.ri .ov-opp button{grid-template-columns:auto minmax(0,1fr)}
+.ri .ov-pie{margin:16px 0 0;font-size:.82rem;color:var(--muted)}
+@media(max-width:600px){.ri .ov-rank button{grid-template-columns:24px minmax(0,1fr);row-gap:4px}.ri .ov-rank i,.ri .ov-rank em{grid-column:2}.ri .ov-stats{grid-template-columns:1fr}}
 .ri .flor-det{margin-top:18px}
 .ri .flor-det summary{cursor:pointer;font-weight:700;color:var(--teal-dark);padding:10px 4px;list-style:none}
 .ri .flor-det summary::before{content:"+ ";font-weight:900}
@@ -546,7 +567,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 
 <nav class="ri-index" id="ri-index" aria-label="Report contents">
   <div class="ri-index-in">
-    <a href="#inicio">Results</a><a href="#tierra">Growing</a><a href="#historia" data-s="historia">Regeneration</a><a href="#petalos" data-s="petalos servicios">Actions</a><a href="#territorio">Territory</a><a href="#evidencia" data-s="evidencia casos">Evidence</a><a href="#metodo">Method</a>
+    <a href="#inicio">Results</a><a href="#tierra">Growing</a><a href="#historia" data-s="historia">Regeneration</a><a href="#territorio">Territory</a><a href="#petalos" data-s="petalos servicios">Actions</a><a href="#evidencia" data-s="evidencia casos">Evidence</a><a href="#metodo">Method</a>
     <a href="/en/impacto-resumen.html" class="ri-index-res">1-page summary →</a>
   </div>
 </nav>
@@ -580,66 +601,6 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   <div class="wrap reveal">
     <h3 class="sub-h">Facing global challenges</h3>
     <div class="retos" id="retos"></div>
-    <p class="cierre-q">How do our actions affect us, the community and the planet?</p>
-  </div>
-  <div class="wrap reveal">
-    <div class="celebra">
-      <div class="ri-eyebrow">This first year</div>
-      <p>During this year, every project helped strengthen LivLin's working tools: creating them for each situation, testing them and improving them. The process became smoother, faster and more ambitious each time, open to more possibilities.</p>
-      <p>Actions were carried out across all of LivLin's work areas. <b>And that is worth celebrating.</b></p>
-      <blockquote class="quote"><p>The vision is becoming reality. There is impact, there is evidence of impact, evidence that the dream is moving forward. At the same time, new opportunities are opening up to keep improving and increase the impact even more.</p><cite>(Francis, Nov 2026)</cite></blockquote>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FLOR DE LA PERMACULTURA ============ -->
-<section id="petalos">
-  <div class="wrap">
-    <div class="reveal">
-      <div class="ri-eyebrow">Actions · Permaculture Flower</div>
-      <h2>Seven petals: what was found, what was planned and what was implemented</h2>
-      <p class="ri-lead">David Holmgren's Permaculture Flower is a map of everyday life organised into seven fields, or petals. At the centre are ethics and design principles; from there the path advances in a spiral: it starts from the personal and local, and opens out toward the collective and global.</p>
-      <p class="ri-lead" style="margin-top:12px">At LivLin we read each space petal by petal. First we diagnose what already exists, then we design what could flourish, and finally we accompany what gets implemented. What is planned is a map of possibilities; what is implemented is the proof that it flourishes.</p>
-      <p class="flor-ref">Want to know more? <a href="https://files.permacultureprinciples.com/downloads/Pc_Flower_Poster_ES.pdf" target="_blank" rel="noopener">See the Permaculture Flower poster in Spanish →</a><br><small>Poster adapted from David Holmgren's book, <i>Permaculture: Principles &amp; Pathways Beyond Sustainability</i>.</small></p>
-    </div>
-    <div class="flor-x reveal">
-      <div class="flor-x-izq">
-        <div class="flor-svg" id="flor-svg"></div>
-        <p class="flor-hint"><b>Tap a petal</b> to see its actions, one by one.</p>
-        <div class="flor-leg">
-          <p class="flor-leg-t">The farther from the centre, the more advanced the petal is (from 0 to 10):</p>
-          <span><i class="ln" style="background:#E1AA36"></i><b>Initial state</b> <small>what the place already had</small></span>
-          <span><i class="ln" style="background:#112E4D"></i><b>Current state</b> <small>what has been achieved</small></span>
-          <span><i class="ln" style="background:#239BA7"></i><b>Future potential</b> <small>what it can become</small></span>
-        </div>
-        <div class="flor-chips" id="flor-lista" role="group" aria-label="Choose a petal"></div>
-      </div>
-      <div class="flor-x-der" id="flor-panel" aria-live="polite"></div>
-    </div>
-    <details class="flor-det"><summary>See the score details</summary><div class="flor-insight" id="flor-insight"></div></details>
-  </div>
-</section>
-
-<section id="servicios">
-  <div class="wrap">
-    <div class="ri-center reveal">
-      <div class="ri-eyebrow">Actions · Lines of action</div>
-      <h2>Eight ways to accompany a space</h2>
-      <p class="ri-lead">Every line of work at LivLin had results in its first year.</p>
-    </div>
-    <div class="svc reveal" id="svc"></div>
-    <div class="dronb reveal" id="dron-bloque">
-      <div>
-        <h3>Drone services</h3>
-        <p>Aerial drone photography of the land and, in some cases, high-quality video recording for outreach and training.</p>
-        <div class="dk" id="dron-k"></div>
-      </div>
-      <div class="dronb-fig">
-        <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/aucca-agosto-2026.jpg" data-src="/videos/drone/aucca-agosto-2026.mp4"></video></div><figcaption>Aucca · Talagante</figcaption></figure>
-        <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/observatorio-al-sur-bajadon.jpg" data-src="/videos/drone/observatorio-al-sur-bajadon.mp4"></video></div><figcaption>Huerto Observatorio al Sur · La Pintana</figcaption></figure>
-        <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/san-sebastian-dji0007.jpg" data-src="/videos/drone/san-sebastian-dji0007.mp4"></video></div><figcaption>San Sebastián</figcaption></figure>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -649,7 +610,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
     <div class="reveal">
       <div class="ri-eyebrow">Geographic impact</div>
       <h2>Where it happens: territory and basins</h2>
-      <p class="ri-lead">A basin is the territory where rainwater drains toward the same river. Looking at the work by basin shows how each space connects with the water and soil around it.</p>
+      <p class="ri-lead">Territorial organisation is defined by patterns of nature. A watershed is the territory where rainwater runs off toward the same river.</p>
     </div>
 
     <div class="geo-kpi reveal" id="geo-kpi"></div>
@@ -686,6 +647,62 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
     <div class="reveal" style="margin-top:36px">
       <h3>Basin → sub-basin → spaces</h3>
       <div class="tablewrap"><table class="tbl" id="tabla-cuencas"></table></div>
+    </div>
+  </div>
+</section>
+
+<section id="cierre">
+  <div class="wrap reveal">
+    <p class="cierre-q">How do our actions affect our lives, our community and the planet?</p>
+  </div>
+</section>
+
+<!-- ============ FLOR DE LA PERMACULTURA ============ -->
+<section id="petalos">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="ri-eyebrow">Actions · Permaculture Flower</div>
+      <h2>Seven petals: what was found, what was planned and what was implemented</h2>
+      <p class="ri-lead">David Holmgren’s Permaculture Flower is a map of everyday life in seven fields, or petals. At LivLin we read each space petal by petal: we diagnose what exists, design what could flourish and accompany what gets implemented.</p>
+      <p class="flor-ref">Want to know more? <a href="https://files.permacultureprinciples.com/downloads/Pc_Flower_Poster_ES.pdf" target="_blank" rel="noopener">See the poster in Spanish →</a><br><small>Póster adaptado de <i>Permaculture: Principles &amp; Pathways Beyond Sustainability</i>, de David Holmgren.</small></p>
+    </div>
+    <div class="flor-x reveal">
+      <div class="flor-x-izq">
+        <div class="flor-svg" id="flor-svg"></div>
+        <p class="flor-hint"><b>Tap a petal</b> para ver sus acciones, una por una. Si lo vuelves a tocar, regresas al panorama completo.</p>
+        <div class="flor-leg">
+          <p class="flor-leg-t">The farther from the centre, the more advanced the petal is (from 0 to 10):</p>
+          <span><i class="ln" style="background:#E1AA36"></i><b>Initial state</b> <small>what the place already had</small></span>
+          <span><i class="ln" style="background:#112E4D"></i><b>Current state</b> <small>what has been achieved</small></span>
+          <span><i class="ln" style="background:#239BA7"></i><b>Future potential</b> <small>what it can become</small></span>
+        </div>
+        <div class="flor-chips" id="flor-lista" role="group" aria-label="Choose a petal"></div>
+      </div>
+      <div class="flor-x-der" id="flor-panel" aria-live="polite"></div>
+    </div>
+    <details class="flor-det"><summary>See the score details</summary><div class="flor-insight" id="flor-insight"></div></details>
+  </div>
+</section>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="ri-center reveal">
+      <div class="ri-eyebrow">Actions · Lines of action</div>
+      <h2>Eight ways to accompany a space</h2>
+      <p class="ri-lead">Every line of work at LivLin had results in its first year.</p>
+    </div>
+    <div class="svc reveal" id="svc"></div>
+    <div class="dronb reveal" id="dron-bloque">
+      <div>
+        <h3>Drone services</h3>
+        <p>Aerial drone photography of the land and, in some cases, high-quality video recording for outreach and training.</p>
+        <div class="dk" id="dron-k"></div>
+      </div>
+      <div class="dronb-fig">
+        <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/aucca-agosto-2026.jpg" data-src="/videos/drone/aucca-agosto-2026.mp4"></video></div><figcaption>Aucca · Talagante</figcaption></figure>
+        <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/huerta-urbana-familiar.jpg" data-src="/videos/drone/huerta-urbana-familiar.mp4"></video></div><figcaption>Family urban garden view</figcaption></figure>
+        <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/san-sebastian-dji0007.jpg" data-src="/videos/drone/san-sebastian-dji0007.mp4"></video></div><figcaption>San Sebastián</figcaption></figure>
+      </div>
     </div>
   </div>
 </section>
@@ -867,7 +884,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=7"></script>
-  <script src="/js/impacto-datos.js?v=15"></script>
+  <script src="/js/impacto-datos.js?v=23"></script>
   <script src="/js/video-fondos.js?v=5"></script>
   <script src="/js/casos.js"></script>
   <script src="/js/gestor-trabajos.js?v=3"></script>
@@ -1068,7 +1085,7 @@ const ETAPA={
  p:{t:t('Potencial futuro'),sc:'pot',k:'espacios_pot',a:'acciones_pot',lista:t('Acciones que propone el plan maestro'),d:t('La capacidad máxima del lugar: lo que el plan maestro propone que florezca.')}
 };
 const ORDEN_E=['o','i','p'];
-const FL={sel:0,etapa:'i',todas:false,q:''};
+const FL={sel:-1,etapa:'i',todas:false,q:''};
 function florSVG(){
   const cx=380,cy=340,R=185,paso=2*Math.PI/NP,a0=-Math.PI/2;
   const A=i=>a0+i*paso;
@@ -1098,7 +1115,29 @@ function florSVG(){
   });
   return `<svg viewBox="0 55 760 540" role="group" aria-label="${t('Gráfico radar de la Flor de la Permacultura: estado inicial, estado actual y potencial futuro de cada pétalo, de 0 a 10')}">${g}</svg>`;
 }
+function florPanorama(){
+  const F=R.flor||{}, n=PET[0].espacios_total;
+  const stat=(k,v)=>`<div style="--c:${COLS[k]}"><b>${num(v)}<small>/10</small></b><span>${ETAPA[k].t}</span></div>`;
+  const rank=[...PET].sort((a,b)=>b.acc_impl-a.acc_impl||b.espacios_impl-a.espacios_impl);
+  const mx=Math.max(1,...PET.map(x=>x.acc_impl));
+  const filas=rank.map((x,k)=>`<li><button type="button" data-p="${x.i}" style="--pc:${COLP[x.i]}"><span class="ov-n">${k+1}</span><b>${CORTO[x.i]}</b><i><u style="width:${Math.round(x.acc_impl/mx*100)}%"></u></i><em>${x.acc_impl?tf('{0} en {1}',x.acc_impl===1?tf('{0} acción',1):tf('{0} acciones',x.acc_impl),x.espacios_impl===1?tf('{0} espacio',1):tf('{0} espacios',x.espacios_impl)):t('Aún sin acciones')}</em></button></li>`).join('');
+  const top=PET.map(x=>{const m=x.acciones.filter(a=>a.i>0).sort((a,b)=>b.i-a.i||t(a.a).localeCompare(t(b.a),LOC))[0];return m?{a:m.a,c:m.i,pet:x.i}:null}).filter(Boolean).sort((a,b)=>b.c-a.c);
+  const filasTop=top.map(a=>`<li><span class="ac-n" style="background:${COLP[a.pet]}">${a.c}</span><div><b>${t(a.a)}</b><small>${tf(a.c>1?'en {0} espacios':'en {0} espacio',a.c)} · ${CORTO[a.pet]}</small></div></li>`).join('');
+  const opp=[...PET].sort((a,b)=>(b.pot-b.ini)-(a.pot-a.ini)).slice(0,3);
+  const filasOpp=opp.map(x=>`<li><button type="button" data-p="${x.i}" style="--pc:${COLP[x.i]}"><span class="ov-n">+${num(Math.round((x.pot-x.ini)*10)/10)}</span><b>${CORTO[x.i]}</b></button></li>`).join('');
+  return `<div class="fp-h"><div><h3>${t('Panorama completo')}</h3></div></div>
+   <p class="fp-intro">${tf('Así está la flor completa en los {0} proyectos con diagnóstico: cómo estaban los espacios al empezar, dónde estamos hoy y hasta dónde pueden llegar.',n)}</p>
+   <div class="ov-stats">${stat('o',F.erp)}${stat('i',F.aimp)}${stat('p',F.hrp)}</div>
+   <h4 class="ov-t">${t('Dónde más se ha avanzado')}</h4>
+   <ol class="ov-rank">${filas}</ol>
+   <h4 class="ov-t">${t('La acción más desarrollada de cada pétalo')}</h4>
+   <ul class="ac-lista">${filasTop}</ul>
+   <h4 class="ov-t">${t('Dónde hay más oportunidad')}</h4>
+   <ol class="ov-rank ov-opp">${filasOpp}</ol>
+   <p class="ov-pie">${t('Toca un pétalo del gráfico, o uno de esta lista, para ver sus acciones una por una.')}</p>`;
+}
 function florPanel(){
+  if(FL.sel<0)return florPanorama();
   const p=PET[FL.sel],n=p.espacios_total,E=ETAPA[FL.etapa],key=FL.etapa;
   const tabs=ORDEN_E.map(k=>{const e=ETAPA[k];return `<button type="button" class="ftab${k===FL.etapa?' on':''}" data-e="${k}" style="--c:${colE(p.i,k)}" aria-pressed="${k===FL.etapa}"><b>${e.t}</b><span class="ftab-n">${num(p[e.sc])}<small>/10</small></span><i><u style="width:${Math.min(100,p[e.sc]*10)}%"></u></i></button>`}).join('');
   const q=FL.q.trim().toLowerCase();
@@ -1106,7 +1145,8 @@ function florPanel(){
   const total=lista.length, vis=FL.todas?lista:lista.slice(0,8);
   const filas=vis.map(a=>{const c=a[key];return `<li><span class="ac-n" style="background:${colE(p.i,key)}">${c}</span><div><b>${t(a.a)}</b><small>${tf(c>1?'en {0} de {1} espacios':'en {0} de {1} espacio',c,n)}</small>${key==='i'&&a.esp.length?`<div class="ac-esp">${a.esp.map(e=>`<em>${t(e)}</em>`).join('')}</div>`:''}</div></li>`}).join('');
   const vacio=!total?`<p class="ac-vacio">${q?t('No hay acciones que coincidan con la búsqueda.'):(key==='i'?t('Aún no hay acciones implementadas en este pétalo: es una oportunidad abierta.'):t('Sin registros en esta etapa.'))}</p>`:'';
-  return `<div class="fp-h"><div class="pnum">${p.i+1}</div><div><h3>${t(p.nombre)}</h3></div></div>
+  return `<button type="button" class="fp-back" data-p="-1">${t('← Volver al panorama completo')}</button>
+   <div class="fp-h"><div class="pnum">${p.i+1}</div><div><h3>${t(p.nombre)}</h3></div></div>
    <p class="fp-intro">${INTRO[p.i]}</p>
    <div class="ftabs">${tabs}</div>
    <p class="fp-desc"><b>${tf('{0}: {1} de 10.',E.t,num(p[E.sc]))}</b> ${E.d} ${tf('{0}: <b>{1}</b>, en {2} de {3} espacios con diagnóstico.',E.lista,p[E.a],p[E.k],n)}</p>
@@ -1117,11 +1157,11 @@ function florPanel(){
 function florPintar(foco){
   const fn=$('flor-n');if(fn)fn.textContent=PET[0].espacios_total;
   $('flor-svg').innerHTML=florSVG();
-  $('flor-lista').innerHTML=CORTO.map((n,i)=>`<button type="button" class="fchip${i===FL.sel?' on':''}" data-p="${i}" aria-pressed="${i===FL.sel}" style="--pc:${COLP[i]};--pd:${dark(COLP[i],.45)}"><b>${i+1}</b>${n}</button>`).join('');
+  $('flor-lista').innerHTML=`<button type="button" class="fchip fchip-all${FL.sel<0?' on':''}" data-p="-1" aria-pressed="${FL.sel<0}">${t('Panorama completo')}</button>`+CORTO.map((n,i)=>`<button type="button" class="fchip${i===FL.sel?' on':''}" data-p="${i}" aria-pressed="${i===FL.sel}" style="--pc:${COLP[i]};--pd:${dark(COLP[i],.45)}"><b>${i+1}</b>${n}</button>`).join('');
   $('flor-panel').innerHTML=florPanel();
   if(foco==='q'){const e=$('fp-q');e.focus();e.setSelectionRange(e.value.length,e.value.length)}
 }
-function florElegir(i){FL.sel=i;FL.todas=false;FL.q='';const p=PET[i];FL.etapa=p.acciones_impl>0?'i':'p';florPintar()}
+function florElegir(i){if(i<0||i===FL.sel){FL.sel=-1;FL.todas=false;FL.q='';florPintar();return}FL.sel=i;FL.todas=false;FL.q='';const p=PET[i];FL.etapa=p.acciones_impl>0?'i':'p';florPintar()}
 const florRaiz=document.querySelector('.flor-x');
 florRaiz.addEventListener('click',e=>{
   const pe=e.target.closest('[data-p]');
@@ -1131,7 +1171,7 @@ florRaiz.addEventListener('click',e=>{
 });
 florRaiz.addEventListener('input',e=>{if(e.target.id==='fp-q'){FL.q=e.target.value;FL.todas=false;florPintar('q')}});
 florRaiz.addEventListener('keydown',e=>{const pe=e.target.closest('.petalo');if(pe&&(e.key==='Enter'||e.key===' ')){e.preventDefault();florElegir(+pe.dataset.p)}});
-florElegir(0);
+florElegir(-1);
 (function(){
   const F=R.flor||{}, ord=(f,desc=true)=>[...PET].sort((a,b)=>desc?f(b)-f(a):f(a)-f(b));
   const li=(arr,f)=>arr.map(p=>`<li><b>${CORTO[p.i]}</b> <span>${f(p)}</span></li>`).join('');
