@@ -64,22 +64,96 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 .numbers{background:var(--text);color:#fff}
 .ri .numbers .ri-eyebrow{color:var(--green-light)}
 .ri .grid-n{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:40px}
-.ri .grid-n--main{margin-top:34px;grid-template-columns:repeat(4,1fr)}
-.ri .grid-n--main + #tierra + .cult,.ri .cult--dark{margin-top:18px;margin-bottom:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#fff}
-.ri .cult--dark b{color:#fff}
-.ri .cult--dark .cbar{background:rgba(255,255,255,.14)}
-.ri #grid-n{margin-top:18px;grid-template-columns:repeat(5,1fr)}
-.ri #grid-n .n{padding:22px 18px}
-.ri #grid-n .n b{font-size:clamp(2rem,3.6vw,2.8rem)}
+.ri .cult.cult--dark{margin-top:14px;margin-bottom:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#fff}
+.ri .cult.cult--dark b{color:#fff}
+.ri .cult.cult--dark .cbar{background:rgba(255,255,255,.14)}
+.ri .cult.cult--dark .cl{color:#fff}
+.ri .grid-n.grid-n--main{margin-top:34px}
+.ri .grid-n--3{grid-template-columns:repeat(3,1fr)}
+.ri .grid-n--uno{grid-template-columns:1fr;margin-top:14px}
+.ri .grid-n--uno .n{display:grid;grid-template-columns:auto 1fr;column-gap:22px;align-items:center;padding:22px 26px}
+.ri .grid-n--uno .n b{grid-row:1 / span 2}
+.ri .grid-n--uno .n span{margin-top:0}
+.ri .grid-n--uno .n i{margin-top:2px}
+.ri .grid-n--cuatro{grid-template-columns:repeat(4,1fr);margin-top:14px}
+.ri .grid-n--cinco{grid-template-columns:repeat(5,1fr);margin-top:14px}
+.ri .grid-n--s .n{padding:18px 16px}
+.ri .grid-n--s .n b{font-size:clamp(1.7rem,3vw,2.3rem)}
+.ri .grid-n--s .n span{font-size:.88rem}
+.ri .grid-n--dos{grid-template-columns:repeat(2,1fr);margin-top:14px}
+.ri .grid-n--seis{grid-template-columns:repeat(6,1fr);margin-top:14px}
+.ri .n{position:relative}
+.ri .n-ico{position:absolute;top:20px;right:20px;width:22px;height:37px;fill:rgba(255,255,255,.22)}
+.ri .n--p2 .n-ico{fill:var(--green-light)}
+.ri .grid-n--dos{grid-template-columns:repeat(2,1fr);margin-top:14px}
+.ri .grid-n--seis{grid-template-columns:repeat(6,1fr);margin-top:14px}
+@media(max-width:900px){.ri .grid-n--seis{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.ri .grid-n--dos,.ri .grid-n--seis{grid-template-columns:1fr}}
+.ri .grp-t{margin:44px 0 0;font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--green-light)}
+.ri .grp-t + .grid-n,.ri .grp-t + .cult{margin-top:14px}
+@media(max-width:900px){.ri .grid-n--3{grid-template-columns:1fr}.ri .grid-n--cuatro,.ri .grid-n--cinco{grid-template-columns:repeat(2,1fr)}.ri .grid-n--cinco .n:last-child:nth-child(odd){grid-column:1/-1}}
+@media(max-width:600px){.ri .grid-n--cuatro,.ri .grid-n--cinco{grid-template-columns:1fr}}
 .ri .numbers .note{color:#B9CADB;font-size:.8rem;line-height:1.55;margin-top:22px;max-width:900px}
-@media(max-width:900px){.ri .grid-n--main,.ri #grid-n{grid-template-columns:repeat(2,1fr)}.ri #grid-n .n:last-child:nth-child(odd){grid-column:1/-1}}
-@media(max-width:600px){.ri .grid-n--main,.ri #grid-n{grid-template-columns:1fr}.ri .n{padding:20px 18px}}
 .ri .n{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:26px 24px}
 .ri .n b{display:block;font-size:clamp(2.4rem,5vw,3.6rem);font-weight:900;line-height:1;color:var(--green-light)}
 .ri .n b small{font-size:.45em;font-weight:700;margin-left:4px;color:#fff}
 .ri .n span{display:block;margin-top:10px;font-weight:700;font-size:.98rem}
 .ri .n i{display:block;margin-top:4px;font-style:normal;font-size:.82rem;color:#B9CADB;line-height:1.5}
+@media(max-width:600px){.ri .n{padding:20px 18px}}
 .ri .note{font-size:.8rem;color:#9FB3C8;margin-top:22px;max-width:820px}
+.ri .hist-intro{max-width:860px;margin:0 auto;text-align:center;padding:8px 0 4px}
+.ri .hist-intro h2{font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.12;margin:0 0 18px;letter-spacing:-.015em;color:var(--text)}
+.ri .hist-intro h2::after{content:"";display:block;width:72px;height:5px;border-radius:99px;background:linear-gradient(90deg,var(--green-dark),var(--teal));margin:20px auto 0}
+.ri .hist-intro p{font-size:clamp(1.05rem,1.9vw,1.3rem);line-height:1.65;color:var(--text-soft);margin:0 auto;max-width:760px}
+.ri .hist-sub{text-align:center;margin:36px 0 22px;font-size:clamp(1.2rem,2.2vw,1.6rem)}
+.ri .retos2{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.ri .reto2{grid-column:span 2;background:var(--card);border:1px solid var(--border);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 28px rgba(17,46,77,.08)}
+.ri .reto2--3,.ri .reto2--4{grid-column:span 3;flex-direction:row}
+.ri .reto2-foto{position:relative;height:240px;flex:none;overflow:hidden;background:#1b2b22}
+.ri .reto2--3 .reto2-foto,.ri .reto2--4 .reto2-foto{height:auto;width:47%;min-height:380px}
+.ri .reto2-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ri .reto2:hover .reto2-foto img{transform:scale(1.04)}
+.ri .reto2--4 .reto2-foto img{object-fit:contain;transform:none!important}
+.ri .reto2--4 .reto2-foto::before{content:"";position:absolute;inset:-30px;background:var(--bg) center/cover;filter:blur(22px) brightness(.55)}
+.ri .reto2-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,22,18,.82) 0%,rgba(8,22,18,.12) 52%,rgba(8,22,18,.0) 70%);pointer-events:none}
+.ri .reto2-tag{position:absolute;top:14px;left:14px;z-index:2;background:rgba(255,255,255,.92);color:var(--text);font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:99px}
+.ri .reto2-foto h3{position:absolute;left:20px;right:20px;bottom:16px;z-index:2;margin:0;color:#fff;font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.2;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.ri .reto2-cuerpo{display:flex;flex-direction:column;gap:12px;padding:20px 22px 0;flex:1;min-width:0}
+.ri .reto2-cuerpo p{margin:0;font-size:.95rem;line-height:1.6;color:var(--text-soft)}
+.ri .reto2-cuerpo .fuente{font-size:.76rem;line-height:1.4;color:var(--muted)}
+.ri .reto2-cuerpo .fuente a{color:var(--teal-dark);text-decoration:underline;text-underline-offset:2px}
+.ri .reto2-resp{margin:auto -22px 0;padding:16px 22px 20px;background:#E7F6EE;border-top:1px solid #cfe9db}
+.ri .reto2-resp small{display:block;font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dark);margin-bottom:4px}
+.ri .reto2-resp b{display:block;font-size:1rem;line-height:1.45;color:var(--text);font-weight:700}
+@media(max-width:1000px){.ri .retos2{grid-template-columns:repeat(2,1fr)}.ri .reto2,.ri .reto2--3,.ri .reto2--4{grid-column:span 1;flex-direction:column}.ri .reto2--3 .reto2-foto,.ri .reto2--4 .reto2-foto{width:auto;height:240px;min-height:0}.ri .reto2--4{grid-column:1/-1}.ri .reto2--4 .reto2-foto{height:360px}}
+@media(max-width:640px){.ri .retos2{grid-template-columns:1fr}.ri .reto2--4{grid-column:auto}.ri .reto2-foto{height:220px}.ri .reto2--4 .reto2-foto{height:340px}}
+.ri #petalos{background:linear-gradient(180deg,#EEF5EC 0%,#F6F4EA 100%);border-top:1px solid #dbe8d9;border-bottom:1px solid #dbe8d9}
+.ri .flor-cab{max-width:900px;margin:0 auto;text-align:center}
+.ri .flor-cab h2{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.15;letter-spacing:-.015em;margin:6px 0 16px}
+.ri .flor-cab .ri-lead{margin:0 auto;max-width:760px}
+.ri .flor-ref--pie{text-align:center;margin-top:28px}
+.ri .ev-cab{text-align:center;margin-bottom:22px}
+.ri .ev-cab h3{font-size:clamp(1.2rem,2.2vw,1.6rem);margin:0 0 6px}
+.ri .ev-cab .sub{margin:0}
+.ri .ev-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ri .ev-4{grid-template-columns:repeat(4,1fr)}
+.ri .ev-par{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.ri .evc{background:var(--card);border:1px solid var(--border);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 28px rgba(17,46,77,.08)}
+.ri .evc-foto{position:relative;height:270px;overflow:hidden;background:#1b2b22}
+.ri .evc-foto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.ri .evc:hover .evc-foto img{transform:scale(1.04)}
+.ri .evc-foto h4{position:absolute;left:20px;right:20px;bottom:14px;z-index:2;margin:0;color:#fff;font-size:clamp(1.1rem,1.8vw,1.35rem);text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.ri .evc-foto:has(h4)::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,22,18,.8) 0%,rgba(8,22,18,.1) 50%,rgba(8,22,18,0) 70%);pointer-events:none}
+.ri .evc-foto--contain{height:340px;background:#FAF9F4;border-bottom:1px solid var(--border)}
+.ri .evc-foto--contain img{object-fit:contain}
+.ri .evc:hover .evc-foto--contain img{transform:none}
+.ri .evc-foto--gris{background:#EEF2F6}
+.ri .evc-cuerpo{padding:18px 22px 22px}
+.ri .evc-cuerpo h3{margin:0 0 6px;font-size:clamp(1.15rem,1.8vw,1.4rem)}
+.ri .evc-cuerpo p{margin:0;font-size:.95rem;line-height:1.55;color:var(--text-soft)}
+@media(max-width:1000px){.ri .ev-4{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.ri .ev-3:not(.ev-4){grid-template-columns:1fr 1fr}.ri .ev-3:not(.ev-4) .evc:last-child{grid-column:1/-1}.ri .ev-par{grid-template-columns:1fr}}
+@media(max-width:640px){.ri .ev-3,.ri .ev-4{grid-template-columns:1fr}.ri .evc-foto{height:230px}.ri .evc-foto--contain{height:260px}}
 .ri /* story */
 .story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
 .ri .story img{border-radius:var(--r);box-shadow:var(--shadow);width:100%;aspect-ratio:4/5;object-fit:cover}
@@ -111,6 +185,11 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 .ri .card h3{font-size:1.05rem;margin:10px 0 6px}
 .ri .card p{font-size:.9rem;color:var(--muted)}
 .ri .card .k{margin-top:12px;font-size:.85rem;font-weight:600;color:var(--text);border-top:1px solid var(--border);padding-top:10px}
+.ri .dron-band{background:#0f2438;padding:clamp(40px,6vw,72px) 0}
+.ri .dron-tira{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.4vw,28px);max-width:980px;margin:0 auto}
+.ri .dron-tira figure{margin:0}
+.ri .dron-tira figcaption{margin-top:12px;text-align:center;font-size:.8rem;font-weight:600;color:#B9CADB;letter-spacing:.02em}
+@media(max-width:700px){.ri .dron-tira{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:4px 20px 12px;margin:0 -20px;scrollbar-width:none}.ri .dron-tira::-webkit-scrollbar{display:none}.ri .dron-tira figure{flex:0 0 68%;scroll-snap-align:center}}
 .dronb{margin-top:34px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:30px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:28px;box-shadow:0 4px 20px rgba(17,46,77,.05)}
 .dronb>*{min-width:0}
 .dronb h3{font-size:1.3rem;margin:0 0 8px}
@@ -129,6 +208,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 .ri .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .ri .fig{position:relative;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);background:#ddd}
 .ri .fig img{width:100%;height:auto;display:block}
+.ri .fig.fig-3d{max-width:700px;margin-left:auto;margin-right:auto;background:#FAF9F4;border:1px solid var(--border);box-shadow:none}
 .ri .pair .fig img{height:100%;object-fit:cover;aspect-ratio:4/3}
 .ri .fig b{position:absolute;left:12px;top:12px;background:rgba(17,46,77,.85);color:#fff;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:4px 12px;border-radius:99px}
 .ri .fig.hoy b{background:var(--green-dark)}
@@ -567,7 +647,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 
 <nav class="ri-index" id="ri-index" aria-label="报告内容">
   <div class="ri-index-in">
-    <a href="#inicio">成果</a><a href="#tierra">种植</a><a href="#historia" data-s="historia">再生</a><a href="#territorio">区域</a><a href="#petalos" data-s="petalos servicios">行动</a><a href="#evidencia" data-s="evidencia casos">证据</a><a href="#metodo">方法</a>
+    <a href="#inicio" data-s="inicio numeros">成果</a><a href="#historia" data-s="historia">全球挑战</a><a href="#territorio" data-s="territorio">区域</a><a href="#petalos" data-s="petalos">永续农业之花</a><a href="#evidencia" data-s="evidencia casos">证据</a><a href="#metodo" data-s="metodo">方法</a>
     <a href="/zh/impacto-resumen.html" class="ri-index-res">一页摘要 →</a>
   </div>
 </nav>
@@ -577,30 +657,39 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   <div class="wrap">
     <div class="ri-eyebrow">成果</div>
     <h2>第一年成果</h2>
-    <div class="grid-n grid-n--main" id="grid-main"></div>
+    <div class="grid-n grid-n--3 grid-n--main" id="grid-main"></div>
+
+    <h3 class="grp-t">我们触达了谁</h3>
+    <div class="grid-n grid-n--dos" id="grid-a"></div>
+
+    <h3 class="grp-t">我们为他们做了什么</h3>
+    <div class="grid-n grid-n--cuatro" id="grid-b"></div>
+    <div class="grid-n grid-n--uno" id="grid-acc"></div>
+    <div class="grid-n grid-n--seis grid-n--s" id="grid-b2"></div>
+
     <span id="tierra"></span>
+    <h3 class="grp-t">土地上发生了什么变化</h3>
     <div class="cult cult--dark reveal">
       <b>我们陪伴的空间中的城市农业生态种植面积</b>
       <div class="cbar" aria-label="种植面积"><div id="cb-base" style="background:#4FB87E"></div><div id="cb-nuevo" style="background:#fff"></div></div>
       <div class="cl" id="cb-leg"></div>
     </div>
-    <div class="grid-n" id="grid-n"></div>
+    <div class="grid-n grid-n--cuatro" id="grid-c"></div>
     <p class="note" id="n-nota"></p>
   </div>
 </section>
 
 <!-- ============ HISTORIA ============ -->
 <section id="historia">
-  <div class="wrap story reveal">
-    <div>
+  <div class="wrap reveal">
+    <div class="hist-intro">
       <h2>哪些类型的解决方案启发着我们？</h2>
       <p>主要是基于自然的解决方案。并在此基础上设计一种结构，推动我们迈向可持续、再生的当下愿景。对未来亦然。</p>
     </div>
-    <img src="/images/hero/5_bancal_tomates_grandes.webp" alt="LivLin 种植的番茄畦">
   </div>
   <div class="wrap reveal">
-    <h3 class="sub-h">面对全球挑战</h3>
-    <div class="retos" id="retos"></div>
+    <h3 class="sub-h hist-sub">面对全球挑战</h3>
+    <div class="retos2" id="retos"></div>
   </div>
 </section>
 
@@ -651,20 +740,23 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </div>
 </section>
 
-<section id="cierre">
+<section id="servicios" class="dron-band" aria-label="Vistas desde el drone">
   <div class="wrap reveal">
-    <p class="cierre-q">我们的行动如何影响我们的生活、社区和地球？</p>
+    <div class="dron-tira">
+            <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/aucca-agosto-2026.jpg" data-src="/videos/drone/aucca-agosto-2026.mp4"></video></div><figcaption>Aucca · Talagante</figcaption></figure>
+            <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/huerta-urbana-familiar.jpg" data-src="/videos/drone/huerta-urbana-familiar.mp4"></video></div><figcaption>城市家庭菜园航拍视角</figcaption></figure>
+            <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/san-sebastian-dji0007.jpg" data-src="/videos/drone/san-sebastian-dji0007.mp4"></video></div><figcaption>San Sebastián</figcaption></figure>
+    </div>
   </div>
 </section>
 
 <!-- ============ FLOR DE LA PERMACULTURA ============ -->
 <section id="petalos">
   <div class="wrap">
-    <div class="reveal">
-      <div class="ri-eyebrow">行动 · 永续农业之花</div>
-      <h2>七片花瓣：已发现的、已规划的与已实施的</h2>
-      <p class="ri-lead">大卫·霍姆格伦（David Holmgren）的永续设计之花，是把日常生活分为七个领域（花瓣）的地图。在 LivLin，我们逐个花瓣阅读每个空间：诊断已有的，设计可以绽放的，并陪伴落地实施的。</p>
-      <p class="flor-ref">想了解更多? <a href="https://files.permacultureprinciples.com/downloads/Pc_Flower_Poster_ES.pdf" target="_blank" rel="noopener">查看西班牙语海报 →</a><br><small>Póster adaptado de <i>Permaculture: Principles &amp; Pathways Beyond Sustainability</i>, de David Holmgren.</small></p>
+    <div class="reveal flor-cab">
+      <div class="ri-eyebrow">已观察、已规划和已实施的行动</div>
+      <h2>我们的行动如何影响我们的生活、社区和地球？</h2>
+      <p class="ri-lead">我们借助大卫·霍姆格伦（David Holmgren）的永续设计之花来解读：日常生活的七个领域。在每个空间里，我们观察已有的，规划可以绽放的，并实施我们所陪伴的。</p>
     </div>
     <div class="flor-x reveal">
       <div class="flor-x-izq">
@@ -672,38 +764,16 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
         <p class="flor-hint"><b>点击一片花瓣</b> para ver sus acciones, una por una. Si lo vuelves a tocar, regresas al panorama completo.</p>
         <div class="flor-leg">
           <p class="flor-leg-t">离中心越远，花瓣越成熟（0 到 10）：</p>
-          <span><i class="ln" style="background:#E1AA36"></i><b>初始状态</b> <small>场所原有的</small></span>
-          <span><i class="ln" style="background:#112E4D"></i><b>当前状态</b> <small>已经取得的</small></span>
-          <span><i class="ln" style="background:#239BA7"></i><b>未来潜力</b> <small>可以成为的样子</small></span>
+          <span><i class="ln" style="background:#E1AA36"></i><b>已观察</b> <small>场所原有的</small></span>
+          <span><i class="ln" style="background:#112E4D"></i><b>已实施</b> <small>已经取得的</small></span>
+          <span><i class="ln" style="background:#239BA7"></i><b>已规划</b> <small>可以成为的样子</small></span>
         </div>
         <div class="flor-chips" id="flor-lista" role="group" aria-label="选择花瓣"></div>
       </div>
       <div class="flor-x-der" id="flor-panel" aria-live="polite"></div>
     </div>
     <details class="flor-det"><summary>查看得分详情</summary><div class="flor-insight" id="flor-insight"></div></details>
-  </div>
-</section>
-
-<section id="servicios">
-  <div class="wrap">
-    <div class="ri-center reveal">
-      <div class="ri-eyebrow">行动 · 行动领域</div>
-      <h2>陪伴一个空间的八种方式</h2>
-      <p class="ri-lead">LivLin 的每一条工作线在第一年都取得了成果。</p>
-    </div>
-    <div class="svc reveal" id="svc"></div>
-    <div class="dronb reveal" id="dron-bloque">
-      <div>
-        <h3>无人机服务</h3>
-        <p>土地的无人机航拍，部分服务还包括用于宣传和培训的高质量视频记录。</p>
-        <div class="dk" id="dron-k"></div>
-      </div>
-      <div class="dronb-fig">
-        <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/aucca-agosto-2026.jpg" data-src="/videos/drone/aucca-agosto-2026.mp4"></video></div><figcaption>Aucca · Talagante</figcaption></figure>
-        <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/huerta-urbana-familiar.jpg" data-src="/videos/drone/huerta-urbana-familiar.mp4"></video></div><figcaption>城市家庭菜园航拍视角</figcaption></figure>
-        <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/san-sebastian-dji0007.jpg" data-src="/videos/drone/san-sebastian-dji0007.mp4"></video></div><figcaption>San Sebastián</figcaption></figure>
-      </div>
-    </div>
+    <p class="flor-ref flor-ref--pie">想了解更多? <a href="https://files.permacultureprinciples.com/downloads/Pc_Flower_Poster_ES.pdf" target="_blank" rel="noopener">查看西班牙语海报 →</a><br><small>Póster adaptado de <i>Permaculture: Principles &amp; Pathways Beyond Sustainability</i>, de David Holmgren.</small></p>
   </div>
 </section>
 
@@ -740,25 +810,23 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
     </div>
 
     <div class="ba reveal">
-      <h3>一起学习</h3>
-      <p class="sub"><span data-f="talleres"></span> 场工作坊， <span data-f="asistentes"></span> 人。从 Talagante 的 Aucca 中心，到成都的一张桌子。</p>
-      <div class="gal">
-        <figure class="fig full"><img src="/images/talleres/taller_aucca_grupo.webp" alt="Aucca 的工作坊"><figcaption>Talagante 的 Aucca 工作坊。 <span data-f="lugar.Aucca.asistentes"></span> 名参与者，共 <span data-f="lugar.Aucca.talleres"></span> 场工作坊。</figcaption></figure>
-        <figure class="fig full"><img src="/images/casos_reales/11_Taller_China/taller_china.jpeg" alt="成都的工作坊"><figcaption>中国成都的节水工作坊。 <span data-f="lugar.Chengdu.asistentes"></span> 名参与者。</figcaption></figure>
-        <figure class="fig full"><img src="/images/talleres/taller_lombricera.png" alt="蚯蚓堆肥箱工作坊"><figcaption>蚯蚓养殖工作坊。</figcaption></figure>
+      <div class="ev-cab">
+        <h3>一起学习</h3>
+        <p class="sub"><span data-f="talleres"></span> 场工作坊， <span data-f="asistentes"></span> 人。从 Talagante 的 Aucca 中心，到成都的一张桌子。</p>
+      </div>
+      <div class="ev-3 ev-4">
+        <article class="evc"><div class="evc-foto"><img src="/images/cecosf/taller-compostaje.webp" loading="lazy" decoding="async" alt="Taller de compostaje en el CECOSF Villa Olímpica" style="object-position:50% 22%"><h4>CECOSF · 努尼奥亚</h4></div><div class="evc-cuerpo"><p>在 CECOSF 比利亚奥林匹卡社区健康中心举办的堆肥工作坊。 <span data-f="lugar.Cecosf.asistentes"></span> 名参与者，共 <span data-f="lugar.Cecosf.talleres"></span> 场工作坊。</p></div></article>
+        <article class="evc"><div class="evc-foto"><img src="/images/talleres/taller_aucca_grupo.webp" loading="lazy" decoding="async" alt="Aucca 的工作坊"><h4>Aucca · Talagante</h4></div><div class="evc-cuerpo"><p>Talagante 的 Aucca 工作坊。 <span data-f="lugar.Aucca.asistentes"></span> 名参与者，共 <span data-f="lugar.Aucca.talleres"></span> 场工作坊。</p></div></article>
+        <article class="evc"><div class="evc-foto"><img src="/images/casos_reales/11_Taller_China/taller_china.jpeg" loading="lazy" decoding="async" alt="成都的工作坊"><h4>中国 · 成都</h4></div><div class="evc-cuerpo"><p>中国成都的节水工作坊。 <span data-f="lugar.Chengdu.asistentes"></span> 名参与者。</p></div></article>
+        <article class="evc"><div class="evc-foto"><img src="/images/talleres/taller_lombricera.png" loading="lazy" decoding="async" alt="蚯蚓堆肥箱工作坊"><h4>蚯蚓养殖</h4></div><div class="evc-cuerpo"><p>蚯蚓养殖工作坊。</p></div></article>
       </div>
     </div>
 
     <div class="ba reveal">
-      <h3>先设计，再种植</h3>
-      <p class="sub"><span data-f="linea.diseno.realizados"></span> 份总体规划。这是 CECOSF 的 3D 版本。</p>
-      <div class="fig full"><img src="/images/cecosf/plan-maestro-3d.webp" alt="CECOSF 的 3D 总体规划"></div>
-    </div>
-
-    <div class="ba reveal">
-      <h3>从实践中学习</h3>
-      <p class="sub">在 Aucca，我们搭建了一套量身定制的监测与学习系统。</p>
-      <div class="fig full"><img src="/images/casos_reales/03_Aucca/03_intranet_graficos.png" alt="Aucca 监测面板"></div>
+      <div class="ev-par">
+        <article class="evc"><div class="evc-foto evc-foto--contain"><img src="/images/cecosf/plan-maestro-3d-claro.webp" width="956" height="794" loading="lazy" decoding="async" alt="Plan maestro 3D del CECOSF: cuatro camas de cultivo, jardín medicinal y compostera, con el recorrido del sol"></div><div class="evc-cuerpo"><h3>先设计，再种植</h3><p><span data-f="linea.diseno.realizados"></span> 份总体规划。这是 CECOSF 的 3D 版本。</p></div></article>
+        <article class="evc"><div class="evc-foto evc-foto--contain evc-foto--gris"><img src="/images/casos_reales/03_Aucca/03_intranet_graficos.png" loading="lazy" decoding="async" alt="Aucca 监测面板"></div><div class="evc-cuerpo"><h3>从实践中学习</h3><p>在 Aucca，我们搭建了一套量身定制的监测与学习系统。</p></div></article>
+      </div>
     </div>
   </div>
 </section>
@@ -884,7 +952,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=7"></script>
-  <script src="/js/impacto-datos.js?v=23"></script>
+  <script src="/js/impacto-datos.js?v=43"></script>
   <script src="/js/video-fondos.js?v=5"></script>
   <script src="/js/casos.js"></script>
   <script src="/js/gestor-trabajos.js?v=3"></script>
@@ -916,33 +984,45 @@ $('h-corte').textContent=fechaL(per.corte);
 const DC=R.doble_conteo;
 window.__DC=DC;
 
+const LN=k=>R.lineas.find(l=>l.key===k)||{realizados:0,nombre:'',clave:''};
+const PERS='<svg class="n-ico" viewBox="0 0 24 40" aria-hidden="true"><circle cx="12" cy="7" r="5.5"/><path d="M3 38V22.5a9 9 0 0 1 18 0V38z"/></svg>';
+const cuadro=([v,d,ti,i,p])=>`<div class="n${p?' n--pers n--p'+p:''}">${p?PERS:''}<b data-n="${v}" data-d="${d}">0</b><span>${ti}</span><i>${i}</i></div>`;
+const comunasN=new Set(R.lista_espacios.map(e=>e.comuna)).size;
 $('grid-main').innerHTML=[
- [R.espacios,0,t('Proyectos acompañados'),tf('{0} hogares y {1} organizaciones',R.hogares,R.organizaciones)],
- [R.personas_espacios,0,t('Personas beneficiarias · diagnóstico y diseño'),tf('Quienes habitan los espacios que diagnosticamos y diseñamos · ajustado por doble conteo (−{0} %)',R.doble_conteo.pct)],
- [R.personas_impl,0,t('Personas beneficiarias · implementación'),tf('Quienes ya viven espacios implementados ({0}% mujeres) · ajustado por doble conteo',R.pct_mujeres_impl)],
- [R.acciones,0,t('Acciones regenerativas implementadas'),t('Camas de cultivo, compostaje, captación de agua, árboles, rutas y más.')]
-].map(([v,d,t,i])=>`<div class="n"><b data-n="${v}" data-d="${d}">0</b><span>${t}</span><i>${i}</i></div>`).join('');
+ [R.espacios,0,t('Proyectos acompañados'),t('Hogares y organizaciones acompañados')],
+ [R.personas_espacios,0,t('Personas beneficiarias · diagnóstico y diseño'),tf('Quienes habitan los espacios que diagnosticamos y diseñamos · ajustado por doble conteo (−{0} %)',R.doble_conteo.pct),1],
+ [R.personas_impl,0,t('Personas beneficiarias · implementación'),tf('Quienes ya viven espacios implementados ({0}% mujeres) · ajustado por doble conteo',R.pct_mujeres_impl),2]
+].map(cuadro).join('');
+$('grid-acc').innerHTML=[[R.acciones,0,t('Acciones regenerativas implementadas'),t('Camas de cultivo, compostaje, captación de agua, árboles, rutas y más.')]].map(cuadro).join('');
+$('grid-a').innerHTML=[
+ [R.hogares,0,t('Hogares'),t('Casas y departamentos')],
+ [R.organizaciones,0,t('Organizaciones'),t('Instituciones, centros comunitarios y escuelas')]
+].map(cuadro).join('');
+$('grid-b').innerHTML=[
+ [LN('orientacion').realizados,0,t(LN('orientacion').nombre),t(LN('orientacion').clave)],
+ [LN('visita').realizados,0,t(LN('visita').nombre),t(LN('visita').clave)],
+ [LN('diseno').realizados,0,t(LN('diseno').nombre),t(LN('diseno').clave)],
+ [R.espacios_impl,0,t('Espacios con implementación'),tf('Pasaron del diseño a la tierra: {0} de {1} visitas diagnósticas ({2}%).',R.espacios_impl,R.visitas_diag,Math.round(R.espacios_impl/R.visitas_diag*100))]
+].map(cuadro).join('');
+$('grid-b2').innerHTML=[
+ [LN('huerto').realizados,0,t(LN('huerto').nombre),t('Huertas implementadas en hogares y organizaciones')],
+ [LN('educacion').realizados,0,t(LN('educacion').nombre),t(LN('educacion').clave)],
+ [LN('facilitacion').realizados,0,t(LN('facilitacion').nombre),t(LN('facilitacion').clave)],
+ [LN('mel').realizados,0,t(LN('mel').nombre),t(LN('mel').clave)],
+ [LN('digital').realizados,0,t(LN('digital').nombre),t(LN('digital').clave)],
+ [R.dron?R.dron.total:0,0,t('Servicios de drone'),R.dron?tf('{0} con registro audiovisual · {1} solo fotografía de terreno',R.dron.audiovisual,R.dron.fotografia):'']
+].map(cuadro).join('');
 
 $('n-nota').textContent=tf('Cifras de la plataforma de Indagación Regenerativa. «Personas beneficiarias» son quienes habitan cada espacio (en diagnóstico y diseño, todos los acompañados; en implementación, solo donde ya se construyó algo), con un ajuste de {0} % por doble conteo ({1} registradas → {2}). Asesorías y talleres se cuentan aparte.',DC.pct,nf(R.personas_espacios_bruto),nf(R.personas_espacios));
 $('metodo-dc').innerHTML=`${t(DC.texto)} ${tf('En el primer año se descuentan {0} personas ({1} registradas → {2} contando espacios, asesorías y talleres).',nf(DC.descuento),nf(R.personas_bruto),nf(R.personas))}`;
 
-// ---- Números
-const NUM=[
- [R.espacios_impl,0,t('Espacios con implementación'),tf('Pasaron del diseño a la tierra: {0} de {1} visitas diagnósticas ({2}%).',R.espacios_impl,R.visitas_diag,Math.round(R.espacios_impl/R.visitas_diag*100))],
+// ---- Qué cambió en la tierra
+$('grid-c').innerHTML=[
  [R.sistemas.compost_l,0,t('litros de compostaje'),tf('{0} obras en distintos espacios',R.sistemas.compost_obras)],
  [R.sistemas.agua_l,0,t('litros de agua lluvia'),tf('{0} sistema(s) de captación',R.sistemas.agua_obras)],
  [R.sistemas.arboles,0,t('árboles frutales plantados'),t('Parte del plan de cada espacio')],
  [R.sistemas.ruta_m2,0,t('m² de rutas'),t('Senderos y caminos diseñados')]
-];
-$('grid-n').innerHTML=NUM.map(([v,d,t,i])=>`<div class="n"><b data-n="${v}" data-d="${d}">0</b><span>${t}</span><i>${i}</i></div>`).join('');
-
-// ---- Líneas de acción
-$('svc').innerHTML=R.lineas.map(l=>`<div class="card"><div class="big">${l.realizados}</div><h3>${t(l.nombre)}</h3><p>${t(l.desc)}</p><div class="k">${t(l.clave)}</div></div>`).join('');
-
-// ---- Servicios de drone
-(function(){const d=R.dron;if(!d||!d.total){const b=$('dron-bloque');if(b)b.style.display='none';return}
-const it=[[d.total,'servicios entregados'],[d.audiovisual,'con registro audiovisual'],[d.fotografia,'solo fotografía de terreno'],[d.organizaciones,'a organizaciones']];
-$('dron-k').innerHTML=it.map(([v,l])=>`<div><b>${v}</b><span>${t(l)}</span></div>`).join('')})();
+].map(cuadro).join('');
 
 // ---- Tierra
 const C=R.cultivo,S=R.sistemas;
@@ -1031,7 +1111,7 @@ $('tabla-cuencas').innerHTML=`<thead><tr><th>${t('Cuenca')}</th><th>${t('Subcuen
 (function(){
   const P0=(R.petalos&&R.petalos[0])||{espacios_impl:0};
   const FUENTE=(x,u)=>`<a href="${u}" target="_blank" rel="noopener">${t(x)}</a>`;
-  const RETO_IMG=["images/casos_reales/publico/hogar_parron.webp", "images/cecosf/jardin-hoy.webp", "images/cecosf/compostera-hoy.webp", "images/talleres/taller_aucca_grupo.webp", "images/projects/bancales.webp"];
+  const RETO_IMG=["images/casos_reales/publico/hogar_parron.webp", "images/cecosf/jardin-hoy.webp", "images/cecosf/compostera-hoy.webp", "images/cecosf/taller-hoja.webp", "images/hero/5_bancal_tomates_grandes.webp"];
   $('retos').innerHTML=[
    [t('Cambio climático'),
     t('Las actividades humanas han calentado el planeta 1,1 °C respecto de 1850-1900. Con las políticas vigentes, el calentamiento superaría 1,5 °C este siglo.'),
@@ -1053,7 +1133,7 @@ $('tabla-cuencas').innerHTML=`<thead><tr><th>${t('Cuenca')}</th><th>${t('Subcuen
     t('Entre 1950 y 1999, 43 hortalizas mostraron descensos aparentes en seis nutrientes (de 6 % a 38 %), atribuidos sobre todo a variedades que priorizan el rendimiento. Es un tema en debate.'),
     FUENTE('Davis, Epp y Riordan, J. Am. Coll. Nutr. (2004)','https://pubmed.ncbi.nlm.nih.gov/15637215/'),
     t('Alimentos agroecológicos, cultivados cerca de quien los come, con suelo vivo y sin insumos sintéticos.')]
-  ].map(([ti,e,f,l],i)=>`<div class="reto"><div class="reto-ev"><em>${t('Desafío global')}</em><b>${ti}</b><p>${e}</p><small class="fuente">${t('Fuente')}: ${f}</small></div><div class="loc"><img class="reto-img" loading="lazy" decoding="async" alt="" src="${RETO_IMG[i]}"><small>${t('Respuesta local')}</small>${l}</div></div>`).join('');
+  ].map(([ti,e,f,l],i)=>`<article class="reto2 reto2--${i}"><div class="reto2-foto" style="--bg:url('${RETO_IMG[i]}')"><img loading="lazy" decoding="async" alt="" src="${RETO_IMG[i]}"><span class="reto2-tag">${t('Desafío global')}</span><h3>${ti}</h3></div><div class="reto2-cuerpo"><p>${e}</p><small class="fuente">${t('Fuente')}: ${f}</small><div class="reto2-resp"><small>${t('Respuesta local')}</small><b>${l}</b></div></div></article>`).join('');
 })();
 
 // ---- Flor de la Permacultura interactiva: pétalos clicables con sus acciones
@@ -1080,9 +1160,9 @@ const LINEAS_RADAR=[['Manejo de la Tierra','y la Naturaleza'],['Ambientes','Cons
 const num=v=>(+v).toLocaleString(LOC,{maximumFractionDigits:2});
 // o = Estado inicial (ERP), i = Estado actual (AIMP), p = Potencial futuro (HRP)
 const ETAPA={
- o:{t:t('Estado inicial'),sc:'ini',k:'espacios_obs',a:'acciones_obs',lista:t('Prácticas que el espacio ya tenía'),d:t('La línea base: lo que ya crecía al iniciar el acompañamiento.')},
- i:{t:t('Estado actual'),sc:'act',k:'espacios_impl',a:'acciones_impl',lista:t('Acciones ya implementadas'),d:t('El resultado acumulado de todas las acciones implementadas.')},
- p:{t:t('Potencial futuro'),sc:'pot',k:'espacios_pot',a:'acciones_pot',lista:t('Acciones que propone el plan maestro'),d:t('La capacidad máxima del lugar: lo que el plan maestro propone que florezca.')}
+ o:{t:t('Observadas'),sc:'ini',k:'espacios_obs',a:'acciones_obs',lista:t('Prácticas que el espacio ya tenía'),d:t('La línea base: lo que ya crecía al iniciar el acompañamiento.')},
+ i:{t:t('Implementadas'),sc:'act',k:'espacios_impl',a:'acciones_impl',lista:t('Acciones ya implementadas'),d:t('El resultado acumulado de todas las acciones implementadas.')},
+ p:{t:t('Proyectadas'),sc:'pot',k:'espacios_pot',a:'acciones_pot',lista:t('Acciones que propone el plan maestro'),d:t('La capacidad máxima del lugar: lo que el plan maestro propone que florezca.')}
 };
 const ORDEN_E=['o','i','p'];
 const FL={sel:-1,etapa:'i',todas:false,q:''};
@@ -1095,7 +1175,7 @@ function florSVG(){
   // sectores de color (uno por pétalo, con el color del póster) que también sirven para elegir
   PET.forEach((p,i)=>{
     const on=i===FL.sel,r=R+14,x1=cx+Math.cos(A(i)-paso/2)*r,y1=cy+Math.sin(A(i)-paso/2)*r,x2=cx+Math.cos(A(i)+paso/2)*r,y2=cy+Math.sin(A(i)+paso/2)*r;
-    g+=`<g class="petalo${on?' on':''}" data-p="${i}" tabindex="0" role="button" aria-pressed="${on}" aria-label="${tf('Pétalo {0}: {1}. Estado inicial {2} de 10, estado actual {3} y potencial futuro {4}',i+1,t(p.nombre),num(p.ini),num(p.act),num(p.pot))}"><path d="M${cx} ${cy} L${x1.toFixed(1)} ${y1.toFixed(1)} A${r} ${r} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)} Z" fill="${COLP[i]}" fill-opacity="${on?.55:.30}" stroke="#fff" stroke-width="2"/></g>`;
+    g+=`<g class="petalo${on?' on':''}" data-p="${i}" tabindex="0" role="button" aria-pressed="${on}" aria-label="${tf('Pétalo {0}: {1}. Observadas {2} de 10, implementadas {3} y proyectadas {4}',i+1,t(p.nombre),num(p.ini),num(p.act),num(p.pot))}"><path d="M${cx} ${cy} L${x1.toFixed(1)} ${y1.toFixed(1)} A${r} ${r} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)} Z" fill="${COLP[i]}" fill-opacity="${on?.55:.30}" stroke="#fff" stroke-width="2"/></g>`;
   });
   // anillos y ejes
   [2,4,6,8,10].forEach(v=>{g+=`<polygon points="${PET.map((_,i)=>pt(i,v).map(n=>n.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="${v===10?'#9aa5b1':'#cfd6dc'}" stroke-width="${v===10?1.6:1}" pointer-events="none"/>`});
@@ -1113,7 +1193,7 @@ function florSVG(){
     const y0=Math.abs(Math.sin(t))>.8?(Math.sin(t)<0?y-(L.length-1)*lh:y+12):y-(L.length-1)*lh/2+5;
     g+=`<g class="petalo-etq${on?' on':''}" data-p="${i}"><text class="rad-nombre" x="${x.toFixed(1)}" y="${y0.toFixed(1)}" text-anchor="${anc}" style="--pc:${dark(COLP[i],.45)}">${L.map((l,k)=>`<tspan x="${x.toFixed(1)}" dy="${k?lh:0}">${l}</tspan>`).join('')}</text></g>`;
   });
-  return `<svg viewBox="0 55 760 540" role="group" aria-label="${t('Gráfico radar de la Flor de la Permacultura: estado inicial, estado actual y potencial futuro de cada pétalo, de 0 a 10')}">${g}</svg>`;
+  return `<svg viewBox="0 55 760 540" role="group" aria-label="${t('Gráfico radar de la Flor de la Permacultura: acciones observadas, implementadas y proyectadas de cada pétalo, de 0 a 10')}">${g}</svg>`;
 }
 function florPanorama(){
   const F=R.flor||{}, n=PET[0].espacios_total;
@@ -1123,8 +1203,6 @@ function florPanorama(){
   const filas=rank.map((x,k)=>`<li><button type="button" data-p="${x.i}" style="--pc:${COLP[x.i]}"><span class="ov-n">${k+1}</span><b>${CORTO[x.i]}</b><i><u style="width:${Math.round(x.acc_impl/mx*100)}%"></u></i><em>${x.acc_impl?tf('{0} en {1}',x.acc_impl===1?tf('{0} acción',1):tf('{0} acciones',x.acc_impl),x.espacios_impl===1?tf('{0} espacio',1):tf('{0} espacios',x.espacios_impl)):t('Aún sin acciones')}</em></button></li>`).join('');
   const top=PET.map(x=>{const m=x.acciones.filter(a=>a.i>0).sort((a,b)=>b.i-a.i||t(a.a).localeCompare(t(b.a),LOC))[0];return m?{a:m.a,c:m.i,pet:x.i}:null}).filter(Boolean).sort((a,b)=>b.c-a.c);
   const filasTop=top.map(a=>`<li><span class="ac-n" style="background:${COLP[a.pet]}">${a.c}</span><div><b>${t(a.a)}</b><small>${tf(a.c>1?'en {0} espacios':'en {0} espacio',a.c)} · ${CORTO[a.pet]}</small></div></li>`).join('');
-  const opp=[...PET].sort((a,b)=>(b.pot-b.ini)-(a.pot-a.ini)).slice(0,3);
-  const filasOpp=opp.map(x=>`<li><button type="button" data-p="${x.i}" style="--pc:${COLP[x.i]}"><span class="ov-n">+${num(Math.round((x.pot-x.ini)*10)/10)}</span><b>${CORTO[x.i]}</b></button></li>`).join('');
   return `<div class="fp-h"><div><h3>${t('Panorama completo')}</h3></div></div>
    <p class="fp-intro">${tf('Así está la flor completa en los {0} proyectos con diagnóstico: cómo estaban los espacios al empezar, dónde estamos hoy y hasta dónde pueden llegar.',n)}</p>
    <div class="ov-stats">${stat('o',F.erp)}${stat('i',F.aimp)}${stat('p',F.hrp)}</div>
@@ -1132,8 +1210,6 @@ function florPanorama(){
    <ol class="ov-rank">${filas}</ol>
    <h4 class="ov-t">${t('La acción más desarrollada de cada pétalo')}</h4>
    <ul class="ac-lista">${filasTop}</ul>
-   <h4 class="ov-t">${t('Dónde hay más oportunidad')}</h4>
-   <ol class="ov-rank ov-opp">${filasOpp}</ol>
    <p class="ov-pie">${t('Toca un pétalo del gráfico, o uno de esta lista, para ver sus acciones una por una.')}</p>`;
 }
 function florPanel(){
@@ -1176,7 +1252,7 @@ florElegir(-1);
   const F=R.flor||{}, ord=(f,desc=true)=>[...PET].sort((a,b)=>desc?f(b)-f(a):f(a)-f(b));
   const li=(arr,f)=>arr.map(p=>`<li><b>${CORTO[p.i]}</b> <span>${f(p)}</span></li>`).join('');
   const act=ord(p=>p.ini), opp=ord(p=>p.pot-p.ini), imp=ord(p=>p.acc_impl).filter(p=>p.acc_impl>0);
-  $('flor-insight').innerHTML=`<p class="rk-t">${tf('Promedio de los {0} proyectos con diagnóstico: <b>estado inicial {1}</b> · <b>estado actual {2}</b> · <b>potencial futuro {3}</b> (de 10).',F.n,num(F.erp),num(F.aimp),num(F.hrp))}</p>
+  $('flor-insight').innerHTML=`<p class="rk-t">${tf('Promedio de los {0} proyectos con diagnóstico: <b>observadas {1}</b> · <b>implementadas {2}</b> · <b>proyectadas {3}</b> (de 10).',F.n,num(F.erp),num(F.aimp),num(F.hrp))}</p>
    <div class="rk-g">
     <div><h4>${t('Más activado al empezar')}</h4><ol>${li(act.slice(0,3),p=>num(p.ini))}</ol><h4>${t('Menos activado al empezar')}</h4><ol>${li(act.slice(-3),p=>num(p.ini))}</ol></div>
     <div><h4>${t('Mayor oportunidad (potencial − inicial)')}</h4><ol>${li(opp.slice(0,3),p=>'+'+num(Math.round((p.pot-p.ini)*10)/10))}</ol></div>
@@ -1184,10 +1260,16 @@ florElegir(-1);
    </div>`;
 })();
 
-// ---- Menú del reporte (dentro de la página) y botón «↑ Menú» al bajar
+// ---- Menú del reporte (dentro de la página), botón «↑ Menú» al bajar y sección activa
 (function(){
   const idx=$('ri-index'), btn=$('ri-top');
-  const mostrar=()=>btn.classList.toggle('on',idx.getBoundingClientRect().bottom<0);
+  const links=[...idx.querySelectorAll('a[href^="#"]')].map(a=>({a,ids:(a.dataset.s||a.getAttribute('href').slice(1)).split(' ')}));
+  const marcar=()=>{
+    let act=null;
+    links.forEach(l=>{if(l.ids.some(id=>{const e=document.getElementById(id);return e&&e.getBoundingClientRect().top<=window.innerHeight*0.35&&e.getBoundingClientRect().bottom>0}))act=l});
+    links.forEach(l=>l.a.classList.toggle('act',l===act));
+  };
+  const mostrar=()=>{btn.classList.toggle('on',idx.getBoundingClientRect().bottom<0);marcar()};
   mostrar();window.addEventListener('scroll',mostrar,{passive:true});
 })();
 
