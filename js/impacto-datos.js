@@ -15,7 +15,7 @@ window.REPORTE = {
   "pct": 5,
   "tasa": 0.05,
   "descuento": 35,
-  "texto": "Ajuste por doble conteo. Una misma persona puede estar en más de un proyecto (por ejemplo, dos casas con los mismos habitantes) o asistir más de una vez a los talleres. Como hoy no hay un registro nominal que permita deduplicar, a las personas impactadas se les descuenta 5 % durante el primer año. Es un criterio arbitrario: se estima que hay poco cruce entre los proyectos, y 5 % es un descuento prudente. Se revisará cuando se pueda medir."
+  "texto": "Ajuste por doble conteo. Una misma persona puede estar en más de un proyecto (por ejemplo, dos casas con los mismos habitantes) o asistir más de una vez a los talleres. Como hoy no hay un registro nominal que permita deduplicar, a las personas beneficiarias se les descuenta 5 % durante el primer año. Es un criterio arbitrario: se estima que hay poco cruce entre los proyectos, y 5 % es un descuento prudente. Se revisará cuando se pueda medir."
  },
  "orientaciones": 27,
  "asistentes": 140,

@@ -10,7 +10,7 @@
  ", y la Flor de la Permacultura de David Holmgren.": ", and David Holmgren's Permaculture Flower.",
  "¿Cómo nuestras acciones nos afectan a nosotros, a la comunidad y al planeta?": "How do our actions affect us, the community and the planet?",
  "¿Cómo podemos aportar a avanzar en soluciones a la crisis climática?": "How can we help advance solutions to the climate crisis?",
- "«Personas impactadas» cuenta a quienes habitan cada espacio: a nivel de diagnóstico y diseño, todos los espacios acompañados; a nivel de implementación, solo los espacios donde ya se construyó o instaló algo. Las asesorías gratuitas online y los talleres se cuentan aparte, y una misma persona puede participar en más de una actividad.": "“People impacted” counts the people who live in each space: at the diagnosis and design level, all the spaces we accompanied; at the implementation level, only the spaces where something has already been built or installed. Free online advisory sessions and workshops are counted separately, and the same person can take part in more than one activity.",
+ "Cada cifra sale de la plataforma de Indagación Regenerativa, donde registramos cada proyecto, taller y avance. «Personas beneficiarias» cuenta a quienes habitan cada espacio: a nivel de diagnóstico y diseño, todos los espacios acompañados; a nivel de implementación, solo los espacios donde ya se construyó o instaló algo. Las asesorías gratuitas online y los talleres se cuentan aparte, y una misma persona puede participar en más de una actividad.": "Every figure comes from the Regenerative Inquiry platform, where we record each project, workshop and advance. “Beneficiaries” count the people who live in each space: at the diagnosis and design level, all the spaces we accompanied; at the implementation level, only the spaces where something has already been built or installed. Free online advisory sessions and workshops are counted separately, and the same person can take part in more than one activity.",
  "(Francis, Nov 2026)": "(Francis, Nov 2026)",
  "(Mason Bustos, 2025, LivLin), que se apoya en el diseño regenerativo (Mang &amp; Reed, 2012), la permacultura (Holmgren, 2020) y la mirada de Wahl (2020).": "(Mason Bustos, 2025, LivLin), which builds on regenerative design (Mang &amp; Reed, 2012), permaculture (Holmgren, 2020) and Wahl's perspective (2020).",
  "↑ Menú": "↑ Menu",
@@ -210,12 +210,12 @@
  "Y eso hay que celebrarlo.": "And that is worth celebrating.",
  "al": "to",
  "datos al": "data as of",
- "Las personas impactadas están ajustadas por doble conteo (−{0} %): {1} personas registradas en diagnóstico y diseño equivalen a {2}.": "People impacted are adjusted for double counting (−{0}%): {1} people registered in diagnosis and design equal {2}.",
+ "Las personas beneficiarias están ajustadas por doble conteo (−{0} %): {1} personas registradas en diagnóstico y diseño equivalen a {2}.": "Beneficiaries are adjusted for double counting (−{0}%): {1} people registered in diagnosis and design equal {2}.",
  "Proyectos acompañados": "Projects accompanied",
  "{0} hogares y {1} organizaciones": "{0} homes and {1} organisations",
- "Personas impactadas · diagnóstico y diseño": "People impacted · diagnosis and design",
+ "Personas beneficiarias · diagnóstico y diseño": "Beneficiaries · diagnosis and design",
  "Quienes habitan los espacios que diagnosticamos y diseñamos · ajustado por doble conteo (−{0} %)": "Those who live in the spaces we diagnose and design · adjusted for double counting (−{0}%)",
- "Personas impactadas · implementación": "People impacted · implementation",
+ "Personas beneficiarias · implementación": "Beneficiaries · implementation",
  "Quienes ya viven espacios implementados ({0}% mujeres) · ajustado por doble conteo": "Those who already live in implemented spaces ({0}% women) · adjusted for double counting",
  "m² de cultivo agroecológico urbano implementados": "m² of urban agroecological growing area implemented",
  "Camas de cultivo construidas por LivLin": "Growing beds built by LivLin",
@@ -395,7 +395,7 @@
  "Terraza en departamento": "Apartment terrace",
  "Casa en La Reina": "House in La Reina",
  "Casa en Las Condes": "House in Las Condes",
- "Ajuste por doble conteo. Una misma persona puede estar en más de un proyecto (por ejemplo, dos casas con los mismos habitantes) o asistir más de una vez a los talleres. Como hoy no hay un registro nominal que permita deduplicar, a las personas impactadas se les descuenta 5 % durante el primer año. Es un criterio arbitrario: se estima que hay poco cruce entre los proyectos, y 5 % es un descuento prudente. Se revisará cuando se pueda medir.": "Double-counting adjustment. The same person may be in more than one project (for example, two homes with the same residents) or attend the workshops more than once. As there is currently no name-based register that would allow de-duplication, 5% is discounted from the people impacted during the first year. It is an arbitrary criterion: there is thought to be little overlap between projects, and 5% is a prudent discount. It will be reviewed when it can be measured.",
+ "Ajuste por doble conteo. Una misma persona puede estar en más de un proyecto (por ejemplo, dos casas con los mismos habitantes) o asistir más de una vez a los talleres. Como hoy no hay un registro nominal que permita deduplicar, a las personas beneficiarias se les descuenta 5 % durante el primer año. Es un criterio arbitrario: se estima que hay poco cruce entre los proyectos, y 5 % es un descuento prudente. Se revisará cuando se pueda medir.": "Double-counting adjustment. The same person may be in more than one project (for example, two homes with the same residents) or attend the workshops more than once. As there is currently no name-based register that would allow de-duplication, 5% is discounted from the beneficiaries during the first year. It is an arbitrary criterion: there is thought to be little overlap between projects, and 5% is a prudent discount. It will be reviewed when it can be measured.",
  "__p": [
   [
    "^(\\d+)% de las personas son mujeres$",
@@ -470,5 +470,9 @@
  "servicios entregados": "services delivered",
  "con registro audiovisual": "with audiovisual recording",
  "solo fotografía de terreno": "land photography only",
- "a organizaciones": "for organisations"
+ "a organizaciones": "for organisations",
+ "Un año ayudando a la naturaleza a sanar": "A year helping nature heal",
+ "Resultados del primer año": "First-year results",
+ "Personas beneficiarias y doble conteo": "Beneficiaries and double counting",
+ "Cifras de la plataforma de Indagación Regenerativa. «Personas beneficiarias» son quienes habitan cada espacio (en diagnóstico y diseño, todos los acompañados; en implementación, solo donde ya se construyó algo), con un ajuste de {0} % por doble conteo ({1} registradas → {2}). Asesorías y talleres se cuentan aparte.": "Figures from the Regenerative Inquiry platform. “Beneficiaries” are the people who live in each space (in diagnosis and design, all the spaces we accompanied; in implementation, only where something was already built), adjusted by {0}% for double counting ({1} registered → {2}). Advisory sessions and workshops are counted separately."
 }

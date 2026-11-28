@@ -10,7 +10,7 @@
  ", y la Flor de la Permacultura de David Holmgren.": "，以及大卫·霍姆格伦（David Holmgren）的永续农业之花。",
  "¿Cómo nuestras acciones nos afectan a nosotros, a la comunidad y al planeta?": "我们的行动如何影响我们自己、社区和地球？",
  "¿Cómo podemos aportar a avanzar en soluciones a la crisis climática?": "我们如何为解决气候危机的方案贡献力量？",
- "«Personas impactadas» cuenta a quienes habitan cada espacio: a nivel de diagnóstico y diseño, todos los espacios acompañados; a nivel de implementación, solo los espacios donde ya se construyó o instaló algo. Las asesorías gratuitas online y los talleres se cuentan aparte, y una misma persona puede participar en más de una actividad.": "“受影响人数”统计居住在每个空间的人：在诊断与设计层面，指所有陪伴过的空间；在实施层面，仅指已经建成或安装了设施的空间。免费在线咨询和工作坊另行统计，同一个人可能参与多项活动。",
+ "Cada cifra sale de la plataforma de Indagación Regenerativa, donde registramos cada proyecto, taller y avance. «Personas beneficiarias» cuenta a quienes habitan cada espacio: a nivel de diagnóstico y diseño, todos los espacios acompañados; a nivel de implementación, solo los espacios donde ya se construyó o instaló algo. Las asesorías gratuitas online y los talleres se cuentan aparte, y una misma persona puede participar en más de una actividad.": "每个数字都来自“再生探究”平台，我们在那里记录每个项目、工作坊和进展。 “受益人数”统计居住在每个空间的人：在诊断与设计层面，指所有陪伴过的空间；在实施层面，仅指已经建成或安装了设施的空间。免费在线咨询和工作坊另行统计，同一个人可能参与多项活动。",
  "(Francis, Nov 2026)": "（Francis，2026年11月）",
  "(Mason Bustos, 2025, LivLin), que se apoya en el diseño regenerativo (Mang &amp; Reed, 2012), la permacultura (Holmgren, 2020) y la mirada de Wahl (2020).": "（Mason Bustos，2025，LivLin），该方法以再生设计（Mang &amp; Reed，2012）、永续农业（Holmgren，2020）和 Wahl（2020）的视角为基础。",
  "↑ Menú": "↑ 目录",
@@ -210,12 +210,12 @@
  "Y eso hay que celebrarlo.": "这值得庆祝。",
  "al": "至",
  "datos al": "数据截至",
- "Las personas impactadas están ajustadas por doble conteo (−{0} %): {1} personas registradas en diagnóstico y diseño equivalen a {2}.": "受影响人数已按重复计数调整（−{0}%）：诊断与设计阶段登记的 {1} 人相当于 {2} 人。",
+ "Las personas beneficiarias están ajustadas por doble conteo (−{0} %): {1} personas registradas en diagnóstico y diseño equivalen a {2}.": "受益人数已按重复计数调整（−{0}%）：诊断与设计阶段登记的 {1} 人相当于 {2} 人。",
  "Proyectos acompañados": "陪伴的项目",
  "{0} hogares y {1} organizaciones": "{0} 个住宅和 {1} 个组织",
- "Personas impactadas · diagnóstico y diseño": "受影响人数 · 诊断与设计",
+ "Personas beneficiarias · diagnóstico y diseño": "受益人数 · 诊断与设计",
  "Quienes habitan los espacios que diagnosticamos y diseñamos · ajustado por doble conteo (−{0} %)": "居住在我们诊断和设计的空间中的人 · 已按重复计数调整（−{0}%）",
- "Personas impactadas · implementación": "受影响人数 · 实施",
+ "Personas beneficiarias · implementación": "受益人数 · 实施",
  "Quienes ya viven espacios implementados ({0}% mujeres) · ajustado por doble conteo": "已经居住在实施空间中的人（女性占 {0}%）· 已按重复计数调整",
  "m² de cultivo agroecológico urbano implementados": "平方米城市农业生态种植面积已建成",
  "Camas de cultivo construidas por LivLin": "由 LivLin 建造的种植畦",
@@ -395,7 +395,7 @@
  "Terraza en departamento": "公寓露台",
  "Casa en La Reina": "La Reina 的住宅",
  "Casa en Las Condes": "Las Condes 的住宅",
- "Ajuste por doble conteo. Una misma persona puede estar en más de un proyecto (por ejemplo, dos casas con los mismos habitantes) o asistir más de una vez a los talleres. Como hoy no hay un registro nominal que permita deduplicar, a las personas impactadas se les descuenta 5 % durante el primer año. Es un criterio arbitrario: se estima que hay poco cruce entre los proyectos, y 5 % es un descuento prudente. Se revisará cuando se pueda medir.": "重复计数调整。同一个人可能出现在多个项目中（例如两个住宅的居民相同），或多次参加工作坊。由于目前没有可用于去重的实名登记，第一年对受影响人数扣减 5%。这是一个任意的标准：我们估计各项目之间重叠很少，5% 是一个审慎的扣减。待能够实际测量时将重新评估。",
+ "Ajuste por doble conteo. Una misma persona puede estar en más de un proyecto (por ejemplo, dos casas con los mismos habitantes) o asistir más de una vez a los talleres. Como hoy no hay un registro nominal que permita deduplicar, a las personas beneficiarias se les descuenta 5 % durante el primer año. Es un criterio arbitrario: se estima que hay poco cruce entre los proyectos, y 5 % es un descuento prudente. Se revisará cuando se pueda medir.": "重复计数调整。同一个人可能出现在多个项目中（例如两个住宅的居民相同），或多次参加工作坊。由于目前没有可用于去重的实名登记，第一年对受益人数扣减 5%。这是一个任意的标准：我们估计各项目之间重叠很少，5% 是一个审慎的扣减。待能够实际测量时将重新评估。",
  "__p": [
   [
    "^(\\d+)% de las personas son mujeres$",
@@ -462,5 +462,9 @@
  "servicios entregados": "已交付服务",
  "con registro audiovisual": "含视听记录",
  "solo fotografía de terreno": "仅土地摄影",
- "a organizaciones": "面向组织"
+ "a organizaciones": "面向组织",
+ "Un año ayudando a la naturaleza a sanar": "一年来，帮助自然疗愈",
+ "Resultados del primer año": "第一年成果",
+ "Personas beneficiarias y doble conteo": "受益人数与重复计数",
+ "Cifras de la plataforma de Indagación Regenerativa. «Personas beneficiarias» son quienes habitan cada espacio (en diagnóstico y diseño, todos los acompañados; en implementación, solo donde ya se construyó algo), con un ajuste de {0} % por doble conteo ({1} registradas → {2}). Asesorías y talleres se cuentan aparte.": "数据来自“再生探究”平台。“受益人”是居住在每个空间的人（诊断与设计阶段为所有陪伴的空间；实施阶段仅限已建造或安装内容的空间），并按 {0}% 调整重复计数（登记 {1} → {2}）。咨询和工作坊另行统计。"
 }

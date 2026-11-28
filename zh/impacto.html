@@ -64,6 +64,16 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 .numbers{background:var(--text);color:#fff}
 .ri .numbers .ri-eyebrow{color:var(--green-light)}
 .ri .grid-n{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:40px}
+.ri .grid-n--main{margin-top:34px;grid-template-columns:repeat(4,1fr)}
+.ri .grid-n--main + #tierra + .cult,.ri .cult--dark{margin-top:18px;margin-bottom:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#fff}
+.ri .cult--dark b{color:#fff}
+.ri .cult--dark .cbar{background:rgba(255,255,255,.14)}
+.ri #grid-n{margin-top:18px;grid-template-columns:repeat(5,1fr)}
+.ri #grid-n .n{padding:22px 18px}
+.ri #grid-n .n b{font-size:clamp(2rem,3.6vw,2.8rem)}
+.ri .numbers .note{color:#B9CADB;font-size:.8rem;line-height:1.55;margin-top:22px;max-width:900px}
+@media(max-width:900px){.ri .grid-n--main,.ri #grid-n{grid-template-columns:repeat(2,1fr)}.ri #grid-n .n:last-child:nth-child(odd){grid-column:1/-1}}
+@media(max-width:600px){.ri .grid-n--main,.ri #grid-n{grid-template-columns:1fr}.ri .n{padding:20px 18px}}
 .ri .n{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:26px 24px}
 .ri .n b{display:block;font-size:clamp(2.4rem,5vw,3.6rem);font-weight:900;line-height:1;color:var(--green-light)}
 .ri .n b small{font-size:.45em;font-weight:700;margin-left:4px;color:#fff}
@@ -526,10 +536,8 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
     <div class="ri-eyebrow">LivLin</div>
     <h1> <em>影响报告</em></h1>
     <p class="sub1"><b id="h-periodo"></b></p>
-    <p>一年来帮助自然疗愈：我们做了什么、和谁一起、在哪里，以及每个空间发生了什么变化。</p>
-    <div class="hero-kpis" id="h-kpis"></div>
+    <p>一年来，帮助自然疗愈</p>
     <div class="corte">数据更新至 <b id="h-corte"></b></div>
-    <p class="corte" id="h-ajuste" style="margin-top:6px"></p>
     <a class="corte-link" href="/zh/impacto-resumen.html">用于申请的一页摘要 →</a>
   </div>
 </header>
@@ -545,26 +553,16 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 <section class="numbers" id="numeros">
   <div class="wrap">
     <div class="ri-eyebrow">成果</div>
-    <h2>第一年的更多成果</h2>
-    <p class="ri-lead" style="color:#D3E0EA">每个数字都来自“再生探究”平台，我们在那里记录每个项目、工作坊和进展。</p>
-    <div class="grid-n" id="grid-n"></div>
-    <p class="note">“受影响人数”统计居住在每个空间的人：在诊断与设计层面，指所有陪伴过的空间；在实施层面，仅指已经建成或安装了设施的空间。免费在线咨询和工作坊另行统计，同一个人可能参与多项活动。</p>
-    <p class="note" id="n-ajuste"></p>
-  </div>
-</section>
-
-<!-- ============ LO QUE CAMBIÓ EN LA TIERRA ============ -->
-<section class="cream" id="tierra">
-  <div class="wrap reveal">
-    <div class="ri-eyebrow">种植 · 土地上发生的变化</div>
-    <h2>农业生态种植、堆肥、水与树木</h2>
-    <p class="ri-lead">城市农业生态种植的实践：不使用合成投入品的农业生态菜园和食物，在我们陪伴的空间里通过堆肥和节水来闭合循环。</p>
-    <div class="cult">
+    <h2>第一年成果</h2>
+    <div class="grid-n grid-n--main" id="grid-main"></div>
+    <span id="tierra"></span>
+    <div class="cult cult--dark reveal">
       <b>我们陪伴的空间中的城市农业生态种植面积</b>
-      <div class="cbar" aria-label="种植面积"><div id="cb-base" style="background:#4FB87E"></div><div id="cb-nuevo" style="background:#112E4D"></div></div>
+      <div class="cbar" aria-label="种植面积"><div id="cb-base" style="background:#4FB87E"></div><div id="cb-nuevo" style="background:#fff"></div></div>
       <div class="cl" id="cb-leg"></div>
     </div>
-    <div class="sys" id="sys"></div>
+    <div class="grid-n" id="grid-n"></div>
+    <p class="note" id="n-nota"></p>
   </div>
 </section>
 
@@ -572,9 +570,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 <section id="historia">
   <div class="wrap story reveal">
     <div>
-      <div class="ri-eyebrow">再生 · LivLin 的故事</div>
-      <h2>我们从一个问题开始</h2>
-      <p class="pregunta">我们如何为解决气候危机的方案贡献力量？</p>
+      <h2>我们如何为解决气候危机的方案贡献力量？</h2>
       <p>主要是基于自然的解决方案。并在此基础上设计一种结构，推动我们迈向可持续、再生的当下愿景。对未来亦然。</p>
       <p>LivLin 的初衷，是把世界各地正在尝试做这件事的人连接起来，从本地的解决方案出发，回应全球性的挑战。</p>
     </div>
@@ -598,23 +594,6 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 <!-- ============ MARCO INTERPRETATIVO ============ -->
 <section class="cream" id="marco">
   <div class="wrap">
-    <div class="reveal">
-      <div class="ri-eyebrow">再生 · 解读框架</div>
-      <h2>我们如何解读这些影响：从维持到再生</h2>
-      <p class="ri-lead">为了解读这些成果，我们采用这篇出版物的视角： <i>再生理念导论</i> （Mason Bustos，2025，LivLin），该方法以再生设计（Mang &amp; Reed，2012）、永续农业（Holmgren，2020）和 Wahl（2020）的视角为基础。 <a href="https://doi.org/10.17605/OSF.IO/UCDEH" target="_blank" rel="noopener">阅读该出版物 →</a></p>
-      <p class="ri-lead" style="margin-top:12px">它的核心思想很简单：并非所有行动都以同样的方式改变一个地方。有些只是让一切照常运转；有些避免情况恶化；有些则开启新的可能。根据该出版物，行动分为四个层次：</p>
-    </div>
-
-    <div class="niveles reveal">
-      <div class="nivel"><em>第 1 级</em><b>运营</b><span>让一切照常运转。</span><u>例如：达到最低环保标准。</u></div>
-      <div class="nivel"><em>第 2 级</em><b>维持</b><span>通过小幅效率改进，避免情况恶化。</span><u>例如：基本的回收利用或偶尔的节能。</u></div>
-      <div class="nivel on"><em>第 3 级</em><b>改善</b><span>开启新的可能，让更多人加入并学习。</span><u>例如：学习使用菜园和堆肥的工作坊。</u></div>
-      <div class="nivel on2"><em>第 4 级</em><b>再生</b><span>提升场所的生命力，培育它的全部潜力。</span><u>例如：社区菜园和堆肥带来更有活力的土壤、更多物种和更多人与人的相遇。</u></div>
-    </div>
-    <p class="honest" style="margin-top:14px">再生，是从“让某样东西运转”转向培育它的潜力：不只是维持一座菜园，而是把它变成学习、生物多样性和相互关怀的场所；不只是处理废弃物，而是把它变成肥料，变成学习的机会。因此，在这份报告中，我们关注每个空间达到了哪个层次，以及它的潜力已经有多少开始绽放。</p>
-
-
-    <h3 class="sub-h reveal">四个前提，以及我们在第一年看到的</h3>
     <div class="premisas reveal" id="premisas"></div>
 
   </div>
@@ -805,6 +784,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
     <div class="ri-eyebrow">方法</div>
     <h2>如何阅读本报告</h2>
     <div class="metodo">
+      <div><h3>受益人数与重复计数</h3><p id="metodo-dc"></p></div>
       <div><h3>来源</h3><p>所有数字都来自 LivLin 的“再生探究”平台，每个空间都在其中记录诊断、设计、日志和进展。</p></div>
       <div><h3>期间</h3><p>第一年从2025年11月30日到2026年11月30日。本报告每三个月更新一次，并在需要展示成果时随时更新。</p></div>
       <div><h3>已实施的空间</h3><p>一个从设计走向行动的空间：至少记录了一项实施进展。</p></div>
@@ -894,7 +874,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=7"></script>
-  <script src="/js/impacto-datos.js?v=10"></script>
+  <script src="/js/impacto-datos.js?v=14"></script>
   <script src="/js/video-fondos.js?v=5"></script>
   <script src="/js/casos.js"></script>
   <script src="/js/gestor-trabajos.js?v=3"></script>
@@ -925,25 +905,24 @@ $('h-periodo').textContent=`${t(per.nombre)} · ${fechaL(per.inicio)} ${t('al')}
 $('h-corte').textContent=fechaL(per.corte);
 const DC=R.doble_conteo;
 window.__DC=DC;
-$('h-ajuste').textContent=tf('Las personas impactadas están ajustadas por doble conteo (−{0} %): {1} personas registradas en diagnóstico y diseño equivalen a {2}.',DC.pct,nf(R.personas_espacios_bruto),nf(R.personas_espacios));
 
-$('h-kpis').innerHTML=[
+$('grid-main').innerHTML=[
  [R.espacios,0,t('Proyectos acompañados'),tf('{0} hogares y {1} organizaciones',R.hogares,R.organizaciones)],
- [R.personas_espacios,0,t('Personas impactadas · diagnóstico y diseño'),tf('Quienes habitan los espacios que diagnosticamos y diseñamos · ajustado por doble conteo (−{0} %)',R.doble_conteo.pct)],
- [R.personas_impl,0,t('Personas impactadas · implementación'),tf('Quienes ya viven espacios implementados ({0}% mujeres) · ajustado por doble conteo',R.pct_mujeres_impl)],
- [R.cultivo.nuevo_m2,1,t('m² de cultivo agroecológico urbano implementados'),t('Camas de cultivo construidas por LivLin')]
-].map(([v,d,t,i])=>`<div class="hk"><b data-n="${v}" data-d="${d}">0</b><span>${t}</span><i>${i}</i></div>`).join('');
+ [R.personas_espacios,0,t('Personas beneficiarias · diagnóstico y diseño'),tf('Quienes habitan los espacios que diagnosticamos y diseñamos · ajustado por doble conteo (−{0} %)',R.doble_conteo.pct)],
+ [R.personas_impl,0,t('Personas beneficiarias · implementación'),tf('Quienes ya viven espacios implementados ({0}% mujeres) · ajustado por doble conteo',R.pct_mujeres_impl)],
+ [R.acciones,0,t('Acciones regenerativas implementadas'),t('Camas de cultivo, compostaje, captación de agua, árboles, rutas y más.')]
+].map(([v,d,t,i])=>`<div class="n"><b data-n="${v}" data-d="${d}">0</b><span>${t}</span><i>${i}</i></div>`).join('');
 
-$('n-ajuste').innerHTML=`<b>${t('Metodología.')}</b> ${t(DC.texto)} ${tf('En el primer año se descuentan {0} personas ({1} registradas → {2} contando espacios, asesorías y talleres).',nf(DC.descuento),nf(R.personas_bruto),nf(R.personas))}`;
+$('n-nota').textContent=tf('Cifras de la plataforma de Indagación Regenerativa. «Personas beneficiarias» son quienes habitan cada espacio (en diagnóstico y diseño, todos los acompañados; en implementación, solo donde ya se construyó algo), con un ajuste de {0} % por doble conteo ({1} registradas → {2}). Asesorías y talleres se cuentan aparte.',DC.pct,nf(R.personas_espacios_bruto),nf(R.personas_espacios));
+$('metodo-dc').innerHTML=`${t(DC.texto)} ${tf('En el primer año se descuentan {0} personas ({1} registradas → {2} contando espacios, asesorías y talleres).',nf(DC.descuento),nf(R.personas_bruto),nf(R.personas))}`;
 
 // ---- Números
 const NUM=[
  [R.espacios_impl,0,t('Espacios con implementación'),tf('Pasaron del diseño a la tierra: {0} de {1} visitas diagnósticas ({2}%).',R.espacios_impl,R.visitas_diag,Math.round(R.espacios_impl/R.visitas_diag*100))],
- [R.acciones,0,t('Acciones regenerativas implementadas'),t('Camas de cultivo, compostaje, captación de agua, árboles, rutas y más.')],
- [R.orientaciones,0,t('Asesorías gratuitas online'),tf('El primer paso: una conversación de unos 20 minutos para entender tu visión y tu contexto. El {0}% de quienes llegaron son mujeres.',R.pct_mujeres_orient)],
- [R.talleres,0,t('Talleres dictados'),tf('{0} asistentes en {1} lugares.',R.asistentes,Object.keys(R.lugar).length)],
- [R.plataformas_total,0,t('Plataformas y sitios web'),tf('{0} plataformas y {1} sitios web a medida para organizaciones.',R.plataformas,R.sitios)],
- [R.sistemas.compost_l,0,t('Litros de capacidad de compostaje'),tf('{0} obras de compostaje en distintos espacios.',R.sistemas.compost_obras)],
+ [R.sistemas.compost_l,0,t('litros de compostaje'),tf('{0} obras en distintos espacios',R.sistemas.compost_obras)],
+ [R.sistemas.agua_l,0,t('litros de agua lluvia'),tf('{0} sistema(s) de captación',R.sistemas.agua_obras)],
+ [R.sistemas.arboles,0,t('árboles frutales plantados'),t('Parte del plan de cada espacio')],
+ [R.sistemas.ruta_m2,0,t('m² de rutas'),t('Senderos y caminos diseñados')]
 ];
 $('grid-n').innerHTML=NUM.map(([v,d,t,i])=>`<div class="n"><b data-n="${v}" data-d="${d}">0</b><span>${t}</span><i>${i}</i></div>`).join('');
 
@@ -958,9 +937,7 @@ $('dron-k').innerHTML=it.map(([v,l])=>`<div><b>${v}</b><span>${t(l)}</span></div
 // ---- Tierra
 const C=R.cultivo,S=R.sistemas;
 $('cb-base').style.width=(C.base_m2/C.total_m2*100)+'%';$('cb-nuevo').style.width=(C.nuevo_m2/C.total_m2*100)+'%';
-$('cb-leg').innerHTML=`<span style="--c:#4FB87E">${tf('{0} m² ya existían',nf(C.base_m2,1))}</span><span style="--c:#112E4D">${tf('{0} m² nuevos con LivLin',nf(C.nuevo_m2,1))}</span><span>${tf('Total hoy: {0} m² (+{1}%)',nf(C.total_m2,1),C.pct_crecimiento)}</span>`;
-$('sys').innerHTML=[[S.compost_l,t('litros de compostaje'),tf('{0} obras en distintos espacios',S.compost_obras)],[S.agua_l,t('litros de agua lluvia'),tf('{0} sistema(s) de captación',S.agua_obras)],[S.arboles,t('árboles frutales plantados'),t('Parte del plan de cada espacio')],[S.ruta_m2,t('m² de rutas'),t('Senderos y caminos diseñados')]]
- .map(([v,t,i])=>`<div class="s"><b data-n="${v}">0</b><span>${t}</span><i>${i}</i></div>`).join('');
+$('cb-leg').innerHTML=`<span style="--c:#4FB87E">${tf('{0} m² ya existían',nf(C.base_m2,1))}</span><span style="--c:#fff">${tf('{0} m² nuevos con LivLin',nf(C.nuevo_m2,1))}</span><span>${tf('Total hoy: {0} m² (+{1}%)',nf(C.total_m2,1),C.pct_crecimiento)}</span>`;
 
 // ---- Texto enlazado a datos: <span data-f="ruta.a.b">
 document.querySelectorAll('[data-f]').forEach(el=>{
