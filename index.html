@@ -15,9 +15,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/styles.css?v=20">
-  <link rel="stylesheet" href="/css/video-fondos.css?v=5">
+  <link rel="stylesheet" href="/css/video-fondos.css?v=10">
   <link rel="stylesheet" href="/css/cecosf-showcase.css?v=1">
-  <link rel="stylesheet" href="/css/espacios-ejemplos.css?v=3">
+  <link rel="stylesheet" href="/css/espacios-ejemplos.css?v=12">
   <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 
   <style>
@@ -108,15 +108,29 @@
     .hero-btn--main { background: #1A7783; color: #fff; border: 0; }
     .hero-btn--main:hover { background: #112E4D; color: #fff; }
     .hero-btn--sec { background: #fff; color: #112E4D; border: 1.5px solid #112E4D; }
-    @media (max-width: 600px) {
-      .hero-fullscreen { min-height: auto; }
-      .hero-content-main { padding-top: 28px; padding-bottom: 44px; gap: 18px; }
-      .hero-logo { display: none; }
-      .hero-content-main { padding-top: 70px; }
+    /* Escritorio: el mensaje queda a la izquierda, junto a la foto, sin tapar la cara y a la vista en la primera pantalla */
+    @media (min-width: 901px) {
+      .hero-content-main { max-width: 440px; padding-top: 28px; padding-bottom: 40px; gap: 16px; }
+      .hero-logo { width: clamp(120px, 11vw, 150px); }
       .hero-extra { display: none; }
-      .hero-h1 { margin-bottom: 10px; }
-      .hero-glass { padding: 22px 20px; }
-      .hero-btn { width: 100%; }
+      .hero-glass { padding: 24px 28px; }
+      .hero-h1 { font-size: clamp(2.2rem, 3.6vw, 3.2rem); margin-bottom: 12px; }
+      .hero-lead { font-size: 1rem; line-height: 1.5; }
+      .hero-cta { margin-top: 16px; }
+      .hero-btn { padding: 11px 18px; min-height: 44px; font-size: .88rem; }
+    }
+    @media (max-width: 600px) {
+      /* Celular: la foto manda y la cara queda libre; abajo solo el mensaje directo y los botones */
+      .hero-fullscreen { min-height: calc(100vh - 108px); min-height: calc(100svh - 108px); align-items: flex-end; }
+      .hero-bg { background-position: 70% top; }
+      .hero-content-main { padding-top: 0; padding-bottom: 22px; gap: 0; }
+      .hero-logo { display: none; }
+      .hero-eyebrow { display: none; }
+      .hero-glass .hero-h1 { margin-bottom: 10px; font-size: 2rem; }
+      .hero-lead { font-size: .95rem; line-height: 1.45; }
+      .hero-glass { padding: 18px 18px 16px; }
+      .hero-cta { margin-top: 0; gap: 8px; }
+      .hero-btn { width: 100%; min-height: 46px; padding: 11px 18px; }
     }
 
 
@@ -272,6 +286,15 @@
       gap: 20px;
       flex-wrap: wrap;
     }
+
+    /* Líneas de acción dentro de cada franja */
+    .dim-lineas { list-style: none; padding: 0; margin: 20px 0 6px; display: flex; flex-direction: column; gap: 14px; }
+    .dim-lineas a { display: block; text-decoration: none; color: #fff; padding-left: 14px; border-left: 3px solid var(--dim-accent, #7FC93C); text-shadow: 0 1px 8px rgba(0,0,0,0.5); transition: padding-left .2s ease; }
+    .dim-lineas a:hover, .dim-lineas a:focus-visible { padding-left: 20px; }
+    .dim-lineas b { display: block; font-family: 'Montserrat', sans-serif; font-size: 1rem; font-weight: 800; line-height: 1.3; }
+    .dim-lineas b em { font-style: normal; font-size: .68rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; background: var(--dim-accent, #7FC93C); color: #fff; padding: 2px 8px; border-radius: 99px; margin-left: 8px; vertical-align: middle; text-shadow: none; }
+    .dim-lineas span { display: block; margin-top: 3px; font-size: .88rem; line-height: 1.45; color: rgba(255,255,255,0.88); }
+    .dim-icon-list.two-col + .dim-lineas { margin-top: 6px; }
 
     /* ============================================================
        SEAMOS PARTE DE LA SOLUCIÓN — imagen protagonista
@@ -1164,13 +1187,8 @@
       <div class="hero-content-main fade-in">
         <img class="hero-logo" src="/images/ui/logo_livlin_with_text.webp" alt="LivLin">
         <div class="hero-glass">
-          <span class="hero-eyebrow">Agroecología urbana · Diseño regenerativo</span>
           <h1 class="hero-h1">SANAR<br>NATURALEZA</h1>
-          <p class="hero-lead">Los desafíos climáticos, de biodiversidad y contaminación nos movilizan a vivir las transformaciones necesarias. <span class="hero-extra">En LivLin acompañamos a hogares y organizaciones a crear huertas agroecológicas y espacios que regeneran.</span></p>
-          <div class="hero-cta">
-            <button type="button" class="hero-btn hero-btn--main" onclick="Calendly.initPopupWidget({url:'https://calendly.com/livlin-contacto/conversar-la-idea-livlin'});return false;">Agenda una asesoría gratuita online</button>
-            <a class="hero-btn hero-btn--sec" href="https://wa.me/56971657358?text=Hola%20LivLin%2C%20quiero%20conocer%20m%C3%A1s" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
-          </div>
+          <p class="hero-lead">Trabajando en soluciones locales para los desafíos globales del cambio climático, la pérdida de biodiversidad y la contaminación.</p>
         </div>
       </div>
     </div>
@@ -1203,121 +1221,31 @@
       </div>
     </div>
 
-  <!-- ============================================================
-         IMPACTO · resumen (el detalle vive en impacto.html)
-    ============================================================ -->
-    <section class="casos-section impacto-home" id="casos" aria-label="Impacto de LivLin">
-      <div class="container">
-        <div class="casos-header fade-in">
-          <span class="eyebrow">Primer año de LivLin</span>
-          <h2>Impacto</h2>
-          <p class="casos-lead">Todo lo que logramos en nuestro primer año, con evidencia, casos reales y el impacto por territorio y por cuenca, está reunido en un solo lugar: el Reporte de Impacto.</p>
-          <div class="casos-metrics" id="casosMetrics" aria-label="Resultados del primer año"></div>
-          <a class="impacto-cta" href="/impacto.html">Ver el Reporte de Impacto →</a>
-        </div>
-        <div class="impacto-thumbs fade-in">
-          <a href="/impacto.html#evidencia"><img loading="lazy" src="/images/cecosf/huerta-hoy.webp" alt="Huerta comunitaria hoy"><span>Evidencia antes y después</span></a>
-          <a href="/impacto.html#territorio"><img loading="lazy" src="/images/casos_reales/01_rendebu/01_antes_despues_muroverde.webp" alt="Muro verde"><span>Impacto por territorio y cuenca</span></a>
-          <a href="/impacto.html#casos"><img loading="lazy" src="/images/casos_reales/publico/hogar_parron.webp" alt="Parrón bioclimático"><span>Explora nuestro trabajo</span></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         OCHO LÍNEAS DE ACCIÓN (resumen)
-    ============================================================ -->
-    <section class="lineas-home" id="lineas" aria-label="Líneas de acción">
-      <div class="container">
-        <div class="section-header center fade-in">
-          <span class="eyebrow">Líneas de acción</span>
-          <h2>Ocho formas de acompañar tu espacio</h2>
-          <p class="lineas-lead">Desde una primera asesoría gratuita online hasta la implementación y el seguimiento de tu huerta agroecológica, tu plan maestro o tus herramientas digitales.</p>
-        </div>
-        <div class="servicios-grid fade-in">
-          <a href="/servicios/conversacion-orientacion.html" class="servicios-grid-card">
-          <img loading="lazy" src="/images/people/francis_bancal_completo.webp" alt="Asesoría gratuita online" class="servicios-grid-card-img" style="object-position:center top;">
-          <span class="badge-gratis">Gratis</span>
-          <h3>Asesoría gratuita online</h3>
-          <p>Conversación inicial sin costo, online, para entender tu visión, tu contexto y ver si hay compatibilidad.</p>
-        </a>
-          <a href="/servicios/visita-diagnostica.html" class="servicios-grid-card">
-          <img loading="lazy" src="/images/projects/acompanamiento.png" alt="Visita diagnóstica" class="servicios-grid-card-img">
-          <h3>Visita diagnóstica</h3>
-          <p>Visitamos tu espacio (1-2 horas) para conocer su potencial y activar la habilitación básica de tu proyecto en la plataforma de Indagación Regenerativa de LivLin.</p>
-        </a>
-          <a href="/servicios/huerto-urbano.html" class="servicios-grid-card">
-          <img loading="lazy" src="/images/projects/bancales.webp" alt="Huerta agroecológica urbana" class="servicios-grid-card-img">
-          <h3>Huerta agroecológica urbana</h3>
-          <p>Asesoría e implementación de huerta agroecológica y tecnologías apropiadas para tu espacio.</p>
-        </a>
-          <a href="/servicios/diseno-regenerativo.html" class="servicios-grid-card">
-          <img loading="lazy" src="/images/casos_reales/08_Depto_Providencia/01_collage_01.webp" alt="Diseño regenerativo" class="servicios-grid-card-img">
-          <h3>Diseño regenerativo</h3>
-          <p>Diseño regenerativo y plan maestro de tu espacio —adaptado a hogares, terrenos, organizaciones o empresas— apoyado en una plataforma colaborativa de monitoreo, evaluación y aprendizaje.</p>
-        </a>
-          <a href="/servicios/educacion-ambiental.html" class="servicios-grid-card">
-          <img loading="lazy" src="/images/talleres/taller_aucca_charla.png" alt="Educación ambiental" class="servicios-grid-card-img">
-          <h3>Educación ambiental</h3>
-          <p>Talleres de educación ambiental para grupos familiares y público general.</p>
-        </a>
-          <a href="/servicios/facilitacion-organizacional.html" class="servicios-grid-card">
-          <img loading="lazy" src="/images/vision/metodologias_participativas.jpg" alt="Facilitación organizacional" class="servicios-grid-card-img">
-          <h3>Facilitación organizacional</h3>
-          <p>Facilitación de grupos humanos para la construcción de una Teoría de Cambio.</p>
-        </a>
-          <a href="/servicios/monitoreo.html" class="servicios-grid-card">
-          <img loading="lazy" src="/images/casos_reales/03_Aucca/03_intranet_graficos.png" alt="Monitoreo, evaluación y aprendizaje" class="servicios-grid-card-img">
-          <h3>Monitoreo, evaluación y aprendizaje (MEL)</h3>
-          <p>Plataforma colaborativa de monitoreo, evaluación y aprendizaje para acompañar el avance de tu proyecto.</p>
-        </a>
-          <a href="/servicios/soluciones-digitales.html" class="servicios-grid-card">
-          <img loading="lazy" src="/images/apps/plataformas_varias/apps_overview.png" alt="Desarrollo de soluciones digitales" class="servicios-grid-card-img">
-          <h3>Desarrollo de soluciones digitales</h3>
-          <p>Desarrollo de soluciones digitales a medida para destrabar procesos humanos.</p>
-        </a>
-        </div>
-        <p class="lineas-mas"><a href="/servicios.html">Ver todos los servicios →</a></p>
-      </div>
-    </section>
-
     <!-- DIMENSIÓN 1 — EDUCACIÓN / VISIÓN -->
-    <div class="dim-hero-block" style="--dim-accent:#3CA0C9;">
-      <img class="dim-hero-img" src="/images/talleres/taller_aucca_grupo.webp" alt="Taller grupal Aucca">
-      <div class="vfondo vfondo-der" style="--n:1" aria-hidden="true"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/fondos/comunidad-participantes.jpg" data-src="/videos/fondos/comunidad-participantes.mp4"></video></div>
-      <div class="dim-hero-overlay" style="background: linear-gradient(to right, rgba(8,18,42,0.85) 0%, rgba(8,18,42,0.6) 46%, rgba(8,18,42,0) 90%);"></div>
+    <div class="dim-hero-block" id="lineas" style="--dim-accent:#3CA0C9;background:radial-gradient(120% 120% at 20% 40%,#16406a 0%,#0c2038 55%,#081627 100%);">
+      <div class="vfondo vfondo-der" style="--n:2" aria-hidden="true"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/fondos/cultivar-sembrando.jpg" data-src="/videos/fondos/cultivar-sembrando.mp4"></video></div>
+      <div class="dim-hero-overlay" style="background: linear-gradient(to right, rgba(8,18,42,0.5) 0%, rgba(8,18,42,0) 60%);"></div>
       <div class="dim-hero-content">
-        <h2 class="dim-titulo">ACLARA LA VISIÓN,<br>CONFÍA EN ELLA Y LÓGRALO</h2>
-        <ul class="dim-icon-list">
-          <li>
-            <img src="/images/icons/butterfly.svg" class="dim-icon" alt="">
-            <span>Talleres y educación ambiental</span>
-          </li>
-          <li>
-            <img src="/images/icons/compass.svg" class="dim-icon" alt="">
-            <span>Acompañamiento y asesorías</span>
-          </li>
-          <li>
-            <img src="/images/icons/target.svg" class="dim-icon" alt="">
-            <span>Facilitación Teoría de Cambio</span>
-          </li>
+        <h2 class="dim-titulo">ACLARA TU VISIÓN</h2>
+        <ul class="dim-lineas">
+          <li><a href="/servicios/conversacion-orientacion.html"><b>Asesoría gratuita online <em>Gratis</em></b><span>Respondemos tus dudas y buscamos la mejor forma de que logres aquello que estás buscando para vivir mejor en tu espacio.</span></a></li>
+          <li><a href="/servicios/visita-diagnostica.html"><b>Visita diagnóstica</b><span>Visitamos tu espacio, leemos sus patrones naturales e identificamos oportunidades que conectan el lugar con los propósitos del grupo.</span></a></li>
+          <li><a href="/servicios/educacion-ambiental.html"><b>Educación ambiental</b><span>Oportunidades de aprendizaje para adultos e infancias.</span></a></li>
+          <li><a href="/servicios/facilitacion-organizacional.html"><b>Facilitación organizacional</b><span>Acompañamos a grupos humanos en sus procesos inspirados en buen vivir.</span></a></li>
         </ul>
-        <div class="dim-links-row">
-          <a href="/servicios/educacion-ambiental.html" class="dim-link">Educación ambiental →</a>
-          <a href="/servicios/facilitacion-organizacional.html" class="dim-link">Facilitación →</a>
-        </div>
+        <div class="dim-links-row"><a href="/servicios.html" class="dim-link">Ver todos los servicios →</a></div>
         <a href="#contacto-wa" class="dim-btn">Te acompañamos →</a>
       </div>
     </div>
 
     <!-- DIMENSIÓN 2 — DISEÑO REGENERATIVO (texto a la derecha) -->
     <div class="dim-hero-block dim-align-right dim-3d" style="--dim-accent:#7FC93C;">
+      <h2 class="dim-titulo dim3d-tit">HAZ UN PLAN MAESTRO</h2>
+      <div class="dim3d-cuerpo">
       <div class="dim3d-izq">
         <div class="dim3d-visor" aria-label="Modelo 3D del proyecto completo: huerta comunitaria CECOSF Villa Olímpica">
           <img class="dim3d-img" src="/images/cecosf/plan-maestro-3d.webp" alt="Modelo 3D del proyecto completo: cuatro camas, jardín medicinal y compostera, con el recorrido del sol" width="1000" height="900">
           <iframe title="Modelo 3D del proyecto completo: huerta comunitaria CECOSF Villa Olímpica" data-visor="/huertacomunitaria/comun/visor/visor.html?escena=/huertacomunitaria/cecosfvillaolimpica/3d/proyecto__completo.json&modo=ilustrativo&vista=frente&zoom=0.85&theta=-2.36&phi=0.95&fondo=0c2038" tabindex="-1"></iframe>
-          <button type="button" class="dim3d-activar" aria-label="Activar el modelo 3D para girarlo con el mouse o el dedo">
-            <span>Toca para girar el modelo</span>
-          </button>
           <a class="dim3d-pie" href="/huertacomunitaria/cecosfvillaolimpica/index.html">Huerta comunitaria CECOSF Villa Olímpica · modelo 3D del proyecto completo →</a>
         </div>
         <figure class="dim3d-dron">
@@ -1326,7 +1254,6 @@
         </figure>
       </div>
       <div class="dim-hero-content">
-        <h2 class="dim-titulo">MEJORA BIENESTAR CON<br>UN BUEN PLAN MAESTRO</h2>
         <p class="dim-sub">Diseño regenerativo para:</p>
         <ul class="dim-icon-list two-col">
           <li><img src="/images/icons/sprout.svg" class="dim-icon" alt=""><span>Cultivar alimentos agroecológicos</span></li>
@@ -1339,12 +1266,13 @@
           <li><img src="/images/icons/sun.svg" class="dim-icon" alt=""><span>Energía solar</span></li>
           <li><img src="/images/icons/leaf.svg" class="dim-icon" alt=""><span>Sombrear y refrescar</span></li>
         </ul>
-        <div class="dim-links-row">
-          <a href="/servicios/diseno-regenerativo.html" class="dim-link">Diseño Regenerativo →</a>
-          <a href="/servicios/huerto-urbano.html" class="dim-link">Huerta agroecológica →</a>
-        </div>
+        <ul class="dim-lineas">
+          <li><a href="/servicios/huerto-urbano.html"><b>Huerta agroecológica urbana</b><span>Cultiva tu alimento sin tóxicos, nutriendo el suelo vivo del cual todo depende. Agroecología para todos los espacios.</span></a></li>
+          <li><a href="/servicios/diseno-regenerativo.html"><b>Diseño regenerativo</b><span>Estudia los patrones de la naturaleza en tu espacio, mapea, define zonas, identifica el potencial del lugar, elabora un plan de acción.</span></a></li>
+        </ul>
         <a href="#contacto-wa" class="dim-btn">Hazlo con nosotros →</a>
       </div>
+      </div><!-- /dim3d-cuerpo -->
     </div>
 
     <!-- DIMENSIÓN 3 — HERRAMIENTAS -->
@@ -1352,28 +1280,36 @@
       <img class="dim-hero-img" src="/images/casos_reales/03_Aucca/01_intranet_inicio.webp" alt="Plataforma digital Aucca">
       <div class="dim-hero-overlay" style="background: linear-gradient(to right, rgba(18,6,22,0.85) 0%, rgba(18,6,22,0.6) 46%, rgba(18,6,22,0) 90%);"></div>
       <div class="dim-hero-content">
-        <h2 class="dim-titulo">CREA HERRAMIENTAS PARA<br>DESTRABAR POTENCIAL</h2>
-        <p class="dim-sub">Datos organizados y confiables para hacer el trabajo:</p>
-        <ul class="dim-icon-list">
-          <li>
-            <img src="/images/icons/bar-chart-2.svg" class="dim-icon" alt="">
-            <span>Sistemas de Monitoreo, Evaluación y Aprendizaje (MEL)</span>
-          </li>
-          <li>
-            <img src="/images/icons/laptop.svg" class="dim-icon" alt="">
-            <span>Plataformas digitales personalizadas</span>
-          </li>
+        <h2 class="dim-titulo">MIDE TU IMPACTO</h2>
+        <ul class="dim-lineas">
+          <li><a href="/servicios/monitoreo.html"><b>Monitoreo, evaluación y aprendizaje (MEL)</b><span>Plataforma colaborativa para acompañar el avance de tu proyecto.</span></a></li>
+          <li><a href="/servicios/soluciones-digitales.html"><b>Desarrollo de soluciones digitales</b><span>Soluciones digitales a medida para destrabar procesos humanos.</span></a></li>
         </ul>
-        <div class="dim-links-row">
-          <a href="/servicios/monitoreo.html" class="dim-link">Monitoreo y MEL →</a>
-          <a href="/servicios/soluciones-digitales.html" class="dim-link">Soluciones Digitales →</a>
-        </div>
         <a href="#contacto-wa" class="dim-btn">Desarrollémoslo paso a paso →</a>
       </div>
     </div>
 
 
   </div><!-- /dimensiones -->
+
+  <!-- ============================================================
+         IMPACTO · resumen (el detalle vive en impacto.html)
+    ============================================================ -->
+    <section class="casos-section impacto-home" id="casos" aria-label="Impacto de LivLin">
+      <div class="container">
+        <div class="casos-header fade-in">
+          <h2>Impacto LivLin desde Nov 2025</h2>
+          <div class="casos-metrics" id="casosMetrics" aria-label="Resultados del primer año"></div>
+          <div class="mapa-inicio" id="mapaInicio">
+            <p class="mapa-inicio-sub" id="mapaInicioSub"></p>
+            <ul class="mapa-inicio-leyenda mapa-inicio-leyenda--arriba" id="mapaInicioLeyendaArriba"></ul>
+            <div class="mapa-inicio-marco"><div id="mapaInicioMapa" role="img" aria-label="Mapa de los proyectos de LivLin por cuenca y subcuenca"></div></div>
+            <ul class="mapa-inicio-leyenda" id="mapaInicioLeyenda"></ul>
+          </div>
+          <a class="impacto-cta" href="/impacto.html">Ver el Reporte de Impacto →</a>
+        </div>
+      </div>
+    </section>
 
   <!-- ============================================================
        DESCARGA - RECURSO GRATUITO
@@ -1542,9 +1478,11 @@
 
   <script src="/js/script.js?v=7"></script>
   <script src="/js/impacto-datos.js?v=10"></script>
-  <script src="/js/espacios-impacto.js?v=4"></script>
+  <script src="/js/impacto-geo.js?v=1"></script>
+  <script src="/js/espacios-impacto.js?v=9"></script>
+  <script src="/js/mapa-inicio.js?v=5"></script>
   <script src="/js/cecosf-showcase.js?v=1"></script>
-  <script src="/js/flyer-popup.js?v=2"></script>
+  <script src="/js/flyer-popup.js?v=3"></script>
 
   <script>
     document.addEventListener('DOMContentLoaded', () => {
@@ -1557,7 +1495,7 @@
     });
   </script>
   <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
-  <script src="/js/video-fondos.js?v=5"></script>
+  <script src="/js/video-fondos.js?v=6"></script>
   <script src="/js/analitica.js" defer></script>
 </body>
 </html>

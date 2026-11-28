@@ -2,10 +2,14 @@
    «Explora nuestro trabajo» · franja de métricas y ejemplos por tipo de espacio
    ============================================================ */
 .casos-lead { max-width: 760px; margin: 12px auto 0; text-align: center; color: var(--text-soft); font-size: 1.02rem; }
-.casos-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin: 32px auto 12px; max-width: 980px; }
-.casos-metric { background: var(--card, #fff); border: 1px solid var(--border, #E5E2D5); border-radius: 16px; padding: 16px 14px; text-align: center; }
-.casos-metric b { display: block; font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 900; color: var(--teal, #239BA7); line-height: 1.1; }
-.casos-metric span { display: block; margin-top: 4px; font-size: .8rem; font-weight: 600; color: var(--muted, #506477); }
+.impacto-home .casos-header { max-width: 980px; }
+.casos-metrics { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin: 32px auto 12px; max-width: 980px; }
+.casos-metric:nth-child(-n+3) { grid-column: span 2; }
+.casos-metric:nth-child(n+4) { grid-column: span 3; }
+.casos-metrics[data-n="4"] .casos-metric { grid-column: span 3; }
+.casos-metric { box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; background: var(--card, #fff); border: 1px solid var(--border, #E5E2D5); border-radius: 16px; padding: 16px 14px; text-align: center; }
+.casos-metric b { display: block; font-size: clamp(1.7rem, 3.4vw, 2.3rem); font-weight: 900; color: var(--teal, #239BA7); line-height: 1.1; }
+.casos-metric span { display: block; margin-top: 6px; font-size: .86rem; font-weight: 600; color: var(--muted, #506477); }
 .casos-reporte-link { display: block; width: max-content; margin: 8px auto 0; font-weight: 700; color: var(--teal-dark, #1A7783); }
 .casos-reporte-link:hover { text-decoration: underline; }
 
@@ -24,9 +28,15 @@
 .espacio-ej-tag { align-self: flex-start; background: #E7F6EE; color: #1B6B45; font-size: .78rem; font-weight: 700; padding: 4px 12px; border-radius: 99px; }
 .espacio-ej-com { font-size: .78rem; color: var(--muted, #506477); }
 
-@media (max-width: 600px) {
+@media (min-width: 601px) and (max-width: 820px) {
   .casos-metrics { grid-template-columns: repeat(2, 1fr); }
+  .casos-metrics[data-n] .casos-metric:nth-child(n) { grid-column: span 1; }
   .casos-metric:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+@media (max-width: 600px) {
+  .casos-metrics { grid-template-columns: 1fr; }
+  .casos-metrics[data-n] .casos-metric:nth-child(n) { grid-column: 1 / -1; }
   .espacio-ej-img { height: 170px; }
 }
 
@@ -37,3 +47,17 @@
 .impacto-thumbs img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s; }
 .impacto-thumbs a:hover img { transform: scale(1.05); }
 .impacto-thumbs span { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 18px 16px; color: #fff; font-weight: 700; background: linear-gradient(transparent, rgba(17, 46, 77, .85)); }
+
+/* Vista previa del mapa por cuencas y subcuencas (Inicio) */
+.mapa-inicio { max-width: 980px; margin: 28px auto 8px; text-align: left; }
+.mapa-inicio-marco { position: relative; border-radius: 20px; overflow: hidden; border: 1px solid var(--border, #E5E2D5); box-shadow: 0 4px 20px rgba(17, 46, 77, .08); background: #eef2ee; }
+#mapaInicioMapa { height: 440px; width: 100%; }
+.mapa-inicio-leyenda { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 18px; padding: 0; margin: 14px 0 0; font-size: .8rem; color: var(--muted, #506477); }
+.mapa-inicio-leyenda li { display: inline-flex; align-items: center; gap: 7px; }
+.mapa-inicio-leyenda i { width: 14px; height: 14px; border-radius: 4px; display: inline-block; flex: none; }
+.mapa-inicio-leyenda i.sub { background: none; border-top: 2px dashed #112E4D; height: 0; width: 18px; border-radius: 0; }
+.mapa-inicio-leyenda i.d { border-radius: 50%; border: 3px solid #E1AA36; background: #fff; box-sizing: border-box; }
+.mapa-inicio-leyenda i.d.on { background: #112E4D; border-color: #fff; box-shadow: 0 0 0 1px #112E4D; }
+.mapa-inicio-sub { text-align: center; font-weight: 700; font-size: 1.05rem; color: var(--text, #112E4D); margin: 0 0 8px; }
+.mapa-inicio-leyenda--arriba { margin: 0 0 14px; font-size: .86rem; }
+@media (max-width: 600px) { #mapaInicioMapa { height: 340px; } }

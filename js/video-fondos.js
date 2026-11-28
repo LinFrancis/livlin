@@ -47,7 +47,10 @@
     var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { cargar(); io.disconnect(); } }, { rootMargin: '300px 0px' });
     io.observe(cont);
   } else cargar();
-  function salir() { cont.classList.remove('activo'); btn.setAttribute('aria-pressed', 'false'); }
-  btn.addEventListener('click', function () { if (cont.classList.contains('activo')) salir(); else { cargar(); cont.classList.add('activo'); btn.setAttribute('aria-pressed', 'true'); } });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') salir(); });
+  // Sin botón «tocar para girar»: el modelo gira solo y no captura el mouse ni el dedo (no estorba al desplazarse por la página).
+  if (btn) {
+    var salir = function () { cont.classList.remove('activo'); btn.setAttribute('aria-pressed', 'false'); };
+    btn.addEventListener('click', function () { if (cont.classList.contains('activo')) salir(); else { cargar(); cont.classList.add('activo'); btn.setAttribute('aria-pressed', 'true'); } });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') salir(); });
+  }
 })();

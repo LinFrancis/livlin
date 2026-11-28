@@ -61,3 +61,17 @@
   .dron-fila { display: flex; overflow-x: auto; gap: 14px; padding: 4px 16px 10px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; margin: 0 -16px; }
   .dron-clip { flex: 0 0 68%; scroll-snap-align: center; }
 }
+
+/* Título de la franja del plan maestro: va antes del modelo 3D para dar contexto a las imágenes */
+.dim-3d { flex-direction: column; }
+.dim-3d .dim3d-tit { position: relative; z-index: 2; margin: 0; text-align: center; color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,.55); padding: clamp(32px, 4vw, 52px) 24px 0; font-size: clamp(1.3rem, 2.6vw, 2rem); }
+.dim3d-cuerpo { position: relative; display: flex; align-items: stretch; flex: 1 1 auto; min-height: 520px; }
+@media (max-width: 820px) { .dim3d-cuerpo { flex-direction: column; min-height: 0; } .dim3d-tit { padding: 32px 20px 30px; } }
+
+/* Escritorio: el modelo 3D mantiene siempre su proporción y cabe en la pantalla (no se estira con la altura de la franja) */
+@media (min-width: 821px) {
+  .dim3d-izq { position: relative; flex: 0 0 64%; width: 64%; height: auto; box-sizing: border-box; align-items: center; justify-content: center; padding: 24px 12px 28px 20px; }
+  .dim3d-visor { flex: 1 1 0; height: auto; aspect-ratio: 10 / 9; width: 100%; max-width: min(711px, calc((100vh - 170px) * 10 / 9)); max-height: 640px; }
+  .dim3d-dron { flex: 0 0 auto; width: 25%; height: auto; max-height: calc(100vh - 220px); aspect-ratio: 9 / 16; align-self: center; }
+  .dim-3d .dim-hero-content { flex: 1 1 0; width: auto; }
+}

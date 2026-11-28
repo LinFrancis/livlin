@@ -18,11 +18,12 @@
   var m = document.getElementById('casosMetrics');
   if (m) {
     var items = [
-      [R.espacios, 'proyectos acompañados'],
-      [nf(R.personas_espacios), 'personas impactadas · diagnóstico y diseño (ajustado por doble conteo)'],
-      [nf(R.personas_impl), 'personas impactadas · implementación (ajustado por doble conteo)'],
-      [nf1(R.cultivo.nuevo_m2) + ' m²', 'de cultivo agroecológico urbano implementado']
+      [nf(R.espacios), 'Proyectos'],
+      [nf(R.personas_espacios), 'Personas impactadas: Etapas Diagnóstico y Diseño'],
+      [nf(R.personas_impl), 'Personas impactadas: Etapa Implementación'],
+      [nf1(R.cultivo.nuevo_m2) + ' m²', 'Cultivo agroecológico urbano implementado']
     ];
+    m.setAttribute('data-n', items.length);
     m.innerHTML = items.map(function (i) {
       return '<div class="casos-metric"><b>' + esc(i[0]) + '</b><span>' + esc(i[1]) + '</span></div>';
     }).join('');
