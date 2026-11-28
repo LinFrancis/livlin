@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="/css/casos.css?v=1">
   <link rel="stylesheet" href="/css/gestor-trabajos.css?v=1">
   <link rel="stylesheet" href="/css/espacios-ejemplos.css?v=3">
+  <link rel="stylesheet" href="/css/video-fondos.css?v=5">
   <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
   <style>
 /* WhatsApp flotante */
@@ -100,6 +101,17 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 .ri .card h3{font-size:1.05rem;margin:10px 0 6px}
 .ri .card p{font-size:.9rem;color:var(--muted)}
 .ri .card .k{margin-top:12px;font-size:.85rem;font-weight:600;color:var(--text);border-top:1px solid var(--border);padding-top:10px}
+.dronb{margin-top:34px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:30px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:28px;box-shadow:0 4px 20px rgba(17,46,77,.05)}
+.dronb>*{min-width:0}
+.dronb h3{font-size:1.3rem;margin:0 0 8px}
+.dronb p{font-size:.92rem;color:var(--muted)}
+.dronb .dk{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 14px;margin-top:20px}
+.dronb .dk b{display:block;font-size:2.2rem;font-weight:900;color:var(--teal);line-height:1}
+.dronb .dk span{display:block;margin-top:4px;font-size:.78rem;font-weight:600;color:var(--muted);line-height:1.25}
+.dronb-fig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.dronb-fig figure{margin:0}
+.dronb-fig figcaption{font-size:.74rem;font-weight:600;color:var(--muted);margin-top:8px;text-align:center;line-height:1.25}
+@media(max-width:860px){.dronb{grid-template-columns:1fr;padding:22px}}
 .ri /* before/after */
 .ba{margin-top:46px}
 .ri .ba h3{font-size:1.4rem}
@@ -644,6 +656,18 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
       <p class="ri-lead">Hver af LivLins arbejdslinjer gav resultater i det første år.</p>
     </div>
     <div class="svc reveal" id="svc"></div>
+    <div class="dronb reveal" id="dron-bloque">
+      <div>
+        <h3>Dronetjenester</h3>
+        <p>Dronefotografi af terrænet og i nogle tilfælde videooptagelser i høj kvalitet til formidling og undervisning.</p>
+        <div class="dk" id="dron-k"></div>
+      </div>
+      <div class="dronb-fig">
+        <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/aucca-agosto-2026.jpg" data-src="/videos/drone/aucca-agosto-2026.mp4"></video></div><figcaption>Aucca · Talagante</figcaption></figure>
+        <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/observatorio-al-sur-bajadon.jpg" data-src="/videos/drone/observatorio-al-sur-bajadon.mp4"></video></div><figcaption>Huerto Observatorio al Sur · La Pintana</figcaption></figure>
+        <figure><div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/san-sebastian-dji0007.jpg" data-src="/videos/drone/san-sebastian-dji0007.mp4"></video></div><figcaption>San Sebastián</figcaption></figure>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -870,7 +894,8 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=7"></script>
-  <script src="/js/impacto-datos.js?v=9"></script>
+  <script src="/js/impacto-datos.js?v=10"></script>
+  <script src="/js/video-fondos.js?v=5"></script>
   <script src="/js/casos.js"></script>
   <script src="/js/gestor-trabajos.js?v=3"></script>
   <script src="/js/impacto-geo.js?v=1"></script>
@@ -924,6 +949,11 @@ $('grid-n').innerHTML=NUM.map(([v,d,t,i])=>`<div class="n"><b data-n="${v}" data
 
 // ---- Líneas de acción
 $('svc').innerHTML=R.lineas.map(l=>`<div class="card"><div class="big">${l.realizados}</div><h3>${t(l.nombre)}</h3><p>${t(l.desc)}</p><div class="k">${t(l.clave)}</div></div>`).join('');
+
+// ---- Servicios de drone
+(function(){const d=R.dron;if(!d||!d.total){const b=$('dron-bloque');if(b)b.style.display='none';return}
+const it=[[d.total,'servicios entregados'],[d.audiovisual,'con registro audiovisual'],[d.fotografia,'solo fotografía de terreno'],[d.organizaciones,'a organizaciones']];
+$('dron-k').innerHTML=it.map(([v,l])=>`<div><b>${v}</b><span>${t(l)}</span></div>`).join('')})();
 
 // ---- Tierra
 const C=R.cultivo,S=R.sistemas;

@@ -115,6 +115,13 @@ window.REPORTE = {
    "asistentes": 15
   }
  },
+ "dron": {
+  "total": 5,
+  "audiovisual": 3,
+  "fotografia": 2,
+  "organizaciones": 3,
+  "hogares": 2
+ },
  "lineas": [
   {
    "key": "orientacion",
@@ -639,11 +646,11 @@ window.REPORTE = {
    ],
    "impl": [
     {
-     "accion": "Plantación de árboles frutales urbanos",
+     "accion": "Camas de cultivo autorregantes",
      "n": 3
     },
     {
-     "accion": "Camas de cultivo autorregantes",
+     "accion": "Plantación de árboles frutales urbanos",
      "n": 3
     },
     {
@@ -671,11 +678,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "germinar semillas para su cultivo",
-     "n": 1
-    },
-    {
-     "accion": "Riego por goteo casero",
+     "accion": "Macetas de cultivo en geotextil",
      "n": 1
     },
     {
@@ -683,7 +686,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Macetas de cultivo en geotextil",
+     "accion": "Riego por goteo casero",
+     "n": 1
+    },
+    {
+     "accion": "germinar semillas para su cultivo",
      "n": 1
     }
    ],
@@ -1649,11 +1656,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Jardines verticales comestibles",
+     "accion": "Balcones verdes",
      "n": 1
     },
     {
-     "accion": "Balcones verdes",
+     "accion": "Jardines verticales comestibles",
      "n": 1
     }
    ],
@@ -1994,6 +2001,10 @@ window.REPORTE = {
      "n": 1
     },
     {
+     "accion": "Usar ampolletas LED",
+     "n": 1
+    },
+    {
      "accion": "Reciclaje",
      "n": 1
     },
@@ -2002,15 +2013,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Usar ampolletas LED",
+     "accion": "Paneles solares domésticos",
      "n": 1
     },
     {
      "accion": "Aerogenerador eólico doméstico",
-     "n": 1
-    },
-    {
-     "accion": "Paneles solares domésticos",
      "n": 1
     },
     {
@@ -2339,11 +2346,11 @@ window.REPORTE = {
      "n": 4
     },
     {
-     "accion": "Arte con materiales reciclados",
+     "accion": "Intercambio de plantas",
      "n": 3
     },
     {
-     "accion": "Intercambio de plantas",
+     "accion": "Arte con materiales reciclados",
      "n": 3
     }
    ],
@@ -2357,7 +2364,7 @@ window.REPORTE = {
      "n": 9
     },
     {
-     "accion": "Redes de semillas",
+     "accion": "Talleres de agroecología urbana",
      "n": 8
     }
    ],
@@ -2371,7 +2378,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Capacitación comunitaria en manejo de huerta, compostera y plantas medicinales",
+     "accion": "Material educativo e infografías",
      "n": 1
     },
     {
@@ -2379,7 +2386,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Material educativo e infografías",
+     "accion": "Capacitación comunitaria en manejo de huerta, compostera y plantas medicinales",
      "n": 1
     },
     {
@@ -2766,7 +2773,7 @@ window.REPORTE = {
      "n": 9
     },
     {
-     "accion": "Cultivo de plantas medicinales",
+     "accion": "Meditación en huertos",
      "n": 8
     }
    ],
@@ -3009,11 +3016,11 @@ window.REPORTE = {
    ],
    "impl": [
     {
-     "accion": "Compras colectivas de alimentos",
+     "accion": "Producción de alimentos locales",
      "n": 1
     },
     {
-     "accion": "Producción de alimentos locales",
+     "accion": "Compras colectivas de alimentos",
      "n": 1
     }
    ],
@@ -3269,11 +3276,11 @@ window.REPORTE = {
      "n": 10
     },
     {
-     "accion": "Organizar actividades de barrio",
+     "accion": "Defensa de áreas verdes",
      "n": 6
     },
     {
-     "accion": "Defensa de áreas verdes",
+     "accion": "Organizar actividades de barrio",
      "n": 6
     }
    ],
