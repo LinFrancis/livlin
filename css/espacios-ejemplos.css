@@ -61,3 +61,6 @@
 .mapa-inicio-sub { text-align: center; font-weight: 700; font-size: 1.05rem; color: var(--text, #112E4D); margin: 0 0 8px; }
 .mapa-inicio-leyenda--arriba { margin: 0 0 14px; font-size: .86rem; }
 @media (max-width: 600px) { #mapaInicioMapa { height: 340px; } }
+
+/* Lo que ya hemos realizado: una sola tarjeta, centrada */
+.impacto-thumbs.lo-realizado { grid-template-columns: minmax(0, 620px); justify-content: center; margin-top: 28px; }
