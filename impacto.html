@@ -113,8 +113,8 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 .ri .reto2--3 .reto2-foto,.ri .reto2--4 .reto2-foto{height:auto;width:47%;min-height:380px}
 .ri .reto2-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .ri .reto2:hover .reto2-foto img{transform:scale(1.04)}
-.ri .reto2--4 .reto2-foto img{object-fit:contain;transform:none!important}
-.ri .reto2--4 .reto2-foto::before{content:"";position:absolute;inset:-30px;background:var(--bg) center/cover;filter:blur(22px) brightness(.55)}
+.ri .reto2--4 .reto2-foto img{object-fit:cover}
+
 .ri .reto2-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,22,18,.82) 0%,rgba(8,22,18,.12) 52%,rgba(8,22,18,.0) 70%);pointer-events:none}
 .ri .reto2-tag{position:absolute;top:14px;left:14px;z-index:2;background:rgba(255,255,255,.92);color:var(--text);font-size:.66rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:99px}
 .ri .reto2-foto h3{position:absolute;left:20px;right:20px;bottom:16px;z-index:2;margin:0;color:#fff;font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.2;text-shadow:0 2px 14px rgba(0,0,0,.5)}
@@ -972,7 +972,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=7"></script>
-  <script src="/js/impacto-datos.js?v=47"></script>
+  <script src="/js/impacto-datos.js?v=48"></script>
   <script src="/js/video-fondos.js?v=5"></script>
   <script src="/js/casos.js"></script>
   <script src="/js/gestor-trabajos.js?v=3"></script>
@@ -1150,7 +1150,7 @@ $('tabla-cuencas').innerHTML=`<thead><tr><th>${t('Cuenca')}</th><th>${t('Subcuen
 (function(){
   const P0=(R.petalos&&R.petalos[0])||{espacios_impl:0};
   const FUENTE=(x,u)=>`<a href="${u}" target="_blank" rel="noopener">${t(x)}</a>`;
-  const RETO_IMG=["images/casos_reales/publico/hogar_parron.webp", "images/cecosf/jardin-hoy.webp", "images/cecosf/compostera-hoy.webp", "images/cecosf/taller-hoja.webp", "images/hero/5_bancal_tomates_grandes.webp"];
+  const RETO_IMG=["images/desafios/clima.webp", "images/desafios/biodiversidad.webp", "images/desafios/contaminacion.webp", "images/desafios/lazos.webp", "images/desafios/nutricion.webp"];
   $('retos').innerHTML=[
    [t('Cambio climático'),
     t('Las actividades humanas han calentado el planeta 1,1 °C respecto de 1850-1900. Con las políticas vigentes, el calentamiento superaría 1,5 °C este siglo.'),
