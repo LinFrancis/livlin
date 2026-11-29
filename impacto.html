@@ -154,7 +154,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 @media(max-width:1000px){.ri .ev-4{grid-template-columns:1fr 1fr}}
 @media(max-width:900px){.ri .ev-3:not(.ev-4){grid-template-columns:1fr 1fr}.ri .ev-3:not(.ev-4) .evc:last-child{grid-column:1/-1}.ri .ev-par{grid-template-columns:1fr}}
 @media(max-width:640px){.ri .ev-3,.ri .ev-4{grid-template-columns:1fr}.ri .evc-foto{height:230px}.ri .evc-foto--contain{height:260px}}
-.ri .ptot{margin-top:34px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:30px 28px 26px}
+.ri .ptot{margin-top:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:30px 28px 26px}
 .ri .ptot-cab{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
 .ri .ptot-cab b{font-size:clamp(3.4rem,8vw,5.6rem);font-weight:900;line-height:1;color:var(--green-light)}
 .ri .ptot-cab span{font-size:clamp(1.1rem,2.2vw,1.55rem);font-weight:800;color:#fff}
@@ -675,8 +675,8 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   <div class="wrap">
     <div class="ri-eyebrow">Resultados</div>
     <h2>Resultados del primer año</h2>
+    <div class="grid-n grid-n--uno grid-n--main" id="grid-main"></div>
     <div class="ptot reveal" id="ptot"></div>
-    <div class="grid-n grid-n--3 grid-n--main" id="grid-main"></div>
 
     <h3 class="grp-t">A quién llegamos</h3>
     <div class="grid-n grid-n--dos" id="grid-a"></div>
@@ -972,7 +972,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=7"></script>
-  <script src="/js/impacto-datos.js?v=46"></script>
+  <script src="/js/impacto-datos.js?v=47"></script>
   <script src="/js/video-fondos.js?v=5"></script>
   <script src="/js/casos.js"></script>
   <script src="/js/gestor-trabajos.js?v=3"></script>
@@ -1030,9 +1030,7 @@ const comunasN=new Set(R.lista_espacios.map(e=>e.comuna)).size;
   <p class="ptot-nota">${tf('Cada figura representa unas {0} personas. Cada persona se cuenta una sola vez, en la etapa más avanzada que alcanzó.',nf(porFig,1))}</p>`;
 })();
 $('grid-main').innerHTML=[
- [R.espacios,0,t('Proyectos acompañados'),t('Hogares y organizaciones acompañados')],
- [R.personas_espacios,0,t('Personas beneficiarias · espacios acompañados'),tf('{0} en espacios con diagnóstico y diseño y {1} en espacios con un solo servicio (drone o facilitación) · ajustado por doble conteo (−{2} %)',R.personas_diag,R.personas_servicio,R.doble_conteo.pct),1],
- [R.personas_impl,0,t('Personas beneficiarias · implementación'),tf('Quienes ya viven espacios implementados ({0}% mujeres) · ajustado por doble conteo',R.pct_mujeres_impl),2]
+ [R.espacios,0,t('Proyectos acompañados'),t('Hogares y organizaciones acompañados')]
 ].map(cuadro).join('');
 $('grid-acc').innerHTML=[[R.acciones,0,t('Acciones regenerativas implementadas'),t('Camas de cultivo, compostaje, captación de agua, árboles, rutas y más.')]].map(cuadro).join('');
 $('grid-a').innerHTML=[
