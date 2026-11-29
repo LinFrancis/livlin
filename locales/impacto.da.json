@@ -540,5 +540,17 @@
  "Personas beneficiarias · espacios acompañados": "Modtagere · fulgte rum",
  "{0} en espacios con diagnóstico y diseño y {1} en espacios con un solo servicio (drone o facilitación) · ajustado por doble conteo (−{2} %)": "{0} i rum med diagnose og design og {1} i rum med kun én tjeneste (drone eller facilitering) · justeret for dobbelttælling (−{2} %)",
  "25 personas: quienes recibieron el diseño y las orientaciones. El resto de la escuela se sumará cuando exista implementación.": "25 personer: dem, der modtog designet og vejledningen. Resten af skolen tælles med, når der er implementering.",
- "Cifras de la plataforma de Indagación Regenerativa. «Personas beneficiarias» son quienes habitan cada espacio (todos los acompañados, incluidos los que recibieron un solo servicio; en implementación, solo donde ya se construyó algo). En las escuelas solo se cuentan quienes recibieron el diseño y las orientaciones, no toda la comunidad escolar, que se sumará cuando exista implementación, con un ajuste de {0} % por doble conteo ({1} registradas → {2}). Asesorías y talleres se cuentan aparte.": "Tal fra platformen for Regenerativ Undersøgelse. “Modtagere” er dem, der bor i hvert rum (alle rum, vi har fulgt, også dem, der kun fik én tjeneste; i implementering kun hvor noget allerede er bygget) I skoler tæller vi kun dem, der modtog designet og vejledningen, ikke hele skolesamfundet, som tælles med, når der er implementering., justeret med {0} % for dobbelttælling ({1} registrerede → {2}). Rådgivning og værksteder tælles separat."
+ "Cifras de la plataforma de Indagación Regenerativa. «Personas beneficiarias» son quienes habitan cada espacio (todos los acompañados, incluidos los que recibieron un solo servicio; en implementación, solo donde ya se construyó algo). En las escuelas solo se cuentan quienes recibieron el diseño y las orientaciones, no toda la comunidad escolar, que se sumará cuando exista implementación, con un ajuste de {0} % por doble conteo ({1} registradas → {2}). Asesorías y talleres se cuentan aparte.": "Tal fra platformen for Regenerativ Undersøgelse. “Modtagere” er dem, der bor i hvert rum (alle rum, vi har fulgt, også dem, der kun fik én tjeneste; i implementering kun hvor noget allerede er bygget) I skoler tæller vi kun dem, der modtog designet og vejledningen, ikke hele skolesamfundet, som tælles med, når der er implementering., justeret med {0} % for dobbelttælling ({1} registrerede → {2}). Rådgivning og værksteder tælles separat.",
+ "Personas beneficiarias en total": "Modtagere i alt",
+ "Implementación": "Implementering",
+ "Diagnóstico y diseño": "Diagnose og design",
+ "Un solo servicio": "Kun én tjeneste",
+ "Orientaciones y talleres": "Vejledning og værksteder",
+ "Ya viven algo construido": "Lever allerede med noget bygget",
+ "Aún sin implementar": "Endnu ikke gennemført",
+ "Drone o facilitación": "Drone eller facilitering",
+ "Asesorías gratuitas y talleres": "Gratis rådgivning og værksteder",
+ "Suma de espacios acompañados, asesorías y talleres · ajustada por doble conteo ({0} registradas → {1})": "Summen af fulgte rum, rådgivning og værksteder · justeret for dobbelttælling ({0} registrerede → {1})",
+ "Cada figura representa unas {0} personas": "Hver figur svarer til ca. {0} personer",
+ "Cada figura representa unas {0} personas. Cada persona se cuenta una sola vez, en la etapa más avanzada que alcanzó.": "Hver figur svarer til ca. {0} personer. Hver person tælles kun én gang, på det længste trin vedkommende nåede."
 }

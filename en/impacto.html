@@ -154,6 +154,24 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 @media(max-width:1000px){.ri .ev-4{grid-template-columns:1fr 1fr}}
 @media(max-width:900px){.ri .ev-3:not(.ev-4){grid-template-columns:1fr 1fr}.ri .ev-3:not(.ev-4) .evc:last-child{grid-column:1/-1}.ri .ev-par{grid-template-columns:1fr}}
 @media(max-width:640px){.ri .ev-3,.ri .ev-4{grid-template-columns:1fr}.ri .evc-foto{height:230px}.ri .evc-foto--contain{height:260px}}
+.ri .ptot{margin-top:34px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:30px 28px 26px}
+.ri .ptot-cab{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+.ri .ptot-cab b{font-size:clamp(3.4rem,8vw,5.6rem);font-weight:900;line-height:1;color:var(--green-light)}
+.ri .ptot-cab span{font-size:clamp(1.1rem,2.2vw,1.55rem);font-weight:800;color:#fff}
+.ri .ptot-sub{margin:8px 0 22px;color:#B9CADB;font-size:.88rem;line-height:1.5}
+.ri .ptot-fig{display:grid;grid-template-columns:repeat(50,1fr);gap:3px 2px}
+.ri .ptot-fig svg{display:block;width:100%;height:auto;aspect-ratio:24/40}
+.ri .ptot-bar{display:flex;height:10px;border-radius:99px;overflow:hidden;margin-top:14px;gap:2px}
+.ri .ptot-bar i{display:block;height:100%}
+.ri .ptot-leg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.ri .ptot-leg div{border-top:4px solid var(--c);padding-top:10px}
+.ri .ptot-leg b{display:block;font-size:clamp(1.5rem,2.6vw,2rem);font-weight:900;line-height:1.1;color:#fff}
+.ri .ptot-leg b small{font-size:.55em;font-weight:700;color:#B9CADB;margin-left:6px}
+.ri .ptot-leg span{display:block;font-size:.92rem;font-weight:800;color:var(--c);margin-top:4px}
+.ri .ptot-leg em{display:block;font-style:normal;font-size:.8rem;color:#B9CADB;margin-top:2px;line-height:1.4}
+.ri .ptot-nota{margin:18px 0 0;color:#B9CADB;font-size:.78rem}
+@media(max-width:900px){.ri .ptot-leg{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.ri .ptot{padding:22px 16px 20px}.ri .ptot-fig{grid-template-columns:repeat(25,1fr);gap:4px 2px}.ri .ptot-leg{grid-template-columns:1fr 1fr;gap:12px}}
 .ri /* story */
 .story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
 .ri .story img{border-radius:var(--r);box-shadow:var(--shadow);width:100%;aspect-ratio:4/5;object-fit:cover}
@@ -658,6 +676,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   <div class="wrap">
     <div class="ri-eyebrow">Results</div>
     <h2>First-year results</h2>
+    <div class="ptot reveal" id="ptot"></div>
     <div class="grid-n grid-n--3 grid-n--main" id="grid-main"></div>
 
     <h3 class="grp-t">Who we reached</h3>
@@ -954,7 +973,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=7"></script>
-  <script src="/js/impacto-datos.js?v=45"></script>
+  <script src="/js/impacto-datos.js?v=46"></script>
   <script src="/js/video-fondos.js?v=5"></script>
   <script src="/js/casos.js"></script>
   <script src="/js/gestor-trabajos.js?v=3"></script>
@@ -990,6 +1009,27 @@ const LN=k=>R.lineas.find(l=>l.key===k)||{realizados:0,nombre:'',clave:''};
 const PERS='<svg class="n-ico" viewBox="0 0 24 40" aria-hidden="true"><circle cx="12" cy="7" r="5.5"/><path d="M3 38V22.5a9 9 0 0 1 18 0V38z"/></svg>';
 const cuadro=([v,d,ti,i,p])=>`<div class="n${p?' n--pers n--p'+p:''}">${p?PERS:''}<b data-n="${v}" data-d="${d}">0</b><span>${ti}</span><i>${i}</i></div>`;
 const comunasN=new Set(R.lista_espacios.map(e=>e.comuna)).size;
+(function(){
+ const imp=R.personas_impl,svc=R.personas_servicio,esp=R.personas_espacios,tot=R.personas;
+ const segs=[
+  {k:'impl',n:imp,c:'#7ADAA5',t:t('Implementación'),d:t('Ya viven algo construido')},
+  {k:'diag',n:Math.max(esp-imp-svc,0),c:'#5CC3CE',t:t('Diagnóstico y diseño'),d:t('Aún sin implementar')},
+  {k:'svc',n:svc,c:'#E1AA36',t:t('Un solo servicio'),d:t('Drone o facilitación')},
+  {k:'tal',n:Math.max(tot-esp,0),c:'#9FB4CA',t:t('Orientaciones y talleres'),d:t('Asesorías gratuitas y talleres')}
+ ];
+ const FIG=100,porFig=tot/FIG;
+ let fig=segs.map(s=>Math.floor(s.n/tot*FIG)),resto=FIG-fig.reduce((a,b)=>a+b,0);
+ segs.map((s,i)=>[s.n/tot*FIG-fig[i],i]).sort((a,b)=>b[0]-a[0]).slice(0,resto).forEach(([,i])=>fig[i]++);
+ const un=c=>`<svg viewBox="0 0 24 40" aria-hidden="true" style="fill:${c}"><circle cx="12" cy="7" r="5.5"/><path d="M3 38V22.5a9 9 0 0 1 18 0V38z"/></svg>`;
+ const pct=s=>Math.round(s.n/tot*100);
+ $('ptot').innerHTML=`
+  <div class="ptot-cab"><b data-n="${tot}" data-d="0">0</b><span>${t('Personas beneficiarias en total')}</span></div>
+  <p class="ptot-sub">${tf('Suma de espacios acompañados, asesorías y talleres · ajustada por doble conteo ({0} registradas → {1})',nf(R.personas_bruto),nf(tot))}</p>
+  <div class="ptot-fig" role="img" aria-label="${tf('Cada figura representa unas {0} personas',nf(porFig,1))}">${segs.map((s,i)=>un(s.c).repeat(fig[i])).join('')}</div>
+  <div class="ptot-bar" aria-hidden="true">${segs.map(s=>`<i style="width:${s.n/tot*100}%;background:${s.c}"></i>`).join('')}</div>
+  <div class="ptot-leg">${segs.map(s=>`<div style="--c:${s.c}"><b>${nf(s.n)}<small>${pct(s)} %</small></b><span>${s.t}</span><em>${s.d}</em></div>`).join('')}</div>
+  <p class="ptot-nota">${tf('Cada figura representa unas {0} personas. Cada persona se cuenta una sola vez, en la etapa más avanzada que alcanzó.',nf(porFig,1))}</p>`;
+})();
 $('grid-main').innerHTML=[
  [R.espacios,0,t('Proyectos acompañados'),t('Hogares y organizaciones acompañados')],
  [R.personas_espacios,0,t('Personas beneficiarias · espacios acompañados'),tf('{0} en espacios con diagnóstico y diseño y {1} en espacios con un solo servicio (drone o facilitación) · ajustado por doble conteo (−{2} %)',R.personas_diag,R.personas_servicio,R.doble_conteo.pct),1],

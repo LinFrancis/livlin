@@ -532,5 +532,17 @@
  "Personas beneficiarias · espacios acompañados": "受益人数 · 陪伴的空间",
  "{0} en espacios con diagnóstico y diseño y {1} en espacios con un solo servicio (drone o facilitación) · ajustado por doble conteo (−{2} %)": "{0} 位在已诊断与设计的空间，{1} 位在仅接受单项服务（无人机或引导）的空间 · 已按重复计数调整（−{2}%）",
  "25 personas: quienes recibieron el diseño y las orientaciones. El resto de la escuela se sumará cuando exista implementación.": "25 人：接受了设计和指导的人。学校其余成员将在开始实施后计入。",
- "Cifras de la plataforma de Indagación Regenerativa. «Personas beneficiarias» son quienes habitan cada espacio (todos los acompañados, incluidos los que recibieron un solo servicio; en implementación, solo donde ya se construyó algo). En las escuelas solo se cuentan quienes recibieron el diseño y las orientaciones, no toda la comunidad escolar, que se sumará cuando exista implementación, con un ajuste de {0} % por doble conteo ({1} registradas → {2}). Asesorías y talleres se cuentan aparte.": "数据来自“再生探究”平台。“受益人”是居住在每个空间的人（所有陪伴的空间，包括仅接受单项服务的空间；实施阶段仅限已建造或安装内容的空间）。在学校，我们只统计接受了设计和指导的人，而不是整个学校社区；其余成员将在开始实施后计入，并按 {0}% 调整重复计数（登记 {1} → {2}）。咨询和工作坊另行统计。"
+ "Cifras de la plataforma de Indagación Regenerativa. «Personas beneficiarias» son quienes habitan cada espacio (todos los acompañados, incluidos los que recibieron un solo servicio; en implementación, solo donde ya se construyó algo). En las escuelas solo se cuentan quienes recibieron el diseño y las orientaciones, no toda la comunidad escolar, que se sumará cuando exista implementación, con un ajuste de {0} % por doble conteo ({1} registradas → {2}). Asesorías y talleres se cuentan aparte.": "数据来自“再生探究”平台。“受益人”是居住在每个空间的人（所有陪伴的空间，包括仅接受单项服务的空间；实施阶段仅限已建造或安装内容的空间）。在学校，我们只统计接受了设计和指导的人，而不是整个学校社区；其余成员将在开始实施后计入，并按 {0}% 调整重复计数（登记 {1} → {2}）。咨询和工作坊另行统计。",
+ "Personas beneficiarias en total": "受益人总数",
+ "Implementación": "实施",
+ "Diagnóstico y diseño": "诊断与设计",
+ "Un solo servicio": "单项服务",
+ "Orientaciones y talleres": "咨询与工作坊",
+ "Ya viven algo construido": "已在使用建成的成果",
+ "Aún sin implementar": "尚未实施",
+ "Drone o facilitación": "无人机或引导",
+ "Asesorías gratuitas y talleres": "免费咨询与工作坊",
+ "Suma de espacios acompañados, asesorías y talleres · ajustada por doble conteo ({0} registradas → {1})": "已陪伴的空间、咨询和工作坊之和 · 已按重复计数调整（登记 {0} → {1}）",
+ "Cada figura representa unas {0} personas": "每个图标约代表 {0} 人",
+ "Cada figura representa unas {0} personas. Cada persona se cuenta una sola vez, en la etapa más avanzada que alcanzó.": "每个图标约代表 {0} 人。每个人只计一次，按其到达的最远阶段计入。"
 }
