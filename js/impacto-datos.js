@@ -4,21 +4,21 @@ window.REPORTE = {
   "nombre": "Primer año",
   "inicio": "2025-11-30",
   "aniversario": "2026-11-30",
-  "corte": "2026-11-27",
-  "respaldo": "backup_visits_para_web_impacto_2026-11-27.json"
+  "corte": "2026-11-29",
+  "respaldo": "backup_visits_para_web_impacto_2026-11-29.json"
  },
- "personas": 662,
- "personas_bruto": 697,
- "personas_espacios": 504,
- "personas_espacios_bruto": 530,
- "personas_diag": 480,
- "personas_servicio": 24,
+ "personas": 281,
+ "personas_bruto": 296,
+ "personas_espacios": 123,
+ "personas_espacios_bruto": 129,
+ "personas_diag": 106,
+ "personas_servicio": 16,
  "espacios_diag": 19,
  "espacios_servicio": 3,
  "doble_conteo": {
   "pct": 5,
   "tasa": 0.05,
-  "descuento": 35,
+  "descuento": 15,
   "texto": "Ajuste por doble conteo. Una misma persona puede estar en más de un proyecto (por ejemplo, dos casas con los mismos habitantes) o asistir más de una vez a los talleres. Como hoy no hay un registro nominal que permita deduplicar, a las personas beneficiarias se les descuenta 5 % durante el primer año. Es un criterio arbitrario: se estima que hay poco cruce entre los proyectos, y 5 % es un descuento prudente. Se revisará cuando se pueda medir."
  },
  "orientaciones": 27,
@@ -171,7 +171,7 @@ window.REPORTE = {
    "key": "facilitacion",
    "nombre": "Facilitación organizacional",
    "realizados": 1,
-   "clave": "15 personas participaron",
+   "clave": "7 personas participaron",
    "desc": "Facilitación de grupos humanos para construir una Teoría de Cambio.",
    "url": "https://www.livlin.cl/servicios/facilitacion-organizacional.html"
   },
@@ -210,11 +210,15 @@ window.REPORTE = {
    "n": 2
   },
   {
-   "nombre": "Huerto comunitario",
+   "nombre": "Escuela / jardín infantil",
    "n": 1
   },
   {
-   "nombre": "Escuela / jardín infantil",
+   "nombre": "Terreno urbano en recuperación",
+   "n": 1
+  },
+  {
+   "nombre": "Huerto comunitario",
    "n": 1
   },
   {
@@ -224,10 +228,6 @@ window.REPORTE = {
   {
    "nombre": "Comunidad / copropiedad",
    "n": 1
-  },
-  {
-   "nombre": "Terreno urbano en recuperación",
-   "n": 1
   }
  ],
  "territorio": {
@@ -236,7 +236,7 @@ window.REPORTE = {
     "nombre": "Río Maipo",
     "espacios": 17,
     "implementados": 12,
-    "personas": 487,
+    "personas": 106,
     "cultivo_nuevo_m2": 31.9,
     "acciones": 61,
     "comunas": [
@@ -312,7 +312,7 @@ window.REPORTE = {
     "nombre": "Mapocho Bajo",
     "espacios": 17,
     "implementados": 12,
-    "personas": 487,
+    "personas": 106,
     "cultivo_nuevo_m2": 31.9,
     "acciones": 61,
     "comunas": [
@@ -415,6 +415,18 @@ window.REPORTE = {
     "hijos": []
    },
    {
+    "nombre": "Ñuñoa",
+    "espacios": 2,
+    "implementados": 1,
+    "personas": 43,
+    "cultivo_nuevo_m2": 10.2,
+    "acciones": 7,
+    "comunas": [
+     "Ñuñoa"
+    ],
+    "hijos": []
+   },
+   {
     "nombre": "Talagante",
     "espacios": 2,
     "implementados": 1,
@@ -439,14 +451,26 @@ window.REPORTE = {
     "hijos": []
    },
    {
-    "nombre": "Ñuñoa",
-    "espacios": 2,
+    "nombre": "Maipú",
+    "espacios": 1,
     "implementados": 1,
-    "personas": 416,
-    "cultivo_nuevo_m2": 10.2,
+    "personas": 3,
+    "cultivo_nuevo_m2": 3.99,
     "acciones": 7,
     "comunas": [
-     "Ñuñoa"
+     "Maipú"
+    ],
+    "hijos": []
+   },
+   {
+    "nombre": "Santiago",
+    "espacios": 1,
+    "implementados": 0,
+    "personas": 7,
+    "cultivo_nuevo_m2": 0.0,
+    "acciones": 0,
+    "comunas": [
+     "Santiago"
     ],
     "hijos": []
    },
@@ -471,18 +495,6 @@ window.REPORTE = {
     "acciones": 7,
     "comunas": [
      "Algarrobo"
-    ],
-    "hijos": []
-   },
-   {
-    "nombre": "Maipú",
-    "espacios": 1,
-    "implementados": 1,
-    "personas": 3,
-    "cultivo_nuevo_m2": 3.99,
-    "acciones": 7,
-    "comunas": [
-     "Maipú"
     ],
     "hijos": []
    },
@@ -545,18 +557,6 @@ window.REPORTE = {
      "Reñaca"
     ],
     "hijos": []
-   },
-   {
-    "nombre": "Santiago",
-    "espacios": 1,
-    "implementados": 0,
-    "personas": 14,
-    "cultivo_nuevo_m2": 0.0,
-    "acciones": 0,
-    "comunas": [
-     "Santiago"
-    ],
-    "hijos": []
    }
   ],
   "regiones": [
@@ -564,7 +564,7 @@ window.REPORTE = {
     "nombre": "Región Metropolitana",
     "espacios": 17,
     "implementados": 12,
-    "personas": 487,
+    "personas": 106,
     "cultivo_nuevo_m2": 31.9,
     "acciones": 61,
     "comunas": [
@@ -602,8 +602,8 @@ window.REPORTE = {
  "personas_impl_bruto": 80,
  "mujeres_impl": 46,
  "pct_mujeres_impl": 57,
- "pct_mujeres_diag": 42,
- "mujeres_diag": 220,
+ "pct_mujeres_diag": 56,
+ "mujeres_diag": 72,
  "petalos": [
   {
    "i": 0,
@@ -626,35 +626,35 @@ window.REPORTE = {
      "n": 6
     },
     {
-     "accion": "Duchas cortas",
+     "accion": "Plantación de árboles frutales urbanos",
      "n": 5
     },
     {
-     "accion": "Plantación de árboles frutales urbanos",
+     "accion": "Duchas cortas",
      "n": 5
     }
    ],
    "top_pot": [
     {
-     "accion": "Jardines comestibles en patios pequeños",
-     "n": 9
-    },
-    {
      "accion": "Huertos en macetas recicladas",
      "n": 9
     },
     {
-     "accion": "Camas de cultivo biointensivo",
+     "accion": "Jardines comestibles en patios pequeños",
+     "n": 9
+    },
+    {
+     "accion": "Jardines para abejas nativas",
      "n": 8
     }
    ],
    "impl": [
     {
-     "accion": "Camas de cultivo autorregantes",
+     "accion": "Plantación de árboles frutales urbanos",
      "n": 3
     },
     {
-     "accion": "Plantación de árboles frutales urbanos",
+     "accion": "Camas de cultivo autorregantes",
      "n": 3
     },
     {
@@ -678,73 +678,73 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Macetas de cultivo de lechugas",
+     "accion": "Habilitación de la jardinera de cultivo con hortalizas",
      "n": 1
     },
     {
-     "accion": "Restauración de quebrada o corredor ripariano",
+     "accion": "Girasoles en el jardín exterior",
      "n": 1
     },
     {
-     "accion": "germinar semillas para su cultivo",
+     "accion": "Cobertura del suelo con residuos orgánicos",
      "n": 1
     },
     {
-     "accion": "Riego por goteo casero",
+     "accion": "Mantención del patio ordenado",
      "n": 1
     },
     {
-     "accion": "Macetas de cultivo en geotextil",
+     "accion": "Habilitación de cama de cultivo pequeña (97 cm × 40 cm)",
      "n": 1
     }
    ],
    "casos": [
     {
-     "espacio": "Hogar en Las Condes",
-     "comuna": "Las Condes",
-     "accion": "Camas de cultivo autorregantes",
+     "espacio": "Hogar en La Reina",
+     "comuna": "La Reina",
+     "accion": "Cobertura del suelo con residuos orgánicos",
      "publico": false
     },
     {
-     "espacio": "Hogar en Las Condes",
-     "comuna": "Las Condes",
-     "accion": "Guardar semillas en casa",
+     "espacio": "Hogar en La Reina",
+     "comuna": "La Reina",
+     "accion": "Girasoles en el jardín exterior",
      "publico": false
     },
     {
-     "espacio": "Hogar en Las Condes",
-     "comuna": "Las Condes",
-     "accion": "Macetas de cultivo de lechugas",
+     "espacio": "Hogar en La Reina",
+     "comuna": "La Reina",
+     "accion": "Habilitación de la jardinera de cultivo con hortalizas",
      "publico": false
     },
     {
-     "espacio": "Hogar en Las Condes",
-     "comuna": "Las Condes",
-     "accion": "Plantación de árboles frutales urbanos",
+     "espacio": "Hogar en La Reina",
+     "comuna": "La Reina",
+     "accion": "Mantención del patio ordenado",
      "publico": false
     },
     {
-     "espacio": "Hogar en Algarrobo",
-     "comuna": "Algarrobo",
-     "accion": "Macetas de cultivo en geotextil",
+     "espacio": "Hogar en Maipú",
+     "comuna": "Maipú",
+     "accion": "Espacio habilitado para cultivar girasoles",
      "publico": false
     },
     {
-     "espacio": "Hogar en Algarrobo",
-     "comuna": "Algarrobo",
-     "accion": "Restauración de quebrada o corredor ripariano",
+     "espacio": "Hogar en Maipú",
+     "comuna": "Maipú",
+     "accion": "Habilitación de cama de cultivo grande (3 m × 1,2 m)",
      "publico": false
     },
     {
-     "espacio": "Hogar en Algarrobo",
-     "comuna": "Algarrobo",
-     "accion": "Riego por goteo casero",
+     "espacio": "Hogar en Maipú",
+     "comuna": "Maipú",
+     "accion": "Habilitación de cama de cultivo pequeña (97 cm × 40 cm)",
      "publico": false
     },
     {
-     "espacio": "Hogar en Algarrobo",
-     "comuna": "Algarrobo",
-     "accion": "germinar semillas para su cultivo",
+     "espacio": "Hogar en Maipú",
+     "comuna": "Maipú",
+     "accion": "Limpieza de microplásticos en la zona de cultivo (mulch de una intervención anterior)",
      "publico": false
     }
    ],
@@ -1638,7 +1638,7 @@ window.REPORTE = {
      "n": 6
     },
     {
-     "accion": "Muros verdes",
+     "accion": "Construcción con materiales reciclados",
      "n": 5
     }
    ],
@@ -1648,7 +1648,7 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Construcción con materiales reciclados",
+     "accion": "Mejora de la puerta que separa la zona del gas de los artículos (orden del espacio)",
      "n": 1
     },
     {
@@ -1656,7 +1656,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Mejora de la puerta que separa la zona del gas de los artículos (orden del espacio)",
+     "accion": "Construcción con materiales reciclados",
      "n": 1
     },
     {
@@ -1670,6 +1670,12 @@ window.REPORTE = {
    ],
    "casos": [
     {
+     "espacio": "Hogar en Maipú",
+     "comuna": "Maipú",
+     "accion": "Mejora de la puerta que separa la zona del gas de los artículos (orden del espacio)",
+     "publico": false
+    },
+    {
      "espacio": "Hogar en Algarrobo",
      "comuna": "Algarrobo",
      "accion": "Construcción con materiales reciclados",
@@ -1679,12 +1685,6 @@ window.REPORTE = {
      "espacio": "Hogar en Algarrobo",
      "comuna": "Algarrobo",
      "accion": "Escaleras y senderos con materiales reutilizados",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en Maipú",
-     "comuna": "Maipú",
-     "accion": "Mejora de la puerta que separa la zona del gas de los artículos (orden del espacio)",
      "publico": false
     },
     {
@@ -1983,11 +1983,11 @@ window.REPORTE = {
    ],
    "top_pot": [
     {
-     "accion": "Paneles solares domésticos",
+     "accion": "Deshidratación solar",
      "n": 10
     },
     {
-     "accion": "Deshidratación solar",
+     "accion": "Paneles solares domésticos",
      "n": 10
     },
     {
@@ -1997,11 +1997,11 @@ window.REPORTE = {
    ],
    "impl": [
     {
-     "accion": "Sistemas de riego automatizado de bajo consumo",
+     "accion": "Mejora de la zona de reciclaje",
      "n": 1
     },
     {
-     "accion": "Mejora de la zona de reciclaje",
+     "accion": "Sistemas de riego automatizado de bajo consumo",
      "n": 1
     },
     {
@@ -2009,11 +2009,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Reciclaje",
+     "accion": "Usar ampolletas LED",
      "n": 1
     },
     {
-     "accion": "Usar ampolletas LED",
+     "accion": "Reciclaje",
      "n": 1
     },
     {
@@ -2031,15 +2031,15 @@ window.REPORTE = {
    ],
    "casos": [
     {
-     "espacio": "Hogar en Algarrobo",
-     "comuna": "Algarrobo",
-     "accion": "Sistemas de riego automatizado de bajo consumo",
-     "publico": false
-    },
-    {
      "espacio": "Hogar en Maipú",
      "comuna": "Maipú",
      "accion": "Mejora de la zona de reciclaje",
+     "publico": false
+    },
+    {
+     "espacio": "Hogar en Algarrobo",
+     "comuna": "Algarrobo",
+     "accion": "Sistemas de riego automatizado de bajo consumo",
      "publico": false
     },
     {
@@ -2350,11 +2350,11 @@ window.REPORTE = {
      "n": 4
     },
     {
-     "accion": "Arte con materiales reciclados",
+     "accion": "Talleres de compostaje",
      "n": 3
     },
     {
-     "accion": "Talleres de compostaje",
+     "accion": "Intercambio de plantas",
      "n": 3
     }
    ],
@@ -2368,7 +2368,7 @@ window.REPORTE = {
      "n": 9
     },
     {
-     "accion": "Redes de semillas",
+     "accion": "Practicar agroecología",
      "n": 8
     }
    ],
@@ -2382,15 +2382,15 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Capacitación comunitaria en manejo de huerta, compostera y plantas medicinales",
-     "n": 1
-    },
-    {
      "accion": "Material educativo e infografías",
      "n": 1
     },
     {
      "accion": "Taller de cultura regenerativa",
+     "n": 1
+    },
+    {
+     "accion": "Capacitación comunitaria en manejo de huerta, compostera y plantas medicinales",
      "n": 1
     },
     {
@@ -2759,7 +2759,7 @@ window.REPORTE = {
      "n": 4
     },
     {
-     "accion": "Consumo de alimentos locales",
+     "accion": "Cultivo de plantas medicinales",
      "n": 3
     },
     {
@@ -2777,7 +2777,7 @@ window.REPORTE = {
      "n": 9
     },
     {
-     "accion": "Cultivo de plantas medicinales",
+     "accion": "Meditación en huertos",
      "n": 8
     }
    ],
@@ -3020,11 +3020,11 @@ window.REPORTE = {
    ],
    "impl": [
     {
-     "accion": "Producción de alimentos locales",
+     "accion": "Compras colectivas de alimentos",
      "n": 1
     },
     {
-     "accion": "Compras colectivas de alimentos",
+     "accion": "Producción de alimentos locales",
      "n": 1
     }
    ],
@@ -3270,7 +3270,7 @@ window.REPORTE = {
      "n": 3
     },
     {
-     "accion": "Acuerdos de uso y subdivisión del terreno compartido",
+     "accion": "Redes de agroecología urbana",
      "n": 2
     }
    ],
@@ -3280,11 +3280,11 @@ window.REPORTE = {
      "n": 10
     },
     {
-     "accion": "Defensa de áreas verdes",
+     "accion": "Creación de huertos comunitarios",
      "n": 6
     },
     {
-     "accion": "Organizar actividades de barrio",
+     "accion": "Defensa de áreas verdes",
      "n": 6
     }
    ],
@@ -3496,19 +3496,89 @@ window.REPORTE = {
  },
  "lista_espacios": [
   {
-   "nombre": "Huerto Observatorio al Sur",
+   "nombre": "Liceo Experimental Manuel de Salas",
    "publico": true,
-   "comuna": "La Pintana",
+   "comuna": "Ñuñoa",
    "region": "Región Metropolitana",
-   "tipo": "Huerto comunitario",
-   "lat": -33.564526,
-   "lon": -70.643425,
+   "tipo": "Escuela / jardín infantil",
+   "lat": -33.4540994,
+   "lon": -70.5911306,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": false,
+   "estado": "diagnostico",
+   "servicio": "",
+   "personas": 25,
+   "nota": "25 personas: quienes recibieron el diseño y las orientaciones. El resto de la escuela se sumará cuando exista implementación.",
+   "cultivo_nuevo_m2": 0.0,
+   "cultivo_base_m2": 0.0,
+   "acciones": 0,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
+  {
+   "nombre": "Hogar en La Reina",
+   "publico": false,
+   "comuna": "La Reina",
+   "region": "Región Metropolitana",
+   "tipo": "Casa con patio/jardín",
+   "lat": -33.44,
+   "lon": -70.57,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
+   "personas": 5,
+   "nota": "",
+   "cultivo_nuevo_m2": 2.4,
+   "cultivo_base_m2": 0.0,
+   "acciones": 4,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
+  {
+   "nombre": "Hogar en Maipú",
+   "publico": false,
+   "comuna": "Maipú",
+   "region": "Región Metropolitana",
+   "tipo": "Casa con patio/jardín",
+   "lat": -33.53,
+   "lon": -70.76,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
+   "personas": 3,
+   "nota": "",
+   "cultivo_nuevo_m2": 3.99,
+   "cultivo_base_m2": 5.0,
+   "acciones": 7,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
+  {
+   "nombre": "Hogar en Santiago",
+   "publico": false,
+   "comuna": "Santiago",
+   "region": "Región Metropolitana",
+   "tipo": "Terreno urbano en recuperación",
+   "lat": -33.41,
+   "lon": -70.63,
    "cuenca": "Río Maipo",
    "subcuenca": "Mapocho Bajo",
    "implementa": false,
    "estado": "servicio",
-   "servicio": "Servicio de drone y registro audiovisual",
+   "servicio": "Acompañamiento en Teoría de Cambio (3 sesiones online, proceso detenido)",
    "personas": 7,
+   "nota": "",
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
    "acciones": 0,
@@ -3531,9 +3601,33 @@ window.REPORTE = {
    "estado": "servicio",
    "servicio": "Servicio de drone y registro audiovisual",
    "personas": 3,
+   "nota": "",
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
    "acciones": 2,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
+  {
+   "nombre": "Huerto Observatorio al Sur",
+   "publico": true,
+   "comuna": "La Pintana",
+   "region": "Región Metropolitana",
+   "tipo": "Huerto comunitario",
+   "lat": -33.564526,
+   "lon": -70.643425,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": false,
+   "estado": "servicio",
+   "servicio": "Servicio de drone y registro audiovisual",
+   "personas": 7,
+   "nota": "",
+   "cultivo_nuevo_m2": 0.0,
+   "cultivo_base_m2": 0.0,
+   "acciones": 0,
    "compost_l": 0.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
@@ -3553,6 +3647,7 @@ window.REPORTE = {
    "estado": "implementacion",
    "servicio": "",
    "personas": 3,
+   "nota": "",
    "cultivo_nuevo_m2": 2.65,
    "cultivo_base_m2": 0.0,
    "acciones": 5,
@@ -3575,6 +3670,7 @@ window.REPORTE = {
    "estado": "implementacion",
    "servicio": "",
    "personas": 1,
+   "nota": "",
    "cultivo_nuevo_m2": 0.51,
    "cultivo_base_m2": 0.0,
    "acciones": 7,
@@ -3584,50 +3680,6 @@ window.REPORTE = {
    "arboles": 0
   },
   {
-   "nombre": "Hogar en Maipú",
-   "publico": false,
-   "comuna": "Maipú",
-   "region": "Región Metropolitana",
-   "tipo": "Casa con patio/jardín",
-   "lat": -33.53,
-   "lon": -70.76,
-   "cuenca": "Río Maipo",
-   "subcuenca": "Mapocho Bajo",
-   "implementa": true,
-   "estado": "implementacion",
-   "servicio": "",
-   "personas": 3,
-   "cultivo_nuevo_m2": 3.99,
-   "cultivo_base_m2": 5.0,
-   "acciones": 7,
-   "compost_l": 0.0,
-   "agua_l": 0.0,
-   "ruta_m2": 0.0,
-   "arboles": 0
-  },
-  {
-   "nombre": "Hogar en La Reina",
-   "publico": false,
-   "comuna": "La Reina",
-   "region": "Región Metropolitana",
-   "tipo": "Casa con patio/jardín",
-   "lat": -33.44,
-   "lon": -70.57,
-   "cuenca": "Río Maipo",
-   "subcuenca": "Mapocho Bajo",
-   "implementa": true,
-   "estado": "implementacion",
-   "servicio": "",
-   "personas": 5,
-   "cultivo_nuevo_m2": 2.4,
-   "cultivo_base_m2": 0.0,
-   "acciones": 4,
-   "compost_l": 0.0,
-   "agua_l": 0.0,
-   "ruta_m2": 0.0,
-   "arboles": 0
-  },
-  {
    "nombre": "Hogar en La Reina",
    "publico": false,
    "comuna": "La Reina",
@@ -3641,6 +3693,7 @@ window.REPORTE = {
    "estado": "implementacion",
    "servicio": "",
    "personas": 3,
+   "nota": "",
    "cultivo_nuevo_m2": 2.19,
    "cultivo_base_m2": 0.0,
    "acciones": 3,
@@ -3663,6 +3716,7 @@ window.REPORTE = {
    "estado": "implementacion",
    "servicio": "",
    "personas": 12,
+   "nota": "",
    "cultivo_nuevo_m2": 2.0,
    "cultivo_base_m2": 0.0,
    "acciones": 3,
@@ -3685,6 +3739,7 @@ window.REPORTE = {
    "estado": "implementacion",
    "servicio": "",
    "personas": 3,
+   "nota": "",
    "cultivo_nuevo_m2": 0.3,
    "cultivo_base_m2": 0.0,
    "acciones": 6,
@@ -3707,6 +3762,7 @@ window.REPORTE = {
    "estado": "implementacion",
    "servicio": "",
    "personas": 2,
+   "nota": "",
    "cultivo_nuevo_m2": 2.12,
    "cultivo_base_m2": 0.0,
    "acciones": 8,
@@ -3729,6 +3785,7 @@ window.REPORTE = {
    "estado": "diagnostico",
    "servicio": "",
    "personas": 1,
+   "nota": "",
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
    "acciones": 0,
@@ -3751,32 +3808,11 @@ window.REPORTE = {
    "estado": "implementacion",
    "servicio": "",
    "personas": 20,
+   "nota": "",
    "cultivo_nuevo_m2": 10.2,
    "cultivo_base_m2": 0.0,
    "acciones": 7,
    "compost_l": 1360.0,
-   "agua_l": 0.0,
-   "ruta_m2": 0.0,
-   "arboles": 0
-  },
-  {
-   "nombre": "Liceo Experimental Manuel de Salas",
-   "publico": true,
-   "comuna": "Ñuñoa",
-   "region": "Región Metropolitana",
-   "tipo": "Escuela / jardín infantil",
-   "lat": -33.4540994,
-   "lon": -70.5911306,
-   "cuenca": "Río Maipo",
-   "subcuenca": "Mapocho Bajo",
-   "implementa": false,
-   "estado": "diagnostico",
-   "servicio": "",
-   "personas": 418,
-   "cultivo_nuevo_m2": 0.0,
-   "cultivo_base_m2": 0.0,
-   "acciones": 0,
-   "compost_l": 0.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
    "arboles": 0
@@ -3795,6 +3831,7 @@ window.REPORTE = {
    "estado": "diagnostico",
    "servicio": "",
    "personas": 3,
+   "nota": "",
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
    "acciones": 0,
@@ -3817,6 +3854,7 @@ window.REPORTE = {
    "estado": "implementacion",
    "servicio": "",
    "personas": 2,
+   "nota": "",
    "cultivo_nuevo_m2": 0.25,
    "cultivo_base_m2": 0.07,
    "acciones": 9,
@@ -3839,6 +3877,7 @@ window.REPORTE = {
    "estado": "diagnostico",
    "servicio": "",
    "personas": 1,
+   "nota": "",
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
    "acciones": 0,
@@ -3861,6 +3900,7 @@ window.REPORTE = {
    "estado": "diagnostico",
    "servicio": "",
    "personas": 2,
+   "nota": "",
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
    "acciones": 0,
@@ -3883,6 +3923,7 @@ window.REPORTE = {
    "estado": "implementacion",
    "servicio": "",
    "personas": 5,
+   "nota": "",
    "cultivo_nuevo_m2": 2.4,
    "cultivo_base_m2": 0.0,
    "acciones": 2,
@@ -3905,6 +3946,7 @@ window.REPORTE = {
    "estado": "implementacion",
    "servicio": "",
    "personas": 7,
+   "nota": "",
    "cultivo_nuevo_m2": 2.4,
    "cultivo_base_m2": 0.0,
    "acciones": 3,
@@ -3927,6 +3969,7 @@ window.REPORTE = {
    "estado": "implementacion",
    "servicio": "",
    "personas": 5,
+   "nota": "",
    "cultivo_nuevo_m2": 3.0,
    "cultivo_base_m2": 0.0,
    "acciones": 2,
@@ -3949,31 +3992,10 @@ window.REPORTE = {
    "estado": "implementacion",
    "servicio": "",
    "personas": 9,
+   "nota": "",
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 186.6,
    "acciones": 3,
-   "compost_l": 0.0,
-   "agua_l": 0.0,
-   "ruta_m2": 0.0,
-   "arboles": 0
-  },
-  {
-   "nombre": "Hogar en Santiago",
-   "publico": false,
-   "comuna": "Santiago",
-   "region": "Región Metropolitana",
-   "tipo": "Terreno urbano en recuperación",
-   "lat": -33.41,
-   "lon": -70.63,
-   "cuenca": "Río Maipo",
-   "subcuenca": "Mapocho Bajo",
-   "implementa": false,
-   "estado": "servicio",
-   "servicio": "Acompañamiento en Teoría de Cambio (3 sesiones online, proceso detenido)",
-   "personas": 15,
-   "cultivo_nuevo_m2": 0.0,
-   "cultivo_base_m2": 0.0,
-   "acciones": 0,
    "compost_l": 0.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
