@@ -26,7 +26,7 @@
     },
     {
       id: 'aucca', name: 'Aucca Centro Ecopedagógico', location: 'Talagante',
-      cats: ['mel', 'digital'], service: 'MEL · Software a Medida · Página Web',
+      cats: ['digital'], service: 'MEL · Software a Medida · Página Web',
       desc: 'Diseñamos e implementamos herramientas digitales para apoyar la gestión de un centro comunitario dedicado a la agroecología y la educación ambiental. La plataforma permite dar seguimiento a acuerdos, objetivos, finanzas y actividades, fortaleciendo la coordinación interna y la toma de decisiones basada en información actualizada.',
       images: ['images/casos_reales/03_Aucca/01_intranet_inicio.webp', 'images/casos_reales/03_Aucca/02_intranet_eventos.png', 'images/casos_reales/03_Aucca/03_intranet_graficos.png'],
       video: ''

@@ -167,7 +167,7 @@
     facilitacion: { src: 'images/vision/metodologias_participativas.jpg', t: 'Facilitación organizacional', d: 'Facilitación de grupos humanos para la construcción de una Teoría de Cambio.' },
     diseno: { src: 'images/casos_reales/08_Depto_Providencia/01_collage_01.webp', t: 'Diseño regenerativo', d: 'Diseño regenerativo y plan maestro de tu espacio, adaptado a hogares, terrenos, organizaciones o empresas.' },
     huerto: { src: 'images/cecosf/jardin-hoy.webp', t: 'Huerta Agroecológica', d: 'Camas de cultivo, compostaje, frutales, muros verdes, bancales autorregantes y talleres: huertas reales para tu espacio.' },
-    mel: { src: 'images/casos_reales/03_Aucca/03_intranet_graficos.png', t: 'Monitoreo, evaluación y aprendizaje (MEL)', d: 'Metodologías de monitoreo, evaluación y aprendizaje para acompañar el avance de tu proyecto, aprender de sus resultados y mostrarlos.' },
+    mel: { src: 'images/apps/indag_reg/03_plataforma_livlin_horizontal_potencial_reg.png', t: 'Monitoreo, evaluación y aprendizaje (MEL)', d: 'Metodologías de monitoreo, evaluación y aprendizaje para acompañar el avance de tu proyecto, aprender de sus resultados y mostrarlos.' },
     digital: { src: 'images/apps/plataformas_varias/apps_overview.png', t: 'Desarrollo de soluciones digitales', d: 'Desarrollo de soluciones digitales a medida para destrabar procesos humanos.' }
   };
   function camino() {
