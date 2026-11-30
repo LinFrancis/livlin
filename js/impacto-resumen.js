@@ -94,6 +94,7 @@
 
   var pot = R.petalos.reduce(function (s, p) { return s + p.acciones_pot; }, 0);
   $('res-acciones').textContent = tf('{0} acciones implementadas, de {1} proyectadas en los planes maestros', nf(R.acciones), nf(pot));
+  if (R.tipos_accion) $('res-acciones').textContent += ' ' + tf('Son {0} tipos de acción distintos, de {1} posibles.', R.tipos_accion.distintos, R.tipos_accion.posibles);
 
   $('res-imprimir').addEventListener('click', function () { window.print(); });
 })();

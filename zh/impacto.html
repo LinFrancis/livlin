@@ -560,6 +560,30 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 .ri .ov-opp button{grid-template-columns:auto minmax(0,1fr)}
 .ri .ov-pie{margin:16px 0 0;font-size:.82rem;color:var(--muted)}
 @media(max-width:600px){.ri .ov-rank button{grid-template-columns:24px minmax(0,1fr);row-gap:4px}.ri .ov-rank i,.ri .ov-rank em{grid-column:2}.ri .ov-stats{grid-template-columns:1fr}}
+.ri .grid-n--dos{grid-template-columns:repeat(2,1fr);margin-top:14px}
+.ri .grid-n--dos .n{display:grid;grid-template-columns:auto 1fr;column-gap:22px;align-items:center;padding:22px 26px}
+.ri .grid-n--dos .n b{grid-row:1 / span 2}
+.ri .grid-n--dos .n span{margin-top:0}
+.ri .grid-n--dos .n i{margin-top:2px}
+@media(max-width:760px){.ri .grid-n--dos{grid-template-columns:1fr}}
+.ri .tipos-x{max-width:860px;margin:34px auto 0;background:#fff;border:1px solid #e3e8ea;border-radius:18px;padding:26px clamp(16px,3vw,32px)}
+.ri .tipos-x h3{margin:2px 0 8px;font-size:clamp(1.25rem,2.6vw,1.6rem);line-height:1.2;text-align:center}
+.ri .tipos-x .tx-lead{margin:0 auto 18px;max-width:640px;text-align:center;color:#4b5a63;font-size:.95rem;line-height:1.5}
+.ri .tx-fila{border-top:1px solid #eef1f2}
+.ri .tx-fila:first-of-type{border-top:0}
+.ri .tx-fila summary{display:grid;grid-template-columns:minmax(120px,210px) 1fr auto;gap:12px;align-items:center;padding:10px 4px;cursor:pointer;list-style:none}
+.ri .tx-fila summary::-webkit-details-marker{display:none}
+.ri .tx-fila summary b{font-size:.92rem;color:#1d3b33;display:flex;align-items:center;gap:8px}
+.ri .tx-fila summary b::before{content:"";width:11px;height:11px;border-radius:50%;background:var(--pc);flex:none}
+.ri .tx-fila summary i{display:block;height:12px;border-radius:99px;background:#eef1f2;overflow:hidden}
+.ri .tx-fila summary u{display:block;height:100%;border-radius:99px;background:var(--pc);text-decoration:none}
+.ri .tx-fila summary em{font-style:normal;font-size:.84rem;color:#4b5a63;white-space:nowrap}
+.ri .tx-fila summary:hover b{text-decoration:underline}
+.ri .tx-fila ul{list-style:none;margin:0 0 12px;padding:2px 4px 0 24px;display:grid;gap:5px}
+.ri .tx-fila li{display:flex;justify-content:space-between;gap:12px;font-size:.88rem;color:#2d3d44;border-bottom:1px dotted #dfe5e8;padding:3px 0}
+.ri .tx-fila li small{color:#6b7a82;white-space:nowrap}
+.ri .tx-nota{margin:14px 0 0;text-align:center;font-size:.82rem;color:#6b7a82}
+@media(max-width:600px){.ri .tx-fila summary{grid-template-columns:1fr auto}.ri .tx-fila summary i{grid-column:1/-1;order:3}}
 .ri .flor-det{margin-top:18px}
 .ri .flor-det summary{cursor:pointer;font-weight:700;color:var(--teal-dark);padding:10px 4px;list-style:none}
 .ri .flor-det summary::before{content:"+ ";font-weight:900}
@@ -682,7 +706,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 
     <h3 class="grp-t">我们为他们做了什么</h3>
     <div class="grid-n grid-n--cuatro" id="grid-b"></div>
-    <div class="grid-n grid-n--uno" id="grid-acc"></div>
+    <div class="grid-n grid-n--dos" id="grid-acc"></div>
     <div class="grid-n grid-n--seis grid-n--s" id="grid-b2"></div>
 
     <span id="tierra"></span>
@@ -791,6 +815,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
       </div>
       <div class="flor-x-der" id="flor-panel" aria-live="polite"></div>
     </div>
+    <div class="tipos-x reveal" id="tipos-accion"></div>
     <details class="flor-det"><summary>查看得分详情</summary><div class="flor-insight" id="flor-insight"></div></details>
     <p class="flor-ref flor-ref--pie">想了解更多? <a href="https://files.permacultureprinciples.com/downloads/Pc_Flower_Poster_ES.pdf" target="_blank" rel="noopener">查看西班牙语海报 →</a><br><small>Póster adaptado de <i>Permaculture: Principles &amp; Pathways Beyond Sustainability</i>, de David Holmgren.</small></p>
   </div>
@@ -977,7 +1002,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=9"></script>
-  <script src="/js/impacto-datos.js?v=56"></script>
+  <script src="/js/impacto-datos.js?v=57"></script>
   <script src="/js/video-fondos.js?v=5"></script>
   <script src="/js/casos.js"></script>
   <script src="/js/gestor-trabajos.js?v=3"></script>
@@ -1037,7 +1062,7 @@ const comunasN=new Set(R.lista_espacios.map(e=>e.comuna)).size;
 $('grid-main').innerHTML=[
  [R.espacios,0,t('Proyectos acompañados'),t('Hogares y organizaciones acompañados')]
 ].map(cuadro).join('');
-$('grid-acc').innerHTML=[[R.acciones,0,t('Acciones regenerativas implementadas'),t('Camas de cultivo, compostaje, captación de agua, árboles, rutas y más.')]].map(cuadro).join('');
+$('grid-acc').innerHTML=[[R.acciones,0,t('Acciones regenerativas implementadas'),t('Camas de cultivo, compostaje, captación de agua, árboles, rutas y más.')]].concat(R.tipos_accion?[[R.tipos_accion.distintos,0,t('Tipos de acción distintos'),tf('De {0} posibles. Las acciones parecidas se agrupan en un mismo tipo.',R.tipos_accion.posibles)]]:[]).map(cuadro).join('');
 $('grid-a').innerHTML=[
  [R.hogares,0,t('Hogares'),t('Casas y departamentos')],
  [R.organizaciones,0,t('Organizaciones'),t('Instituciones, centros comunitarios y escuelas')],
@@ -1196,6 +1221,21 @@ const INTRO_ES=[
 const INTRO=INTRO_ES.map(x=>t(x));
 // Colores del póster original de la Flor de la Permacultura (tonos vivos, con transparencia entre pétalos)
 const COLP=['#A9D28D','#F3EE8F','#FBBA6E','#EE8189','#C28BCB','#8D8FD0','#8ED0E4'];
+// Tipos de acción: las acciones que en el fondo son lo mismo se agrupan en un tipo; se cuenta la diversidad de lo que se hace
+(function(){
+  const T=R.tipos_accion; const cont=document.getElementById('tipos-accion'); if(!T||!cont)return;
+  const esp=n=>n===1?t('1 espacio'):tf('{0} espacios',n);
+  const filas=T.por_petalo.map(p=>{
+    const w=p.posibles?Math.round(p.distintos/p.posibles*100):0;
+    const lista=p.lista.length?`<ul>${p.lista.map(x=>`<li><span>${t(x.tipo)}</span><small>${esp(x.espacios)}</small></li>`).join('')}</ul>`:'';
+    return `<details class="tx-fila" style="--pc:${COLP[p.i]}"><summary><b>${CORTO[p.i]}</b><i><u style="width:${w}%"></u></i><em>${tf('{0} de {1} tipos',p.distintos,p.posibles)}</em></summary>${lista}</details>`;
+  }).join('');
+  cont.innerHTML=`<div class="ri-eyebrow" style="text-align:center">${t('Tipos de acción')}</div>
+    <h3>${tf('{0} tipos de acción distintos, de {1} posibles',T.distintos,T.posibles)}</h3>
+    <p class="tx-lead">${t('Muchas acciones son, en el fondo, lo mismo (por ejemplo, distintas formas de hacer una cama de cultivo). Las agrupamos en tipos para ver la diversidad de lo que se hace, no solo la cantidad.')}</p>
+    ${filas}
+    <p class="tx-nota">${tf('{0} acciones implementadas, con un promedio de {1} tipos por espacio. No hace falta implementar todos los tipos: lo importante son las acciones.',nf(T.acciones),nf(T.promedio_por_espacio,1))}</p>`;
+})();
 const dark=(hex,f)=>{const n=parseInt(hex.slice(1),16),r=n>>16,g=(n>>8)&255,b=n&255,m=1-f;return '#'+[r,g,b].map(v=>Math.round(v*m).toString(16).padStart(2,'0')).join('')};
 // Mismo cálculo que el «Análisis por dimensión» del dashboard de la plataforma (puntajes 0-10, promedio de los proyectos con diagnóstico)
 // Series del radar: estado inicial, estado actual y potencial futuro (mismos colores en leyenda, panel y gráfico)

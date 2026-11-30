@@ -28,7 +28,7 @@ window.REPORTE = {
  "organizaciones": 8,
  "espacios_impl": 14,
  "visitas_diag": 19,
- "acciones": 254,
+ "acciones": 256,
  "pct_mujeres_orient": 89,
  "talleres": 11,
  "plataformas_total": 13,
@@ -202,12 +202,16 @@ window.REPORTE = {
    "n": 3
   },
   {
+   "nombre": "Centro comunitario",
+   "n": 2
+  },
+  {
    "nombre": "Departamento con terraza",
    "n": 2
   },
   {
-   "nombre": "Centro comunitario",
-   "n": 2
+   "nombre": "Huerto comunitario",
+   "n": 1
   },
   {
    "nombre": "Escuela / jardín infantil",
@@ -219,10 +223,6 @@ window.REPORTE = {
   },
   {
    "nombre": "Ecobarrio / terreno subdividido",
-   "n": 1
-  },
-  {
-   "nombre": "Huerto comunitario",
    "n": 1
   },
   {
@@ -238,7 +238,7 @@ window.REPORTE = {
     "implementados": 12,
     "personas": 106,
     "cultivo_nuevo_m2": 31.9,
-    "acciones": 214,
+    "acciones": 216,
     "comunas": [
      "La Pintana",
      "La Reina",
@@ -314,7 +314,7 @@ window.REPORTE = {
     "implementados": 12,
     "personas": 106,
     "cultivo_nuevo_m2": 31.9,
-    "acciones": 214,
+    "acciones": 216,
     "comunas": [
      "La Pintana",
      "La Reina",
@@ -415,6 +415,18 @@ window.REPORTE = {
     "hijos": []
    },
    {
+    "nombre": "Talagante",
+    "espacios": 2,
+    "implementados": 1,
+    "personas": 11,
+    "cultivo_nuevo_m2": 0.0,
+    "acciones": 23,
+    "comunas": [
+     "Talagante"
+    ],
+    "hijos": []
+   },
+   {
     "nombre": "Las Condes",
     "espacios": 2,
     "implementados": 1,
@@ -439,14 +451,14 @@ window.REPORTE = {
     "hijos": []
    },
    {
-    "nombre": "Talagante",
-    "espacios": 2,
-    "implementados": 1,
-    "personas": 11,
+    "nombre": "La Pintana",
+    "espacios": 1,
+    "implementados": 0,
+    "personas": 7,
     "cultivo_nuevo_m2": 0.0,
-    "acciones": 22,
+    "acciones": 2,
     "comunas": [
-     "Talagante"
+     "La Pintana"
     ],
     "hijos": []
    },
@@ -535,18 +547,6 @@ window.REPORTE = {
     "hijos": []
    },
    {
-    "nombre": "La Pintana",
-    "espacios": 1,
-    "implementados": 0,
-    "personas": 7,
-    "cultivo_nuevo_m2": 0.0,
-    "acciones": 1,
-    "comunas": [
-     "La Pintana"
-    ],
-    "hijos": []
-   },
-   {
     "nombre": "Santiago",
     "espacios": 1,
     "implementados": 0,
@@ -566,7 +566,7 @@ window.REPORTE = {
     "implementados": 12,
     "personas": 106,
     "cultivo_nuevo_m2": 31.9,
-    "acciones": 214,
+    "acciones": 216,
     "comunas": [
      "La Pintana",
      "La Reina",
@@ -612,9 +612,9 @@ window.REPORTE = {
    "i": 0,
    "nombre": "Manejo de la Tierra y la Naturaleza",
    "subtitulo": "huertos biointensivos, bosques comestibles, conservación de semillas, agroecología, agroforestería y cosecha de agua",
-   "ini": 3.68,
-   "act": 6.25,
-   "pot": 9.16,
+   "ini": 2.84,
+   "act": 5.41,
+   "pot": 8.74,
    "acc_impl": 77,
    "espacios_total": 19,
    "espacios_obs": 15,
@@ -661,11 +661,11 @@ window.REPORTE = {
      "n": 6
     },
     {
-     "accion": "germinar semillas para su cultivo",
+     "accion": "Mantención del patio ordenado",
      "n": 5
     },
     {
-     "accion": "Mantención del patio ordenado",
+     "accion": "germinar semillas para su cultivo",
      "n": 5
     },
     {
@@ -693,15 +693,27 @@ window.REPORTE = {
      "n": 3
     },
     {
-     "accion": "Jardines medicinales urbanos",
+     "accion": "Corredores de polinizadores",
      "n": 2
     },
     {
-     "accion": "Corredores de polinizadores",
+     "accion": "Jardines medicinales urbanos",
      "n": 2
     }
    ],
    "casos": [
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Camas de cultivo autorregantes",
+     "publico": true
+    },
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Refugios para insectos",
+     "publico": true
+    },
     {
      "espacio": "Hogar en Las Condes",
      "comuna": "Las Condes",
@@ -736,18 +748,6 @@ window.REPORTE = {
      "espacio": "Hogar en Las Condes",
      "comuna": "Las Condes",
      "accion": "Mejorar sistema de recolección de agua. Ponerle un filtro.",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en Las Condes",
-     "comuna": "Las Condes",
-     "accion": "Plantación de árboles frutales urbanos",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en Las Condes",
-     "comuna": "Las Condes",
-     "accion": "germinar semillas para su cultivo",
      "publico": false
     }
    ],
@@ -1687,21 +1687,21 @@ window.REPORTE = {
      "n": 7
     },
     {
-     "accion": "Muros verdes",
+     "accion": "Sendero interpretativo",
      "n": 5
     }
    ],
    "impl": [
+    {
+     "accion": "Sendero interpretativo",
+     "n": 2
+    },
     {
      "accion": "Balcones verdes",
      "n": 2
     },
     {
      "accion": "Muros verdes",
-     "n": 2
-    },
-    {
-     "accion": "Sendero interpretativo",
      "n": 2
     },
     {
@@ -1713,11 +1713,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Escaleras y senderos con materiales reutilizados",
+     "accion": "Uso de pallets para jardinería",
      "n": 1
     },
     {
-     "accion": "Uso de pallets para jardinería",
+     "accion": "Escaleras y senderos con materiales reutilizados",
      "n": 1
     },
     {
@@ -1729,15 +1729,21 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Cobertizo o bodega de herramientas",
+     "accion": "Sombreamiento natural con plantas",
      "n": 1
     },
     {
-     "accion": "Sombreamiento natural con plantas",
+     "accion": "Cobertizo o bodega de herramientas",
      "n": 1
     }
    ],
    "casos": [
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Sendero interpretativo",
+     "publico": true
+    },
     {
      "espacio": "Hogar en Maipú",
      "comuna": "Maipú",
@@ -1779,12 +1785,6 @@ window.REPORTE = {
      "comuna": "Algarrobo",
      "accion": "Uso de pallets para jardinería",
      "publico": false
-    },
-    {
-     "espacio": "CECOSF Villa Olimpica",
-     "comuna": "Ñuñoa",
-     "accion": "Cercos vivos",
-     "publico": true
     }
    ],
    "acciones": [
@@ -2162,23 +2162,15 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Sistemas de riego automatizado de bajo consumo",
-     "n": 1
-    },
-    {
      "accion": "Página web del espacio",
      "n": 1
     },
     {
-     "accion": "Carros para transportar cosechas",
+     "accion": "Sistemas de riego automatizado de bajo consumo",
      "n": 1
     },
     {
      "accion": "Cargadores solares",
-     "n": 1
-    },
-    {
-     "accion": "Sistemas solares portátiles",
      "n": 1
     },
     {
@@ -2190,6 +2182,14 @@ window.REPORTE = {
      "n": 1
     },
     {
+     "accion": "Sistemas solares portátiles",
+     "n": 1
+    },
+    {
+     "accion": "Carros para transportar cosechas",
+     "n": 1
+    },
+    {
      "accion": "Aerogenerador eólico doméstico",
      "n": 1
     },
@@ -2198,11 +2198,17 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Deshidratación solar",
+     "accion": "Reciclaje",
      "n": 1
     }
    ],
    "casos": [
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Página web del espacio",
+     "publico": true
+    },
     {
      "espacio": "Hogar en Maipú",
      "comuna": "Maipú",
@@ -2232,12 +2238,6 @@ window.REPORTE = {
      "comuna": "Algarrobo",
      "accion": "Sistemas de riego automatizado de bajo consumo",
      "publico": false
-    },
-    {
-     "espacio": "Aucca",
-     "comuna": "Talagante",
-     "accion": "Página web del espacio",
-     "publico": true
     },
     {
      "espacio": "Hogar en Providencia",
@@ -2539,25 +2539,25 @@ window.REPORTE = {
    "ini": 3.05,
    "act": 5.03,
    "pot": 8.84,
-   "acc_impl": 38,
+   "acc_impl": 39,
    "espacios_total": 19,
    "espacios_obs": 14,
    "espacios_pot": 19,
    "espacios_impl": 11,
    "acciones_obs": 74,
    "acciones_pot": 184,
-   "acciones_impl": 38,
+   "acciones_impl": 39,
    "top_obs": [
-    {
-     "accion": "Aprendizaje basado en huertos",
-     "n": 5
-    },
     {
      "accion": "Actividades artísticas comunitarias en el territorio",
      "n": 5
     },
     {
-     "accion": "Arte con materiales reciclados",
+     "accion": "Aprendizaje basado en huertos",
+     "n": 5
+    },
+    {
+     "accion": "Mingas comunitarias",
      "n": 4
     }
    ],
@@ -2601,31 +2601,55 @@ window.REPORTE = {
      "n": 3
     },
     {
+     "accion": "Taller de cultura regenerativa",
+     "n": 2
+    },
+    {
      "accion": "Intercambio de plantas",
      "n": 2
     },
     {
-     "accion": "Taller de cultura regenerativa",
-     "n": 2
+     "accion": "Registro audiovisual del espacio y sus actividades",
+     "n": 1
+    },
+    {
+     "accion": "Redes de economía solidaria",
+     "n": 1
     },
     {
      "accion": "Jornadas educativas para infancias",
      "n": 1
     },
     {
-     "accion": "Redes de huertos urbanos",
-     "n": 1
-    },
-    {
-     "accion": "Practicar agroecología",
-     "n": 1
-    },
-    {
-     "accion": "Participar en talleres de regeneración",
+     "accion": "Material educativo e infografías",
      "n": 1
     }
    ],
    "casos": [
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Fotografía de terreno con drone",
+     "publico": true
+    },
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Redes de economía solidaria",
+     "publico": true
+    },
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Registro audiovisual del espacio y sus actividades",
+     "publico": true
+    },
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Taller de cultura regenerativa",
+     "publico": true
+    },
     {
      "espacio": "Hogar en Las Condes",
      "comuna": "Las Condes",
@@ -2648,30 +2672,6 @@ window.REPORTE = {
      "espacio": "Hogar en Santo Domingo",
      "comuna": "Santo Domingo",
      "accion": "Capacitación comunitaria en manejo de huerta, compostera y plantas medicinales",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en San Miguel",
-     "comuna": "San Miguel",
-     "accion": "Aprendizaje basado en huertos",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en San Miguel",
-     "comuna": "San Miguel",
-     "accion": "Capacitación comunitaria en manejo de huerta, compostera y plantas medicinales",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en San Miguel",
-     "comuna": "San Miguel",
-     "accion": "Talleres de compostaje",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en San Miguel",
-     "comuna": "San Miguel",
-     "accion": "Talleres de huertos urbanos",
      "publico": false
     }
    ],
@@ -2838,6 +2838,15 @@ window.REPORTE = {
      "i": 1,
      "esp": [
       "CECOSF Villa Olimpica"
+     ]
+    },
+    {
+     "a": "Registro audiovisual del espacio y sus actividades",
+     "o": 0,
+     "p": 0,
+     "i": 1,
+     "esp": [
+      "Aucca"
      ]
     },
     {
@@ -3035,9 +3044,9 @@ window.REPORTE = {
    "i": 4,
    "nombre": "Bienestar Físico y Espiritual",
    "subtitulo": "medicina complementaria e integral, yoga, tai chi y otras disciplinas del cuerpo, la mente y el espíritu",
-   "ini": 3.37,
-   "act": 4.85,
-   "pot": 7.26,
+   "ini": 3.58,
+   "act": 4.98,
+   "pot": 7.47,
    "acc_impl": 31,
    "espacios_total": 19,
    "espacios_obs": 14,
@@ -3048,15 +3057,15 @@ window.REPORTE = {
    "acciones_impl": 31,
    "top_obs": [
     {
-     "accion": "Juegos al aire libre y jardinería como ejercicio",
-     "n": 6
-    },
-    {
      "accion": "Cocina con alimentos de temporada",
      "n": 6
     },
     {
-     "accion": "Alimentación basada en plantas",
+     "accion": "Juegos al aire libre y jardinería como ejercicio",
+     "n": 6
+    },
+    {
+     "accion": "Jardinería terapéutica",
      "n": 5
     }
    ],
@@ -3070,17 +3079,17 @@ window.REPORTE = {
      "n": 11
     },
     {
-     "accion": "Espacios de contemplación",
+     "accion": "Cocinar con hierbas frescas del huerto",
      "n": 9
     }
    ],
    "impl": [
     {
-     "accion": "Cocinar con hierbas frescas del huerto",
+     "accion": "Botiquín de plantas medicinales del hogar",
      "n": 5
     },
     {
-     "accion": "Botiquín de plantas medicinales del hogar",
+     "accion": "Cocinar con hierbas frescas del huerto",
      "n": 5
     },
     {
@@ -3096,11 +3105,11 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Una persona no come carne y la otra come poca carne",
+     "accion": "Reducir ultraprocesados",
      "n": 2
     },
     {
-     "accion": "Reducir ultraprocesados",
+     "accion": "Una persona no come carne y la otra come poca carne",
      "n": 2
     },
     {
@@ -3470,9 +3479,9 @@ window.REPORTE = {
    "i": 5,
    "nombre": "Economía y Finanzas",
    "subtitulo": "mercados locales de agricultores, agricultura sostenida por la comunidad, comercio justo y redes de trabajo voluntario en granjas orgánicas",
-   "ini": 3.79,
-   "act": 5.06,
-   "pot": 7.37,
+   "ini": 4.0,
+   "act": 5.26,
+   "pot": 7.47,
    "acc_impl": 37,
    "espacios_total": 19,
    "espacios_obs": 17,
@@ -3505,7 +3514,7 @@ window.REPORTE = {
      "n": 8
     },
     {
-     "accion": "Compras colectivas de alimentos",
+     "accion": "Evitar plásticos de un solo uso",
      "n": 7
     }
    ],
@@ -3527,6 +3536,10 @@ window.REPORTE = {
      "n": 3
     },
     {
+     "accion": "Registro de gastos y ahorros",
+     "n": 2
+    },
+    {
      "accion": "Producción de alimentos locales",
      "n": 2
     },
@@ -3535,11 +3548,11 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Registro de gastos y ahorros",
-     "n": 2
+     "accion": "Redes de intercambio de servicios",
+     "n": 1
     },
     {
-     "accion": "Compras colectivas de alimentos",
+     "accion": "Cooperativas de producción",
      "n": 1
     },
     {
@@ -3547,15 +3560,29 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Reutilización de materiales",
-     "n": 1
-    },
-    {
-     "accion": "Redes de intercambio de servicios",
+     "accion": "Compras colectivas de alimentos",
      "n": 1
     }
    ],
    "casos": [
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Cooperativas de producción",
+     "publico": true
+    },
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Redes de intercambio de servicios",
+     "publico": true
+    },
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Registro de gastos y ahorros",
+     "publico": true
+    },
     {
      "espacio": "Hogar en Las Condes",
      "comuna": "Las Condes",
@@ -3585,24 +3612,6 @@ window.REPORTE = {
      "comuna": "Providencia",
      "accion": "Autoproducción de insumos (compost, semillas)",
      "publico": true
-    },
-    {
-     "espacio": "Hogar en Santo Domingo",
-     "comuna": "Santo Domingo",
-     "accion": "Autoproducción de insumos (compost, semillas)",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en Santo Domingo",
-     "comuna": "Santo Domingo",
-     "accion": "Comprar colectivamente",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en Santo Domingo",
-     "comuna": "Santo Domingo",
-     "accion": "Mercados agroecológicos",
-     "publico": false
     }
    ],
    "acciones": [
@@ -3938,9 +3947,9 @@ window.REPORTE = {
    "i": 6,
    "nombre": "Tenencia de la Tierra y Gobierno Comunitario",
    "subtitulo": "cooperativas, toma de decisiones por consenso, compartir viviendas, ecoaldeas y derechos de uso tradicionales",
-   "ini": 2.0,
-   "act": 3.53,
-   "pot": 5.89,
+   "ini": 2.11,
+   "act": 3.62,
+   "pot": 6.32,
    "acc_impl": 35,
    "espacios_total": 19,
    "espacios_obs": 11,
@@ -3991,19 +4000,11 @@ window.REPORTE = {
      "n": 3
     },
     {
-     "accion": "Recuperación de sitios eriazos",
-     "n": 2
-    },
-    {
-     "accion": "Conectar con vecinos",
+     "accion": "Registro de la historia y memoria del lugar",
      "n": 2
     },
     {
      "accion": "Definir programa de trabajo colectivo entre miembros del grupo humano",
-     "n": 2
-    },
-    {
-     "accion": "Creación de huertos comunitarios",
      "n": 2
     },
     {
@@ -4015,66 +4016,74 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Registro de la historia y memoria del lugar",
+     "accion": "Conectar con vecinos",
      "n": 2
     },
     {
-     "accion": "Organizar actividades de barrio",
+     "accion": "Recuperación de sitios eriazos",
+     "n": 2
+    },
+    {
+     "accion": "Creación de huertos comunitarios",
+     "n": 2
+    },
+    {
+     "accion": "Reuniones periódicas de seguimiento",
      "n": 1
     },
     {
-     "accion": "Participar en organizaciones locales",
+     "accion": "Roles y turnos de cuidado del espacio",
      "n": 1
     }
    ],
    "casos": [
     {
-     "espacio": "Hogar en Las Condes",
-     "comuna": "Las Condes",
-     "accion": "Redes de agroecología urbana",
-     "publico": false
-    },
-    {
-     "espacio": "Lavaseco Florencia",
-     "comuna": "Providencia",
-     "accion": "Conectar con vecinos",
-     "publico": true
-    },
-    {
-     "espacio": "Lavaseco Florencia",
-     "comuna": "Providencia",
-     "accion": "Organizar actividades de barrio",
-     "publico": true
-    },
-    {
-     "espacio": "Lavaseco Florencia",
-     "comuna": "Providencia",
-     "accion": "Recuperación de sitios eriazos",
-     "publico": true
-    },
-    {
-     "espacio": "Hogar en Santo Domingo",
-     "comuna": "Santo Domingo",
+     "espacio": "Aucca",
+     "comuna": "Talagante",
      "accion": "Co-definir visión conjunta de propósito del grupo",
-     "publico": false
+     "publico": true
     },
     {
-     "espacio": "Hogar en Santo Domingo",
-     "comuna": "Santo Domingo",
-     "accion": "Redes de agroecología urbana",
-     "publico": false
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Definir programa de trabajo colectivo entre miembros del grupo humano",
+     "publico": true
     },
     {
-     "espacio": "Hogar en San Miguel",
-     "comuna": "San Miguel",
-     "accion": "Redes de agroecología urbana",
-     "publico": false
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Mesas ambientales locales",
+     "publico": true
     },
     {
-     "espacio": "Hogar en La Reina",
-     "comuna": "La Reina",
-     "accion": "Redes de agroecología urbana",
-     "publico": false
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Plan de mantención compartida",
+     "publico": true
+    },
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Registro de la historia y memoria del lugar",
+     "publico": true
+    },
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Reuniones periódicas de seguimiento",
+     "publico": true
+    },
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Roles y turnos de cuidado del espacio",
+     "publico": true
+    },
+    {
+     "espacio": "Aucca",
+     "comuna": "Talagante",
+     "accion": "Sistema de monitoreo, evaluación y aprendizaje (MEL)",
+     "publico": true
     }
    ],
    "acciones": [
@@ -4378,7 +4387,389 @@ window.REPORTE = {
   "aimp": 4.5,
   "hrp": 7.3
  },
+ "tipos_accion": {
+  "distintos": 54,
+  "posibles": 71,
+  "acciones": 256,
+  "promedio_por_espacio": 8.3,
+  "por_petalo": [
+   {
+    "i": 0,
+    "nombre": "Manejo de la Tierra y la Naturaleza",
+    "acciones": 77,
+    "distintos": 16,
+    "posibles": 21,
+    "lista": [
+     {
+      "tipo": "Camas y espacios de cultivo en el suelo",
+      "espacios": 10,
+      "acciones": 14
+     },
+     {
+      "tipo": "Semillas: guardado e intercambio",
+      "espacios": 8,
+      "acciones": 14
+     },
+     {
+      "tipo": "Viveros y propagación de plantas",
+      "espacios": 6,
+      "acciones": 11
+     },
+     {
+      "tipo": "Flores y plantas ornamentales",
+      "espacios": 5,
+      "acciones": 6
+     },
+     {
+      "tipo": "Orden, mantención y señalética del espacio",
+      "espacios": 5,
+      "acciones": 5
+     },
+     {
+      "tipo": "Compostaje",
+      "espacios": 4,
+      "acciones": 4
+     },
+     {
+      "tipo": "Huertos en macetas y contenedores",
+      "espacios": 4,
+      "acciones": 4
+     },
+     {
+      "tipo": "Jardines para polinizadores y fauna",
+      "espacios": 3,
+      "acciones": 3
+     },
+     {
+      "tipo": "Lombricultura (vermicompostaje)",
+      "espacios": 3,
+      "acciones": 3
+     },
+     {
+      "tipo": "Árboles frutales y bosques comestibles",
+      "espacios": 3,
+      "acciones": 3
+     },
+     {
+      "tipo": "Jardines medicinales y aromáticos",
+      "espacios": 2,
+      "acciones": 2
+     },
+     {
+      "tipo": "Restauración de ecosistemas y especies nativas",
+      "espacios": 2,
+      "acciones": 2
+     },
+     {
+      "tipo": "Riego y reutilización de agua",
+      "espacios": 2,
+      "acciones": 2
+     },
+     {
+      "tipo": "Suelo vivo y bioinsumos",
+      "espacios": 2,
+      "acciones": 2
+     },
+     {
+      "tipo": "Captación y almacenamiento de agua de lluvia",
+      "espacios": 1,
+      "acciones": 1
+     },
+     {
+      "tipo": "Huertos en balcones, azoteas y muros",
+      "espacios": 1,
+      "acciones": 1
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "nombre": "Ambientes Construidos",
+    "acciones": 14,
+    "distintos": 4,
+    "posibles": 9,
+    "lista": [
+     {
+      "tipo": "Obras y mejoras del terreno",
+      "espacios": 5,
+      "acciones": 6
+     },
+     {
+      "tipo": "Muros, techos y jardines verticales",
+      "espacios": 3,
+      "acciones": 6
+     },
+     {
+      "tipo": "Construcción con materiales reutilizados",
+      "espacios": 1,
+      "acciones": 1
+     },
+     {
+      "tipo": "Plantas para sombra y fachadas",
+      "espacios": 1,
+      "acciones": 1
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "nombre": "Herramientas y Tecnología",
+    "acciones": 18,
+    "distintos": 7,
+    "posibles": 10,
+    "lista": [
+     {
+      "tipo": "Reciclaje",
+      "espacios": 5,
+      "acciones": 5
+     },
+     {
+      "tipo": "Riego automatizado, sensores y herramientas digitales",
+      "espacios": 4,
+      "acciones": 4
+     },
+     {
+      "tipo": "Energía solar y renovable",
+      "espacios": 2,
+      "acciones": 5
+     },
+     {
+      "tipo": "Agua: filtros, almacenamiento y captación",
+      "espacios": 1,
+      "acciones": 1
+     },
+     {
+      "tipo": "Ahorro de energía en el hogar",
+      "espacios": 1,
+      "acciones": 1
+     },
+     {
+      "tipo": "Conservación y procesamiento de alimentos",
+      "espacios": 1,
+      "acciones": 1
+     },
+     {
+      "tipo": "Herramientas manuales y uso compartido",
+      "espacios": 1,
+      "acciones": 1
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "nombre": "Educación y Cultura",
+    "acciones": 44,
+    "distintos": 8,
+    "posibles": 11,
+    "lista": [
+     {
+      "tipo": "Talleres de huertos, compostaje y agroecología",
+      "espacios": 8,
+      "acciones": 17
+     },
+     {
+      "tipo": "Educación práctica en huertos y escuelas",
+      "espacios": 6,
+      "acciones": 7
+     },
+     {
+      "tipo": "Registro audiovisual y documentación",
+      "espacios": 5,
+      "acciones": 9
+     },
+     {
+      "tipo": "Cursos, saberes y jornadas educativas",
+      "espacios": 2,
+      "acciones": 3
+     },
+     {
+      "tipo": "Cine, bibliotecas y cultura regenerativa",
+      "espacios": 2,
+      "acciones": 2
+     },
+     {
+      "tipo": "Ferias, festivales e intercambio de plantas",
+      "espacios": 2,
+      "acciones": 2
+     },
+     {
+      "tipo": "Redes de huertos, semillas y consumo",
+      "espacios": 2,
+      "acciones": 2
+     },
+     {
+      "tipo": "Estudio y talleres de regeneración",
+      "espacios": 1,
+      "acciones": 2
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "nombre": "Bienestar Físico y Espiritual",
+    "acciones": 31,
+    "distintos": 5,
+    "posibles": 5,
+    "lista": [
+     {
+      "tipo": "Plantas medicinales y preparados",
+      "espacios": 6,
+      "acciones": 10
+     },
+     {
+      "tipo": "Alimentación saludable",
+      "espacios": 5,
+      "acciones": 9
+     },
+     {
+      "tipo": "Bienestar mental y contemplación",
+      "espacios": 5,
+      "acciones": 9
+     },
+     {
+      "tipo": "Actividad física y deporte",
+      "espacios": 2,
+      "acciones": 2
+     },
+     {
+      "tipo": "Cuidado y apoyo comunitario",
+      "espacios": 1,
+      "acciones": 1
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "nombre": "Economía y Finanzas",
+    "acciones": 37,
+    "distintos": 8,
+    "posibles": 8,
+    "lista": [
+     {
+      "tipo": "Consumo consciente y reducción de residuos",
+      "espacios": 9,
+      "acciones": 13
+     },
+     {
+      "tipo": "Mercados, ferias y canastas",
+      "espacios": 5,
+      "acciones": 6
+     },
+     {
+      "tipo": "Compras locales y colectivas",
+      "espacios": 4,
+      "acciones": 5
+     },
+     {
+      "tipo": "Emprendimientos regenerativos",
+      "espacios": 2,
+      "acciones": 6
+     },
+     {
+      "tipo": "Cooperativas y bancos de tiempo",
+      "espacios": 1,
+      "acciones": 1
+     },
+     {
+      "tipo": "Monedas, trueque y ahorro colectivo",
+      "espacios": 1,
+      "acciones": 1
+     },
+     {
+      "tipo": "Venta de productos del huerto",
+      "espacios": 1,
+      "acciones": 1
+     }
+    ]
+   },
+   {
+    "i": 6,
+    "nombre": "Tenencia de la Tierra y Gobierno Comunitario",
+    "acciones": 35,
+    "distintos": 6,
+    "posibles": 7,
+    "lista": [
+     {
+      "tipo": "Redes territoriales",
+      "espacios": 7,
+      "acciones": 7
+     },
+     {
+      "tipo": "Gestión de espacios comunitarios",
+      "espacios": 6,
+      "acciones": 8
+     },
+     {
+      "tipo": "Organización y planificación colectiva",
+      "espacios": 4,
+      "acciones": 11
+     },
+     {
+      "tipo": "Vida comunitaria y vecinos",
+      "espacios": 3,
+      "acciones": 4
+     },
+     {
+      "tipo": "Monitoreo, evaluación y aprendizaje (MEL)",
+      "espacios": 3,
+      "acciones": 3
+     },
+     {
+      "tipo": "Participación ciudadana y defensa del territorio",
+      "espacios": 1,
+      "acciones": 2
+     }
+    ]
+   }
+  ]
+ },
  "lista_espacios": [
+  {
+   "nombre": "Huerto Observatorio al Sur",
+   "publico": true,
+   "comuna": "La Pintana",
+   "region": "Región Metropolitana",
+   "tipo": "Huerto comunitario",
+   "lat": -33.564526,
+   "lon": -70.643425,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": false,
+   "estado": "servicio",
+   "servicio": "Servicio de drone y registro audiovisual",
+   "personas": 7,
+   "nota": "",
+   "cultivo_nuevo_m2": 0.0,
+   "cultivo_base_m2": 0.0,
+   "acciones": 2,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
+  {
+   "nombre": "Aucca",
+   "publico": true,
+   "comuna": "Talagante",
+   "region": "Región Metropolitana",
+   "tipo": "Centro comunitario",
+   "lat": -33.68427425294481,
+   "lon": -70.95047790538419,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
+   "personas": 9,
+   "nota": "",
+   "cultivo_nuevo_m2": 0.0,
+   "cultivo_base_m2": 186.6,
+   "acciones": 20,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
   {
    "nombre": "Hogar en Las Condes",
    "publico": false,
@@ -4679,29 +5070,6 @@ window.REPORTE = {
    "arboles": 0
   },
   {
-   "nombre": "Aucca",
-   "publico": true,
-   "comuna": "Talagante",
-   "region": "Región Metropolitana",
-   "tipo": "Centro comunitario",
-   "lat": -33.68427425294481,
-   "lon": -70.95047790538419,
-   "cuenca": "Río Maipo",
-   "subcuenca": "Mapocho Bajo",
-   "implementa": true,
-   "estado": "implementacion",
-   "servicio": "",
-   "personas": 9,
-   "nota": "",
-   "cultivo_nuevo_m2": 0.0,
-   "cultivo_base_m2": 186.6,
-   "acciones": 19,
-   "compost_l": 0.0,
-   "agua_l": 0.0,
-   "ruta_m2": 0.0,
-   "arboles": 0
-  },
-  {
    "nombre": "Edificio Nova",
    "publico": true,
    "comuna": "Providencia",
@@ -4811,29 +5179,6 @@ window.REPORTE = {
    "cultivo_nuevo_m2": 0.0,
    "cultivo_base_m2": 0.0,
    "acciones": 0,
-   "compost_l": 0.0,
-   "agua_l": 0.0,
-   "ruta_m2": 0.0,
-   "arboles": 0
-  },
-  {
-   "nombre": "Huerto Observatorio al Sur",
-   "publico": true,
-   "comuna": "La Pintana",
-   "region": "Región Metropolitana",
-   "tipo": "Huerto comunitario",
-   "lat": -33.564526,
-   "lon": -70.643425,
-   "cuenca": "Río Maipo",
-   "subcuenca": "Mapocho Bajo",
-   "implementa": false,
-   "estado": "servicio",
-   "servicio": "Servicio de drone y registro audiovisual",
-   "personas": 7,
-   "nota": "",
-   "cultivo_nuevo_m2": 0.0,
-   "cultivo_base_m2": 0.0,
-   "acciones": 1,
    "compost_l": 0.0,
    "agua_l": 0.0,
    "ruta_m2": 0.0,
