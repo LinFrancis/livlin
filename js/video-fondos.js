@@ -10,6 +10,7 @@
   function reproducir(v) {
     if (getComputedStyle(v).display === 'none') return;
     if (!v.getAttribute('src')) { v.src = v.getAttribute('data-src'); }
+    if (v.hasAttribute('data-reiniciar') && v.paused && v.currentTime > 0) { try { v.currentTime = 0; } catch (e) {} }   // la clase siempre parte desde el principio
     var p = v.play(); if (p && p.catch) p.catch(function () {});
   }
   videos.forEach(function (v) {

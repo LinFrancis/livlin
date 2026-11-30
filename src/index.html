@@ -16,9 +16,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css?v=20">
-  <link rel="stylesheet" href="css/video-fondos.css?v=11">
+  <link rel="stylesheet" href="css/video-fondos.css?v=15">
+  <link rel="stylesheet" href="css/mide-impacto.css?v=5">
   <link rel="stylesheet" href="css/cecosf-showcase.css?v=1">
-  <link rel="stylesheet" href="css/espacios-ejemplos.css?v=17">
+  <link rel="stylesheet" href="css/espacios-ejemplos.css?v=18">
   <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 
   <style>
@@ -1195,7 +1196,7 @@
 
     <!-- DIMENSIÓN 1 — EDUCACIÓN / VISIÓN -->
     <div class="dim-hero-block" id="lineas" style="--dim-accent:#3CA0C9;background:radial-gradient(120% 120% at 20% 40%,#16406a 0%,#0c2038 55%,#081627 100%);">
-      <div class="vfondo vfondo-der" style="--n:2" aria-hidden="true"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="videos/fondos/cultivar-sembrando.jpg" data-src="/videos/fondos/cultivar-sembrando.mp4"></video></div>
+      <div class="vfondo vfondo-der" style="--n:2" aria-hidden="true"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="videos/fondos/clase-1.jpg" data-src="/videos/fondos/clase-1.mp4" data-reiniciar="1"></video></div>
       <div class="dim-hero-overlay" style="background: linear-gradient(to right, rgba(8,18,42,0.5) 0%, rgba(8,18,42,0) 60%);"></div>
       <div class="dim-hero-content">
         <h2 class="dim-titulo">ACLARA TU VISIÓN</h2>
@@ -1247,9 +1248,8 @@
     </div>
 
     <!-- DIMENSIÓN 3 — HERRAMIENTAS -->
-    <div class="dim-hero-block" style="--dim-accent:#BC3CC9;">
-      <img class="dim-hero-img" src="images/casos_reales/03_Aucca/01_intranet_inicio.webp" alt="Plataforma digital Aucca">
-      <div class="dim-hero-overlay" style="background: linear-gradient(to right, rgba(18,6,22,0.85) 0%, rgba(18,6,22,0.6) 46%, rgba(18,6,22,0) 90%);"></div>
+    <div class="dim-hero-block mide-block" style="--dim-accent:#BC3CC9;">
+      <div class="mide-visual" id="mideVisual" role="img" aria-label="Flor de la Permacultura con las acciones observadas, implementadas y proyectadas, y las cifras clave del primer año"></div>
       <div class="dim-hero-content">
         <h2 class="dim-titulo">MIDE TU IMPACTO</h2>
         <ul class="dim-lineas">
@@ -1266,8 +1266,8 @@
   <!-- SEAMOS PARTE DE LA SOLUCIÓN — imagen protagonista -->
   <div class="solucion-band">
     <img class="solucion-band-img" src="images/hero/hero_manos_tierra.png" alt="Manos cuidando la tierra">
-    <div class="vfondo vfondo-izq" style="--n:1" aria-hidden="true"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="videos/fondos/inicio-francis.jpg" data-src="/videos/fondos/inicio-francis.mp4"></video></div>
-    <div class="vfondo vfondo-der vfondo-solo-pc" style="--n:1" aria-hidden="true"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="videos/fondos/cultivar-sembrando.jpg" data-src="/videos/fondos/cultivar-sembrando.mp4"></video></div>
+    <div class="vfondo vfondo-izq" style="--n:1" aria-hidden="true"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="videos/fondos/biodiversidad-pololo.jpg" data-src="/videos/fondos/biodiversidad-pololo.mp4"></video></div>
+    <div class="vfondo vfondo-der vfondo-solo-pc" style="--n:1" aria-hidden="true"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="videos/fondos/biodiversidad-abeja.jpg" data-src="/videos/fondos/biodiversidad-abeja.mp4"></video></div>
     <div class="solucion-band-scrim"></div>
     <div class="container solucion-band-content fade-in">
       <h2>SEAMOS PARTE<br>DE LA SOLUCIÓN</h2>
@@ -1292,7 +1292,10 @@
       <div class="container">
         <div class="casos-header fade-in">
           <h2>Impacto LivLin desde Nov 2025</h2>
-          <div class="casos-metrics" id="casosMetrics" aria-label="Resultados del primer año"></div>
+          <div class="casos-metrics-wrap">
+            <div class="vfondo casos-video" aria-hidden="true"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="videos/fondos/sembrando-hd.jpg" data-src="/videos/fondos/sembrando-hd.mp4"></video></div>
+            <div class="casos-metrics" id="casosMetrics" aria-label="Resultados del primer año"></div>
+          </div>
           <div class="mapa-inicio" id="mapaInicio">
             <p class="mapa-inicio-sub" id="mapaInicioSub"></p>
             <ul class="mapa-inicio-leyenda mapa-inicio-leyenda--arriba" id="mapaInicioLeyendaArriba"></ul>
@@ -1376,7 +1379,9 @@
   <!-- ============================================================
        CTA FINAL WHATSAPP
   ============================================================ -->
-  <section class="cta-whatsapp-section" id="contacto-wa" aria-label="Contacto por WhatsApp" style="background: linear-gradient(rgba(10,30,20,0.55),rgba(10,30,20,0.45)), url('images/hero/banner_horizontal.webp') center/cover no-repeat;">
+  <section class="cta-whatsapp-section cta-con-video" id="contacto-wa" aria-label="Contacto por WhatsApp" style="background: linear-gradient(rgba(10,30,20,0.55),rgba(10,30,20,0.45)), url('images/hero/banner_horizontal.webp') center/cover no-repeat;">
+    <div class="vfondo vfondo-der" style="--n:1" aria-hidden="true"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="videos/fondos/cultivar-plantas.jpg" data-src="/videos/fondos/cultivar-plantas.mp4"></video></div>
+    <div class="cta-velo"></div>
     <div class="container">
       <h2 style="color:#fff; text-shadow:0 2px 16px rgba(0,0,0,0.4);">Acá estamos para co-crear un mejor futuro</h2>
       <div class="cta-dual">
@@ -1478,6 +1483,7 @@
   <script src="js/impacto-datos.js?v=48"></script>
   <script src="js/impacto-geo.js?v=1"></script>
   <script src="js/espacios-impacto.js?v=11"></script>
+  <script src="js/mide-impacto.js?v=4"></script>
   <script src="js/mapa-inicio.js?v=6"></script>
   <script src="js/cecosf-showcase.js?v=1"></script>
   <script src="js/flyer-popup.js?v=3"></script>
@@ -1493,6 +1499,6 @@
     });
   </script>
   <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
-  <script src="js/video-fondos.js?v=6"></script>
+  <script src="js/video-fondos.js?v=7"></script>
 </body>
 </html>
