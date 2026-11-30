@@ -40,7 +40,7 @@
     [R.espacios, t('Proyectos acompañados'), tf('{0} hogares y {1} organizaciones', R.hogares, R.organizaciones)],
     [nf(R.personas), t('Personas beneficiarias'), tf('Ajustado por doble conteo ({0} registradas → {1})', nf(R.personas_bruto), nf(R.personas))],
     [nf(C.nuevo_m2, 1) + ' m²', t('Cultivo nuevo'), tf('{0} m² ya existían · hoy {1} m² (+{2}%)', nf(C.base_m2, 1), nf(C.total_m2, 1), C.pct_crecimiento)],
-    [nf(R.acciones), t('Acciones regenerativas'), t('Implementadas en los espacios')]
+    [nf(R.tipos_accion.acciones_distintas), t('Acciones diferentes este año'), tf('Repartidas en {0} tipos de acción distintos', R.tipos_accion.distintos)]
   ].map(function (k) { return '<div class="rk"><b>' + k[0] + '</b><span>' + k[1] + '</span><i>' + k[2] + '</i></div>'; }).join('');
 
   // A quién llegamos: mismas cifras que en Impacto
@@ -92,9 +92,7 @@
     [nf(S.ruta_m2), t('m² de rutas')]
   ].map(function (x) { return '<li><b>' + x[0] + '</b><span>' + x[1] + '</span></li>'; }).join('');
 
-  var pot = R.petalos.reduce(function (s, p) { return s + p.acciones_pot; }, 0);
-  $('res-acciones').textContent = tf('{0} acciones implementadas, de {1} proyectadas en los planes maestros', nf(R.acciones), nf(pot));
-  if (R.tipos_accion) $('res-acciones').textContent += ' ' + tf('Son {0} tipos de acción distintos, de {1} posibles.', R.tipos_accion.distintos, R.tipos_accion.posibles);
+  $('res-acciones').textContent = tf('{0} acciones diferentes este año, repartidas en {1} tipos de acción distintos.', nf(R.tipos_accion.acciones_distintas), R.tipos_accion.distintos);
 
   $('res-imprimir').addEventListener('click', function () { window.print(); });
 })();

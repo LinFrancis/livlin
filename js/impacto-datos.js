@@ -29,6 +29,7 @@ window.REPORTE = {
  "espacios_impl": 14,
  "visitas_diag": 19,
  "acciones": 247,
+ "acciones_distintas": 134,
  "pct_mujeres_orient": 89,
  "talleres": 11,
  "plataformas_total": 13,
@@ -643,11 +644,11 @@ window.REPORTE = {
      "n": 12
     },
     {
-     "accion": "Jardines para abejas nativas",
+     "accion": "Guardar semillas en casa",
      "n": 11
     },
     {
-     "accion": "Guardar semillas en casa",
+     "accion": "Jardines para abejas nativas",
      "n": 11
     }
    ],
@@ -685,11 +686,11 @@ window.REPORTE = {
      "n": 3
     },
     {
-     "accion": "Compostera doméstica",
+     "accion": "Reproducción de especies vegetales",
      "n": 2
     },
     {
-     "accion": "Reproducción de especies vegetales",
+     "accion": "Compostera doméstica",
      "n": 2
     },
     {
@@ -1669,11 +1670,11 @@ window.REPORTE = {
    ],
    "impl": [
     {
-     "accion": "Muros verdes",
+     "accion": "Balcones verdes",
      "n": 2
     },
     {
-     "accion": "Balcones verdes",
+     "accion": "Muros verdes",
      "n": 2
     },
     {
@@ -1681,11 +1682,11 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Sombreamiento natural con plantas",
+     "accion": "Cobertizo o bodega de herramientas",
      "n": 1
     },
     {
-     "accion": "Cobertizo o bodega de herramientas",
+     "accion": "Sombreamiento natural con plantas",
      "n": 1
     },
     {
@@ -2116,11 +2117,11 @@ window.REPORTE = {
    ],
    "top_pot": [
     {
-     "accion": "Deshidratación solar",
+     "accion": "Paneles solares domésticos",
      "n": 10
     },
     {
-     "accion": "Paneles solares domésticos",
+     "accion": "Deshidratación solar",
      "n": 10
     },
     {
@@ -2146,15 +2147,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Deshidratación solar",
-     "n": 1
-    },
-    {
      "accion": "Secadores solares de alimentos",
      "n": 1
     },
     {
-     "accion": "Filtros de agua domésticos",
+     "accion": "Deshidratación solar",
      "n": 1
     },
     {
@@ -2162,11 +2159,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Carros para transportar cosechas",
-     "n": 1
-    },
-    {
-     "accion": "Aerogenerador eólico doméstico",
+     "accion": "Paneles solares domésticos",
      "n": 1
     },
     {
@@ -2174,7 +2167,15 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Paneles solares domésticos",
+     "accion": "Filtros de agua domésticos",
+     "n": 1
+    },
+    {
+     "accion": "Aerogenerador eólico doméstico",
+     "n": 1
+    },
+    {
+     "accion": "Carros para transportar cosechas",
      "n": 1
     }
    ],
@@ -2539,11 +2540,11 @@ window.REPORTE = {
    ],
    "top_pot": [
     {
-     "accion": "Redes de huertos urbanos",
+     "accion": "Aprendizaje basado en huertos",
      "n": 13
     },
     {
-     "accion": "Aprendizaje basado en huertos",
+     "accion": "Redes de huertos urbanos",
      "n": 13
     },
     {
@@ -2597,7 +2598,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Practicar agroecología",
+     "accion": "Participar en talleres de regeneración",
      "n": 1
     }
    ],
@@ -3033,11 +3034,11 @@ window.REPORTE = {
    "acciones_impl": 31,
    "top_obs": [
     {
-     "accion": "Juegos al aire libre y jardinería como ejercicio",
+     "accion": "Cocina con alimentos de temporada",
      "n": 6
     },
     {
-     "accion": "Cocina con alimentos de temporada",
+     "accion": "Juegos al aire libre y jardinería como ejercicio",
      "n": 6
     },
     {
@@ -3524,7 +3525,7 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Viveros urbanos",
+     "accion": "Compra de insumos colectiva",
      "n": 1
     },
     {
@@ -3536,7 +3537,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Venta de plantas y almácigos",
+     "accion": "Viveros urbanos",
      "n": 1
     }
    ],
@@ -3976,19 +3977,19 @@ window.REPORTE = {
      "n": 3
     },
     {
-     "accion": "Registro de la historia y memoria del lugar",
-     "n": 2
-    },
-    {
      "accion": "Conectar con vecinos",
      "n": 2
     },
     {
-     "accion": "Definir programa de trabajo colectivo entre miembros del grupo humano",
+     "accion": "Registro de la historia y memoria del lugar",
      "n": 2
     },
     {
      "accion": "Plan de mantención compartida",
+     "n": 2
+    },
+    {
+     "accion": "Definir programa de trabajo colectivo entre miembros del grupo humano",
      "n": 2
     },
     {
@@ -4004,7 +4005,7 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Alianza con municipalidad o junta de vecinos",
+     "accion": "Participación en planificación urbana",
      "n": 1
     },
     {
@@ -4365,6 +4366,7 @@ window.REPORTE = {
  },
  "tipos_accion": {
   "distintos": 53,
+  "acciones_distintas": 134,
   "posibles": 71,
   "acciones": 247,
   "promedio_por_espacio": 8.0,

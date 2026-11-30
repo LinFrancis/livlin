@@ -688,7 +688,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 
     <h3 class="grp-t">What we did with them</h3>
     <div class="grid-n grid-n--cuatro" id="grid-b"></div>
-    <div class="grid-n grid-n--dos" id="grid-acc"></div>
+    <div class="grid-n grid-n--uno" id="grid-acc"></div>
     <div class="grid-n grid-n--seis grid-n--s" id="grid-b2"></div>
 
     <span id="tierra"></span>
@@ -820,7 +820,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
         <div class="fig"><b>Before</b><img src="/images/cecosf/compostera-antes.webp" alt="Compost bin before"></div>
         <div class="fig hoy"><b>Today</b><img src="/images/cecosf/compostera-hoy.webp" alt="Compost bin today"></div>
       </div>
-      <p class="sub" style="margin-top:14px"><span data-f="espacio.CECOSF Villa Olimpica.cultivo_nuevo_m2" data-d="1"></span> m² of growing area implemented and <span data-f="espacio.CECOSF Villa Olimpica.acciones"></span> regenerative actions. <span data-f="lugar.Cecosf.talleres"></span> workshops with <span data-f="lugar.Cecosf.asistentes"></span> attendees.</p>
+      <p class="sub" style="margin-top:14px"><span data-f="espacio.CECOSF Villa Olimpica.cultivo_nuevo_m2" data-d="1"></span> m² of growing area implemented and <span data-f="espacio.CECOSF Villa Olimpica.acciones"></span> actions. <span data-f="lugar.Cecosf.talleres"></span> workshops with <span data-f="lugar.Cecosf.asistentes"></span> attendees.</p>
     </div>
 
     <div class="ba reveal">
@@ -983,7 +983,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=9"></script>
-  <script src="/js/impacto-datos.js?v=58"></script>
+  <script src="/js/impacto-datos.js?v=59"></script>
   <script src="/js/video-fondos.js?v=5"></script>
   <script src="/js/casos.js"></script>
   <script src="/js/gestor-trabajos.js?v=3"></script>
@@ -1043,7 +1043,7 @@ const comunasN=new Set(R.lista_espacios.map(e=>e.comuna)).size;
 $('grid-main').innerHTML=[
  [R.espacios,0,t('Proyectos acompañados'),t('Hogares y organizaciones acompañados')]
 ].map(cuadro).join('');
-$('grid-acc').innerHTML=[[R.acciones,0,t('Acciones regenerativas implementadas'),t('Camas de cultivo, compostaje, captación de agua, árboles, rutas y más.')]].concat(R.tipos_accion?[[R.tipos_accion.distintos,0,t('Tipos de acción distintos'),tf('De {0} posibles. Las acciones parecidas se agrupan en un mismo tipo.',R.tipos_accion.posibles)]]:[]).map(cuadro).join('');
+$('grid-acc').innerHTML=[[R.tipos_accion.acciones_distintas,0,t('Acciones diferentes este año'),tf('Repartidas en {0} tipos de acción distintos.',R.tipos_accion.distintos)]].map(cuadro).join('');
 $('grid-a').innerHTML=[
  [R.hogares,0,t('Hogares'),t('Casas y departamentos')],
  [R.organizaciones,0,t('Organizaciones'),t('Instituciones, centros comunitarios y escuelas')],
