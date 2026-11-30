@@ -127,3 +127,6 @@
 .sv-guia-cambia-g span { display: block; margin-top: 4px; color: #506477; line-height: 1.5; font-size: .92rem; }
 
 .sv-guia-herr li::before { content: "◆"; font-size: .8rem; line-height: 38px; }
+
+/* Vista de dron con dos videos: en escritorio centrados; en celular se mantiene el carrusel original */
+@media (min-width: 821px) { .dron-fila--2 { grid-template-columns: repeat(2, minmax(0, 300px)); justify-content: center; } }

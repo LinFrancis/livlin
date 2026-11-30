@@ -161,14 +161,14 @@
 
   // ---------- 2) el camino LivLin (reemplaza la lista repetida de 8 tarjetas, o se agrega donde no existía)
   var INFO = {
-    orientacion: { src: 'images/people/francis_bancal_completo.webp', pos: 'center top', t: 'Asesoría gratuita online', d: 'Conversación inicial sin costo, online, para entender tu visión, tu contexto y ver si hay compatibilidad.', gratis: true },
-    visita: { src: 'images/projects/acompanamiento.png', t: 'Visita diagnóstica', d: 'Visitamos tu espacio (1-2 horas) para conocer su potencial y activar la habilitación básica de tu proyecto en la plataforma de Indagación Regenerativa de LivLin.' },
-    educacion: { src: 'images/talleres/taller_aucca_charla.png', t: 'Educación ambiental', d: 'Talleres de educación ambiental para grupos familiares y público general.' },
-    facilitacion: { src: 'images/vision/metodologias_participativas.jpg', t: 'Facilitación organizacional', d: 'Facilitación de grupos humanos para la construcción de una Teoría de Cambio.' },
-    diseno: { src: 'images/casos_reales/08_Depto_Providencia/01_collage_01.webp', t: 'Diseño regenerativo', d: 'Diseño regenerativo y plan maestro de tu espacio, adaptado a hogares, terrenos, organizaciones o empresas.' },
-    huerto: { src: 'images/cecosf/jardin-hoy.webp', t: 'Huerta Agroecológica', d: 'Camas de cultivo, compostaje, frutales, muros verdes, bancales autorregantes y talleres: huertas reales para tu espacio.' },
-    mel: { src: 'images/apps/indag_reg/03_plataforma_livlin_horizontal_potencial_reg.png', t: 'Monitoreo, evaluación y aprendizaje (MEL)', d: 'Metodologías de monitoreo, evaluación y aprendizaje para acompañar el avance de tu proyecto, aprender de sus resultados y mostrarlos.' },
-    digital: { src: 'images/apps/plataformas_varias/apps_overview.png', t: 'Desarrollo de soluciones digitales', d: 'Desarrollo de soluciones digitales a medida para destrabar procesos humanos.' }
+    orientacion: { src: 'images/people/francis_bancal_completo.webp', pos: 'center top', t: 'Asesoría gratuita online', d: 'Respondemos tus dudas y buscamos la mejor forma de que logres aquello que estás buscando para vivir mejor en tu espacio.', gratis: true },
+    visita: { src: 'images/cecosf/huerta-antes.webp', t: 'Visita diagnóstica', d: 'Visitamos tu espacio, leemos sus patrones naturales e identificamos oportunidades que conectan el lugar con los propósitos del grupo.' },
+    educacion: { src: 'images/talleres/taller_aucca_charla.png', t: 'Educación ambiental', d: 'Oportunidades de aprendizaje para personas adultas e infancias.' },
+    facilitacion: { src: 'images/vision/metodologias_participativas.jpg', t: 'Facilitación organizacional', d: 'Acompañamos a grupos humanos en sus procesos inspirados en el buen vivir.' },
+    diseno: { src: 'images/casos_reales/08_Depto_Providencia/01_collage_01.webp', t: 'Diseño regenerativo', d: 'Estudia los patrones de la naturaleza en tu espacio, mapea, define zonas, identifica el potencial del lugar y elabora un plan de acción.' },
+    huerto: { src: 'images/cecosf/jardin-hoy.webp', t: 'Huerta Agroecológica', d: 'Cultiva tu alimento sin tóxicos, nutriendo el suelo vivo del cual todo depende. Agroecología para todos los espacios.' },
+    mel: { src: 'images/apps/indag_reg/03_plataforma_livlin_horizontal_potencial_reg.png', t: 'Monitoreo, evaluación y aprendizaje (MEL)', d: 'Metodologías para acompañar el avance de tu proyecto, aprender de sus resultados y mostrarlos.' },
+    digital: { src: 'images/apps/plataformas_varias/apps_overview.png', t: 'Desarrollo de soluciones digitales', d: 'Soluciones digitales a medida para destrabar procesos humanos.' }
   };
   function camino() {
     var html = '<div class="sv-cam">' + ETAPAS.map(function (e) {
