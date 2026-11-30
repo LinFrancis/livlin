@@ -22,6 +22,11 @@
 .rb li { font-size: .82rem; line-height: 1.45; color: #2A4868; display: flex; gap: 8px; padding: 3px 0; }
 .rb li b { color: #239BA7; min-width: 34px; }
 .rb--wide { grid-column: 1 / -1; }
+.rb ul.res-quien { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.res-quien li { flex-direction: column; gap: 2px; background: #F4F1E6; border-radius: 12px; padding: 10px 12px; }
+.res-quien li b { font-size: 1.6rem; font-weight: 900; line-height: 1.1; min-width: 0; color: #1A7783; }
+.res-quien li span { font-size: .74rem; line-height: 1.35; }
+.res-quien li strong { display: block; font-size: .82rem; color: #112E4D; }
 .res-pet { width: 100%; border-collapse: collapse; font-size: .8rem; }
 .res-pet th { text-align: left; font-size: .68rem; text-transform: uppercase; letter-spacing: .05em; color: #506477; padding: 4px 6px; }
 .res-pet td { padding: 5px 6px; border-top: 1px solid #EFEBDD; vertical-align: middle; }
@@ -35,6 +40,7 @@
 @media (max-width: 800px) {
   .res-kpis { grid-template-columns: repeat(2, 1fr); }
   .res-grid { grid-template-columns: 1fr; }
+  .rb ul.res-quien { grid-template-columns: 1fr; }
 }
 
 @media print {
@@ -50,6 +56,8 @@
   .res-grid { gap: 8px; }
   .rb { padding: 10px 12px; break-inside: avoid; }
   .rb li, .rb p, .res-pet { font-size: .72rem; }
+  .res-quien li { -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 6px 8px; }
+  .res-quien li b { font-size: 1.25rem; }
   .res-pet i { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   * { box-shadow: none !important; }
 }

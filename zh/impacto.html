@@ -112,6 +112,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 .ri .reto2-foto{position:relative;height:240px;flex:none;overflow:hidden;background:#1b2b22}
 .ri .reto2--3 .reto2-foto,.ri .reto2--4 .reto2-foto{height:auto;width:47%;min-height:380px}
 .ri .reto2-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.ri .reto2--0 .reto2-foto,.ri .reto2--1 .reto2-foto,.ri .reto2--2 .reto2-foto{height:300px}
 .ri .reto2:hover .reto2-foto img{transform:scale(1.04)}
 .ri .reto2--4 .reto2-foto img{object-fit:cover}
 
@@ -154,6 +155,11 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 @media(max-width:1000px){.ri .ev-4{grid-template-columns:1fr 1fr}}
 @media(max-width:900px){.ri .ev-3:not(.ev-4){grid-template-columns:1fr 1fr}.ri .ev-3:not(.ev-4) .evc:last-child{grid-column:1/-1}.ri .ev-par{grid-template-columns:1fr}}
 @media(max-width:640px){.ri .ev-3,.ri .ev-4{grid-template-columns:1fr}.ri .evc-foto{height:230px}.ri .evc-foto--contain{height:260px}}
+.ri .ri-resumen-cta{background:var(--bg-dark,#112E4D);color:#fff;text-align:center;padding:48px 0 56px}
+.ri .ri-resumen-cta h2{color:#fff;margin:0 0 8px}
+.ri .ri-resumen-cta p{margin:0 auto 18px;max-width:560px;color:#B9CADB}
+.ri .ri-resumen-btn{display:inline-block;background:#7ADAA5;color:#112E4D;font-weight:800;border-radius:99px;padding:13px 26px;text-decoration:none}
+.ri .ri-resumen-btn:hover{background:#fff}
 .ri .ptot{margin-top:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:30px 28px 26px}
 .ri .ptot-cab{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
 .ri .ptot-cab b{font-size:clamp(3.4rem,8vw,5.6rem);font-weight:900;line-height:1;color:var(--green-light)}
@@ -654,14 +660,12 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
     <p class="sub1"><b id="h-periodo"></b></p>
     <p>一年来，帮助自然疗愈</p>
     <div class="corte">数据更新至 <b id="h-corte"></b></div>
-    <a class="corte-link" href="/zh/impacto-resumen.html">用于申请的一页摘要 →</a>
   </div>
 </header>
 
 <nav class="ri-index" id="ri-index" aria-label="报告内容">
   <div class="ri-index-in">
     <a href="#inicio" data-s="inicio numeros">成果</a><a href="#historia" data-s="historia">全球挑战</a><a href="#territorio" data-s="territorio">区域</a><a href="#petalos" data-s="petalos">永续农业之花</a><a href="#evidencia" data-s="evidencia casos">证据</a><a href="#metodo" data-s="metodo">方法</a>
-    <a href="/zh/impacto-resumen.html" class="ri-index-res">一页摘要 →</a>
   </div>
 </nav>
 <a href="#ri-index" class="ri-top" id="ri-top" aria-label="返回报告目录">↑ 目录</a>
@@ -674,7 +678,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
     <div class="ptot reveal" id="ptot"></div>
 
     <h3 class="grp-t">我们触达了谁</h3>
-    <div class="grid-n grid-n--dos" id="grid-a"></div>
+    <div class="grid-n grid-n--3" id="grid-a" style="margin-top:14px"></div>
 
     <h3 class="grp-t">我们为他们做了什么</h3>
     <div class="grid-n grid-n--cuatro" id="grid-b"></div>
@@ -891,8 +895,13 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </div>
 </section>
 
-
-
+<section class="ri-resumen-cta" id="resumen">
+  <div class="wrap">
+    <h2>第一年摘要</h2>
+    <p>关键数据汇总在一页上。</p>
+    <a class="ri-resumen-btn" href="/zh/impacto-resumen.html">查看摘要 →</a>
+  </div>
+</section>
 
 </div>
 
@@ -968,7 +977,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=9"></script>
-  <script src="/js/impacto-datos.js?v=49"></script>
+  <script src="/js/impacto-datos.js?v=55"></script>
   <script src="/js/video-fondos.js?v=5"></script>
   <script src="/js/casos.js"></script>
   <script src="/js/gestor-trabajos.js?v=3"></script>
@@ -1002,7 +1011,7 @@ window.__DC=DC;
 
 const LN=k=>R.lineas.find(l=>l.key===k)||{realizados:0,nombre:'',clave:''};
 const PERS='<svg class="n-ico" viewBox="0 0 24 40" aria-hidden="true"><circle cx="12" cy="7" r="5.5"/><path d="M3 38V22.5a9 9 0 0 1 18 0V38z"/></svg>';
-const cuadro=([v,d,ti,i,p])=>`<div class="n${p?' n--pers n--p'+p:''}">${p?PERS:''}<b data-n="${v}" data-d="${d}">0</b><span>${ti}</span><i>${i}</i></div>`;
+const cuadro=([v,d,ti,i,p,suf])=>`<div class="n${p?' n--pers n--p'+p:''}">${p?PERS:''}<b data-n="${v}" data-d="${d}"${suf?` data-s="${suf}"`:''}>0</b><span>${ti}</span><i>${i}</i></div>`;
 const comunasN=new Set(R.lista_espacios.map(e=>e.comuna)).size;
 (function(){
  const imp=R.personas_impl,svc=R.personas_servicio,esp=R.personas_espacios,tot=R.personas;
@@ -1031,7 +1040,8 @@ $('grid-main').innerHTML=[
 $('grid-acc').innerHTML=[[R.acciones,0,t('Acciones regenerativas implementadas'),t('Camas de cultivo, compostaje, captación de agua, árboles, rutas y más.')]].map(cuadro).join('');
 $('grid-a').innerHTML=[
  [R.hogares,0,t('Hogares'),t('Casas y departamentos')],
- [R.organizaciones,0,t('Organizaciones'),t('Instituciones, centros comunitarios y escuelas')]
+ [R.organizaciones,0,t('Organizaciones'),t('Instituciones, centros comunitarios y escuelas')],
+ [R.pct_mujeres,0,t('Mujeres y niñas'),tf('{0} de {1} personas con género registrado (espacios acompañados y asesorías)',R.mujeres_total,R.personas_genero),0,'%']
 ].map(cuadro).join('');
 $('grid-b').innerHTML=[
  [LN('orientacion').realizados,0,t(LN('orientacion').nombre),t(LN('orientacion').clave)],
@@ -1146,7 +1156,7 @@ $('tabla-cuencas').innerHTML=`<thead><tr><th>${t('Cuenca')}</th><th>${t('Subcuen
 (function(){
   const P0=(R.petalos&&R.petalos[0])||{espacios_impl:0};
   const FUENTE=(x,u)=>`<a href="${u}" target="_blank" rel="noopener">${t(x)}</a>`;
-  const RETO_IMG=["images/desafios/clima.webp", "images/desafios/biodiversidad.webp", "images/desafios/contaminacion.webp", "images/desafios/lazos.webp", "images/desafios/nutricion.webp"];
+  const RETO_IMG=["images/desafios/clima-siembra.webp", "images/desafios/biodiversidad-abeja.webp", "images/desafios/contaminacion-compostaje.webp", "images/desafios/lazos.webp", "images/desafios/nutricion.webp"];
   $('retos').innerHTML=[
    [t('Cambio climático'),
     t('Las actividades humanas han calentado el planeta 1,1 °C respecto de 1850-1900. Con las políticas vigentes, el calentamiento superaría 1,5 °C este siglo.'),
@@ -1312,7 +1322,7 @@ florElegir(-1);
 const io=new IntersectionObserver(es=>es.forEach(e=>{
   if(!e.isIntersecting)return;const el=e.target;io.unobserve(el);
   const to=parseFloat(el.dataset.n),d=+(el.dataset.d||0),t0=performance.now();
-  (function f(t){const p=Math.min((t-t0)/1400,1);el.textContent=nf(to*(1-Math.pow(1-p,3)),d);if(p<1)requestAnimationFrame(f)})(t0);
+  (function f(t){const p=Math.min((t-t0)/1400,1);el.textContent=nf(to*(1-Math.pow(1-p,3)),d)+(el.dataset.s||'');if(p<1)requestAnimationFrame(f)})(t0);
 }),{threshold:.4});
 document.querySelectorAll('[data-n]').forEach(e=>io.observe(e));
 const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{threshold:.08});

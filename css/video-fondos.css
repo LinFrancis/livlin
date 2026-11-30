@@ -151,3 +151,27 @@ h2.tit-seccion.tit-seccion { text-align: center; }
 .hero-h1, .hero-lead { text-align: center; }
 .francis-cab .eyebrow { display: block; margin-bottom: 8px; }
 .francis-bio h2.tit-seccion.tit-seccion { text-align: left; } .francis-photo { object-position: 50% 50%; }
+
+/* Líneas de acción dentro de cada franja: se entienden como botones (fondo y borde al pasar el cursor) */
+.dim-hero-block .dim-lineas { gap: 6px; margin: 14px -14px 6px; }
+.dim-hero-block .dim-lineas a {
+  position: relative; padding: 10px 14px; border-radius: 14px; cursor: pointer;
+  background: rgba(255,255,255,.05); box-shadow: inset 0 0 0 1px rgba(255,255,255,.12);
+  transition: background .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.dim-hero-block .dim-lineas a:hover, .dim-hero-block .dim-lineas a:focus-visible {
+  transform: none; background: rgba(255,255,255,.20);
+  box-shadow: inset 0 0 0 1.5px var(--dim-accent, #fff), 0 6px 18px rgba(0,0,0,.25); outline: none;
+}
+.dim-hero-block .dim-lineas a:active { background: rgba(255,255,255,.28); }
+.dim-hero-block .dim-lineas + .dim-icon-list { margin-top: 20px; }
+
+/* Portada: «SANAR NATURALEZA» en una sola línea que se ajusta al ancho de su recuadro */
+.hero-glass { container-type: inline-size; align-self: stretch; }
+.hero-fullscreen .hero-glass .hero-h1 { white-space: nowrap; font-size: clamp(1.1rem, 7.6cqw, 3.4rem) !important; letter-spacing: -.01em; text-align: center; }
+.hero-glass .hero-lead { max-width: none; }
+.hero-fullscreen .hero-glass { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+.hero-fullscreen > .container { width: 100%; }
+.hero-fullscreen .hero-content-main { width: 100%; }
+@media (min-width: 901px) { .hero-fullscreen .hero-content-main { max-width: min(560px, 46vw); } }
+html, .hero-fullscreen .hero-glass, .hero-fullscreen .hero-glass .hero-h1 { -webkit-text-size-adjust: none; text-size-adjust: none; }
