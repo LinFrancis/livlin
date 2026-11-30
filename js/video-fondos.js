@@ -35,7 +35,7 @@
   if (!cont) return;
   var fr = cont.querySelector('iframe'), btn = cont.querySelector('.dim3d-activar');
   var quieto = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function cargar() { if (fr.getAttribute('src')) return; var u = fr.getAttribute('data-visor'); if (window.innerWidth <= 820) u = u.replace('zoom=0.85', 'zoom=1.15'); fr.src = u + (quieto ? '&giro=0' : '');
+  function cargar() { if (fr.getAttribute('src')) return; var u = fr.getAttribute('data-visor'); if (window.innerWidth <= 820) u = u.replace('zoom=1.1', 'zoom=1.3'); fr.src = u + (quieto ? '&giro=0' : '');
     fr.addEventListener('load', function () {            // el visor aparece sobre la imagen fija solo cuando ya dibujó el modelo
       var t0 = Date.now();
       (function esperar() {

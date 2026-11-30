@@ -41,7 +41,7 @@
 
   box.innerHTML =
     '<div class="mide-card">' +
-      '<div class="mide-tit">Ejemplo con la plataforma de LivLin · Flor de la Permacultura de ' + R.espacios_diag + ' espacios</div>' + svg +
+      svg +
       '<div class="mide-cap" id="mideCap" aria-hidden="true"></div>' +
       '<div class="mide-leyenda"><span><i style="background:rgba(255,255,255,.8)"></i>Observadas</span><span><i style="background:#7ADAA5"></i>Implementadas</span><span><i class="d"></i>Proyectadas</span></div>' +
     '</div>';

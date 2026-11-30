@@ -4130,8 +4130,12 @@ html.js-ready .fade-in.visible {
 }
 
 .footer-logo img {
-  height: 36px;
+  height: 84px;
   width: auto;
+  background: #fff;
+  padding: 10px 18px;
+  border-radius: 16px;
+  box-sizing: content-box;
 }
 
 /* ==========================================================
@@ -8462,3 +8466,36 @@ body.lb-lock {
   body .calendly-float { width: 42px; height: 42px; bottom: 72px; right: 16px; }
   body .calendly-float svg { width: 22px; height: 22px; }
 }
+
+/* ---------- Menú «Líneas de acción» en tres ejes (panel ancho, todo a la vista) ---------- */
+.nav-item-dropdown.mega-parent { position: static; }
+.nav-item-dropdown.mega-parent::after { display: none; }
+@media (min-width: 901px) {
+  .dropdown-mega { position: absolute; top: 100%; left: 50%; width: min(1000px, 94vw); min-width: 0; padding: 22px 26px 14px; display: none; grid-template-columns: repeat(3, 1fr); gap: 8px 28px; border-radius: 0 0 var(--radius) var(--radius); transform: translateX(-50%) !important; }
+  .nav-item-dropdown.mega-parent:not(.open) .dropdown-mega { display: none !important; }
+  .nav-item-dropdown.mega-parent.open .dropdown-mega { display: grid !important; opacity: 1; pointer-events: auto; }
+  .dropdown-mega::before { display: none; }
+}
+.dropdown-mega .mega-col { display: block; width: auto; }
+.dropdown-mega .mega-col > ul { list-style: none; margin: 0; padding: 0; }
+.dropdown-mega .mega-eje { display: block; font: 800 .74rem/1.2 'Montserrat', sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--eje, var(--teal)); padding: 0 0 8px; margin-bottom: 4px; border-bottom: 3px solid var(--eje, var(--teal)); }
+.dropdown-mega .mega-col a { padding: 9px 4px !important; }
+.dropdown-mega .mega-col a b { display: block; font: 700 .92rem/1.3 'Montserrat', sans-serif; color: var(--text); }
+.dropdown-mega .mega-col a span { display: block; margin-top: 2px; font-size: .8rem; line-height: 1.4; color: var(--text-light, #5d6b66); font-weight: 400; }
+.dropdown-mega .mega-sub a { padding: 2px 4px 8px 14px !important; }
+.dropdown-mega .mega-sub a b { font-weight: 600; font-size: .84rem; }
+.dropdown-mega .mega-todos { grid-column: 1 / -1; border-top: 1px solid var(--border); margin-top: 6px; padding-top: 4px; text-align: center; }
+.dropdown-mega .mega-todos a { text-align: center; font-weight: 700; color: var(--teal) !important; width: auto; display: inline-block; }
+@media (max-width: 900px) {
+  .dropdown-mega { max-height: none; padding: 6px 0 6px 12px; }
+  .dropdown-mega .mega-col { margin-bottom: 8px; }
+  .dropdown-mega .mega-col a span { display: none; }
+  .dropdown-mega .mega-eje { text-align: left; margin-top: 10px; padding-bottom: 6px; }
+  .dropdown-mega .mega-col a { padding: 10px 2px !important; }
+  .dropdown-mega .mega-todos { text-align: left; }
+  .dropdown-mega .mega-todos a { padding-left: 2px !important; }
+}
+.footer-col li.foot-eje { margin: 14px 0 4px; font: 800 .68rem/1.2 'Montserrat', sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--eje, #7ADAA5); }
+.footer-col li.foot-eje:first-child { margin-top: 0; }
+
+.nav-item-dropdown.mega-parent.open > a::after { opacity: 1; transform: rotate(180deg); }

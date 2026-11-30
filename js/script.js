@@ -60,6 +60,22 @@
     });
   }
 
+  // --- Menú «Líneas de acción» (escritorio): se abre al pasar el mouse, con un respiro al salir para poder llegar al panel ---
+  document.querySelectorAll('.nav-item-dropdown.mega-parent').forEach(function (li) {
+    var t = null, link = li.querySelector(':scope > a');
+    var abrir = function () { clearTimeout(t); li.classList.add('open'); };
+    var cerrar = function () { clearTimeout(t); t = setTimeout(function () { li.classList.remove('open'); }, 350); };
+    li.addEventListener('mouseenter', abrir);
+    li.addEventListener('mouseleave', cerrar);
+    li.addEventListener('focusin', abrir);
+    li.addEventListener('focusout', cerrar);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') li.classList.remove('open'); });
+    // en escritorio, el clic sobre «Líneas de acción» abre o cierra el panel en vez de saltar por la página
+    if (link) link.addEventListener('click', function (e) {
+      if (window.innerWidth > 900) { e.preventDefault(); li.classList.toggle('open'); }
+    });
+  });
+
   // --- Fade-in — progressive enhancement ---
   var fadeItems = Array.from(document.querySelectorAll('.fade-in'));
   if (!fadeItems.length) return;
