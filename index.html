@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/styles.css?v=20">
+  <link rel="stylesheet" href="/css/styles.css?v=30">
   <link rel="stylesheet" href="/css/video-fondos.css?v=15">
   <link rel="stylesheet" href="/css/mide-impacto.css?v=5">
   <link rel="stylesheet" href="/css/cecosf-showcase.css?v=1">
@@ -290,8 +290,8 @@
 
     /* Líneas de acción dentro de cada franja */
     .dim-lineas { list-style: none; padding: 0; margin: 20px 0 6px; display: flex; flex-direction: column; gap: 14px; }
-    .dim-lineas a { display: block; text-decoration: none; color: #fff; padding-left: 14px; border-left: 3px solid var(--dim-accent, #7FC93C); text-shadow: 0 1px 8px rgba(0,0,0,0.5); transition: padding-left .2s ease; }
-    .dim-lineas a:hover, .dim-lineas a:focus-visible { padding-left: 20px; }
+    .dim-lineas a { display: block; text-decoration: none; color: #fff; padding-left: 0; text-shadow: 0 1px 8px rgba(0,0,0,0.5); transition: transform .2s ease; }
+    .dim-lineas a:hover, .dim-lineas a:focus-visible { transform: translateX(4px); }
     .dim-lineas b { display: block; font-family: 'Montserrat', sans-serif; font-size: 1rem; font-weight: 800; line-height: 1.3; }
     .dim-lineas b em { font-style: normal; font-size: .68rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; background: var(--dim-accent, #7FC93C); color: #fff; padding: 2px 8px; border-radius: 99px; margin-left: 8px; vertical-align: middle; text-shadow: none; }
     .dim-lineas span { display: block; margin-top: 3px; font-size: .88rem; line-height: 1.45; color: rgba(255,255,255,0.88); }
@@ -1153,7 +1153,8 @@
             <li><a href="/servicios/conversacion-orientacion.html">Asesoría gratuita online</a></li>
             <li><a href="/servicios/visita-diagnostica.html">Visita diagnóstica</a></li>
             <li><a href="/servicios/diseno-regenerativo.html">Diseño regenerativo</a></li>
-            <li><a href="/servicios/huerto-urbano.html">Huerta agroecológica urbana</a></li>
+            <li><a href="/servicios/huerto-urbano.html">Huerta Agroecológica</a></li>
+            <li class="dd-sub"><a href="/servicios/bancales-autorregantes.html" style="padding-left:26px;font-size:.92em;opacity:.92;white-space:nowrap">↳ Bancales autorregantes</a></li>
             <li><a href="/servicios/educacion-ambiental.html">Educación ambiental</a></li>
             <li><a href="/servicios/facilitacion-organizacional.html">Facilitación organizacional</a></li>
             <li><a href="/servicios/monitoreo.html">Monitoreo, evaluación y aprendizaje (MEL)</a></li>
@@ -1173,7 +1174,7 @@
         <li><a href="/impacto.html">Impacto</a></li>
         <li><a href="#descarga">Recursos</a></li>
         <li><a href="/contacto.html" class="nav-cta-green">Contacto</a></li>
-        <li><a href="https://livlin.streamlit.app/" target="_blank" rel="noopener" class="nav-cta-platform">Acceso Miembros</a></li>
+        <li><a href="https://livlin.streamlit.app/" target="_blank" rel="noopener" class="nav-cta-platform">Acceso a la plataforma</a></li>
       </ul>
     </div>
   </nav>
@@ -1209,7 +1210,7 @@
         <ul class="dim-lineas">
           <li><a href="/servicios/conversacion-orientacion.html"><b>Asesoría gratuita online <em>Gratis</em></b><span>Respondemos tus dudas y buscamos la mejor forma de que logres aquello que estás buscando para vivir mejor en tu espacio.</span></a></li>
           <li><a href="/servicios/visita-diagnostica.html"><b>Visita diagnóstica</b><span>Visitamos tu espacio, leemos sus patrones naturales e identificamos oportunidades que conectan el lugar con los propósitos del grupo.</span></a></li>
-          <li><a href="/servicios/educacion-ambiental.html"><b>Educación ambiental</b><span>Oportunidades de aprendizaje para adultos e infancias.</span></a></li>
+          <li><a href="/servicios/educacion-ambiental.html"><b>Educación ambiental</b><span>Oportunidades de aprendizaje para personas adultas e infancias.</span></a></li>
           <li><a href="/servicios/facilitacion-organizacional.html"><b>Facilitación organizacional</b><span>Acompañamos a grupos humanos en sus procesos inspirados en buen vivir.</span></a></li>
         </ul>
         <div class="dim-links-row"><a href="/servicios.html" class="dim-link">Ver todos los servicios →</a></div>
@@ -1234,7 +1235,7 @@
       </div>
       <div class="dim-hero-content">
         <ul class="dim-lineas">
-          <li><a href="/servicios/huerto-urbano.html"><b>Huerta agroecológica urbana</b><span>Cultiva tu alimento sin tóxicos, nutriendo el suelo vivo del cual todo depende. Agroecología para todos los espacios.</span></a></li>
+          <li><a href="/servicios/huerto-urbano.html"><b>Huerta Agroecológica</b><span>Cultiva tu alimento sin tóxicos, nutriendo el suelo vivo del cual todo depende. Agroecología para todos los espacios.</span></a></li>
           <li><a href="/servicios/diseno-regenerativo.html"><b>Diseño regenerativo</b><span>Estudia los patrones de la naturaleza en tu espacio, mapea, define zonas, identifica el potencial del lugar, elabora un plan de acción.</span></a></li>
         </ul>
         <ul class="dim-icon-list two-col">
@@ -1248,7 +1249,7 @@
           <li><img src="/images/icons/sun.svg" class="dim-icon" alt=""><span>Energía solar</span></li>
           <li><img src="/images/icons/leaf.svg" class="dim-icon" alt=""><span>Sombrear y refrescar</span></li>
         </ul>
-        <a href="#contacto-wa" class="dim-btn">Hazlo con nosotros →</a>
+        <a href="#contacto-wa" class="dim-btn">Hazlo con LivLin →</a>
       </div>
       </div><!-- /dim3d-cuerpo -->
     </div>
@@ -1258,8 +1259,9 @@
       <div class="mide-visual" id="mideVisual" role="img" aria-label="Flor de la Permacultura con las acciones observadas, implementadas y proyectadas, y las cifras clave del primer año"></div>
       <div class="dim-hero-content">
         <h2 class="dim-titulo">MIDE TU IMPACTO</h2>
+        <p class="dim-sub">Medir ayuda a decidir mejor, aprender de lo que resulta y mostrar lo que lograste.</p>
         <ul class="dim-lineas">
-          <li><a href="/servicios/monitoreo.html"><b>Monitoreo, evaluación y aprendizaje (MEL)</b><span>Plataforma colaborativa para acompañar el avance de tu proyecto.</span></a></li>
+          <li><a href="/servicios/monitoreo.html"><b>Monitoreo, evaluación y aprendizaje (MEL)</b><span>Metodologías para acompañar el avance de tu proyecto, aprender de sus resultados y mostrarlos.</span></a></li>
           <li><a href="/servicios/soluciones-digitales.html"><b>Desarrollo de soluciones digitales</b><span>Soluciones digitales a medida para destrabar procesos humanos.</span></a></li>
         </ul>
         <a href="#contacto-wa" class="dim-btn">Desarrollémoslo paso a paso →</a>
@@ -1439,7 +1441,8 @@
             <li><a href="/servicios/conversacion-orientacion.html">Asesoría gratuita online</a></li>
             <li><a href="/servicios/visita-diagnostica.html">Visita diagnóstica</a></li>
             <li><a href="/servicios/diseno-regenerativo.html">Diseño regenerativo</a></li>
-            <li><a href="/servicios/huerto-urbano.html">Huerta agroecológica urbana</a></li>
+            <li><a href="/servicios/huerto-urbano.html">Huerta Agroecológica</a></li>
+            <li class="dd-sub"><a href="/servicios/bancales-autorregantes.html" style="padding-left:26px;font-size:.92em;opacity:.92;white-space:nowrap">↳ Bancales autorregantes</a></li>
             <li><a href="/servicios/educacion-ambiental.html">Educación ambiental</a></li>
             <li><a href="/servicios/facilitacion-organizacional.html">Facilitación organizacional</a></li>
             <li><a href="/servicios/monitoreo.html">Monitoreo y evaluación</a></li>
@@ -1484,10 +1487,10 @@
   </button>
 
   <script src="/js/script.js?v=7"></script>
-  <script src="/js/impacto-datos.js?v=48"></script>
+  <script src="/js/impacto-datos.js?v=49"></script>
   <script src="/js/impacto-geo.js?v=1"></script>
-  <script src="/js/espacios-impacto.js?v=11"></script>
-  <script src="/js/mide-impacto.js?v=4"></script>
+  <script src="/js/espacios-impacto.js?v=12"></script>
+  <script src="/js/mide-impacto.js?v=5"></script>
   <script src="/js/mapa-inicio.js?v=6"></script>
   <script src="/js/cecosf-showcase.js?v=1"></script>
   <script src="/js/flyer-popup.js?v=3"></script>

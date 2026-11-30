@@ -13,7 +13,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/styles.css?v=19">
+  <link rel="stylesheet" href="/css/styles.css?v=30">
+  <link rel="stylesheet" href="/css/servicio-nuevo.css?v=11">
   <link rel="stylesheet" href="/css/video-fondos.css?v=5">
   <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
   <style>
@@ -146,7 +147,8 @@
             <li><a href="/servicios/conversacion-orientacion.html">Asesoría gratuita online</a></li>
             <li><a href="/servicios/visita-diagnostica.html">Visita diagnóstica</a></li>
             <li><a href="/servicios/diseno-regenerativo.html">Diseño regenerativo</a></li>
-            <li><a href="/servicios/huerto-urbano.html">Huerta agroecológica urbana</a></li>
+            <li><a href="/servicios/huerto-urbano.html">Huerta Agroecológica</a></li>
+            <li class="dd-sub"><a href="/servicios/bancales-autorregantes.html" style="padding-left:26px;font-size:.92em;opacity:.92;white-space:nowrap">↳ Bancales autorregantes</a></li>
             <li><a href="/servicios/educacion-ambiental.html">Educación ambiental</a></li>
             <li><a href="/servicios/facilitacion-organizacional.html">Facilitación organizacional</a></li>
             <li><a href="/servicios/monitoreo.html">Monitoreo, evaluación y aprendizaje (MEL)</a></li>
@@ -166,7 +168,7 @@
         <li><a href="/impacto.html">Impacto</a></li>
         <li><a href="/index.html#descarga">Recursos</a></li>
         <li><a href="/contacto.html" class="nav-cta-green">Contacto</a></li>
-        <li><a href="https://livlin.streamlit.app/" target="_blank" rel="noopener" class="nav-cta-platform">Acceso Miembros</a></li>
+        <li><a href="https://livlin.streamlit.app/" target="_blank" rel="noopener" class="nav-cta-platform">Acceso a la plataforma</a></li>
       </ul>
     </div>
   </nav>
@@ -181,7 +183,7 @@
   </nav>
 
   <!-- HERO -->
-  <section class="service-hero-bg" style="background-image: url('/images/casos_reales/08_Depto_Providencia/01_collage_01.webp');">
+  <section class="service-hero-bg" style="background-image: url('/images/cecosf/huerta-hoy.webp'); background-position: center 38%;">
     <div class="container">
       <div class="hero-content fade-in" style="max-width: 820px;">
         <span class="eyebrow">Diseño Regenerativo</span>
@@ -204,7 +206,7 @@
 
   <!-- FRASES (sobre imagen) -->
   <section class="frase-band">
-    <img class="frase-band-img" src="/images/casos_reales/08_Depto_Providencia/02_diseno_antes_despues.png" alt="Diseño regenerativo de un espacio">
+    <img class="frase-band-img" src="/images/cecosf/huerta-antes.webp" alt="El espacio antes del diseño: césped y fachada del CECOSF" loading="lazy" decoding="async">
     <div class="frase-band-scrim"></div>
     <div class="container frase-band-content fade-in">
       <p>El diseño regenerativo es un proceso de indagación de oportunidades cuando conectan propósitos y la esencia del lugar</p>
@@ -212,15 +214,15 @@
   </section>
 
   <section class="frase-band">
-    <img class="frase-band-img" src="/images/hero/hero_manos_tierra.png" alt="Manos cuidando la tierra">
+    <img class="frase-band-img" src="/images/diseno_bandas/abeja-flor.webp" alt="Abeja sobre una flor amarilla" loading="lazy" decoding="async">
     <div class="frase-band-scrim"></div>
     <div class="container frase-band-content fade-in">
       <p>Permite diseñar las condiciones que favorecen la salud de la comunidad de la vida</p>
     </div>
   </section>
 
-  <section class="frase-band">
-    <img class="frase-band-img" src="/images/diseño/Carrusel Ejemplo/01_portada.webp" alt="Plan maestro regenerativo">
+  <section class="frase-band frase-band--izq">
+    <img class="frase-band-img" src="/images/diseno_bandas/plan-maestro-3d.webp" alt="Plan maestro en 3D: cuatro camas, jardín medicinal y compostera, con el recorrido del sol" loading="lazy" decoding="async">
     <div class="frase-band-scrim"></div>
     <div class="container frase-band-content fade-in">
       <p>Un plan maestro para avanzar con claridad de aquí al futuro</p>
@@ -297,11 +299,7 @@
         <h2 id="dron-titulo">Tu plan maestro,<br>visto desde arriba</h2>
         <p>Al solicitar un plan maestro, puedes sumar un servicio de dron: una mirada aérea del terreno completo, para leer sus zonas, caminos, sombras y vegetación antes de diseñar, y para mostrar cómo cambia después.</p>
       </div>
-      <div class="dron-fila">
-        <figure class="dron-clip">
-          <div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/aucca-agosto-2026.jpg" data-src="/videos/drone/aucca-agosto-2026.mp4"></video></div>
-          <figcaption><strong>Aucca biocasa comunitaria</strong><span>Casa, domo y huerto vistos desde arriba</span></figcaption>
-        </figure>
+      <div class="dron-fila" style="grid-template-columns:repeat(2,minmax(0,300px));justify-content:center;">
         <figure class="dron-clip">
           <div class="dron-marco"><video muted playsinline preload="none" disablepictureinpicture tabindex="-1" aria-hidden="true" poster="/videos/drone/san-sebastian-dji0007.jpg" data-src="/videos/drone/san-sebastian-dji0007.mp4"></video></div>
           <figcaption><strong>San Sebastián</strong><span>La costa y el borde del terreno</span></figcaption>
@@ -386,7 +384,8 @@
             <li><a href="/servicios/conversacion-orientacion.html">Asesoría gratuita online</a></li>
             <li><a href="/servicios/visita-diagnostica.html">Visita diagnóstica</a></li>
             <li><a href="/servicios/diseno-regenerativo.html">Diseño regenerativo</a></li>
-            <li><a href="/servicios/huerto-urbano.html">Huerta agroecológica urbana</a></li>
+            <li><a href="/servicios/huerto-urbano.html">Huerta Agroecológica</a></li>
+            <li class="dd-sub"><a href="/servicios/bancales-autorregantes.html" style="padding-left:26px;font-size:.92em;opacity:.92;white-space:nowrap">↳ Bancales autorregantes</a></li>
             <li><a href="/servicios/educacion-ambiental.html">Educación ambiental</a></li>
             <li><a href="/servicios/facilitacion-organizacional.html">Facilitación organizacional</a></li>
             <li><a href="/servicios/monitoreo.html">Monitoreo y evaluación</a></li>
@@ -430,6 +429,7 @@
   </button>
 
   <script src="/js/script.js?v=7"></script>
+  <script src="/js/servicio-nuevo.js?v=9"></script>
   <script src="/js/casos.js?v=1"></script>
   <script src="/js/carousel.js?v=2"></script>
   <script src="https://assets.calendly.com/assets/external/widget.js" async></script>

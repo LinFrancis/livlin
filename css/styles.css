@@ -379,13 +379,11 @@ section {
   text-align: left;
   font-weight: 400;
   transition: var(--transition);
-  border-left: 3px solid transparent;
 }
 
 .dropdown-menu a:hover {
   background: linear-gradient(90deg, rgba(122, 218, 165, 0.12), transparent);
   color: var(--teal) !important;
-  border-left-color: var(--teal);
 }
 
 .dropdown-menu a::after {
@@ -444,7 +442,6 @@ section {
     box-shadow: none;
     border: none;
     background: rgba(35, 155, 167, 0.06);
-    border-left: 3px solid var(--green-light);
     padding: 6px 0 6px 16px;
     margin: 4px 0 8px;
     min-width: auto;

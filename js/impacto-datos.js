@@ -153,7 +153,7 @@ window.REPORTE = {
   },
   {
    "key": "huerto",
-   "nombre": "Huerta agroecológica urbana",
+   "nombre": "Huerta Agroecológica",
    "realizados": 12,
    "clave": "34,4 m² de cultivo agroecológico urbano · 6 árboles frutales",
    "desc": "Asesoría e implementación de huerta agroecológica y tecnologías apropiadas para tu espacio.",
@@ -636,15 +636,15 @@ window.REPORTE = {
    ],
    "top_pot": [
     {
-     "accion": "Huertos en macetas recicladas",
-     "n": 9
-    },
-    {
      "accion": "Jardines comestibles en patios pequeños",
      "n": 9
     },
     {
-     "accion": "Jardines para abejas nativas",
+     "accion": "Huertos en macetas recicladas",
+     "n": 9
+    },
+    {
+     "accion": "Huertos verticales en muros o cercos",
      "n": 8
     }
    ],
@@ -678,6 +678,10 @@ window.REPORTE = {
      "n": 2
     },
     {
+     "accion": "Cobertura del suelo con residuos orgánicos",
+     "n": 1
+    },
+    {
      "accion": "Habilitación de la jardinera de cultivo con hortalizas",
      "n": 1
     },
@@ -686,15 +690,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Cobertura del suelo con residuos orgánicos",
-     "n": 1
-    },
-    {
      "accion": "Mantención del patio ordenado",
      "n": 1
     },
     {
-     "accion": "Habilitación de cama de cultivo pequeña (97 cm × 40 cm)",
+     "accion": "Espacio habilitado para cultivar girasoles",
      "n": 1
     }
    ],
@@ -1624,7 +1624,7 @@ window.REPORTE = {
      "n": 4
     },
     {
-     "accion": "Diseño solar pasivo",
+     "accion": "Patios interiores con vegetación",
      "n": 4
     }
    ],
@@ -1652,19 +1652,19 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Escaleras y senderos con materiales reutilizados",
-     "n": 1
-    },
-    {
      "accion": "Construcción con materiales reciclados",
      "n": 1
     },
     {
-     "accion": "Jardines verticales comestibles",
+     "accion": "Escaleras y senderos con materiales reutilizados",
      "n": 1
     },
     {
      "accion": "Balcones verdes",
+     "n": 1
+    },
+    {
+     "accion": "Jardines verticales comestibles",
      "n": 1
     }
    ],
@@ -2005,7 +2005,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Deshidratación solar",
+     "accion": "Reciclaje",
      "n": 1
     },
     {
@@ -2013,7 +2013,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Reciclaje",
+     "accion": "Deshidratación solar",
      "n": 1
     },
     {
@@ -2354,21 +2354,21 @@ window.REPORTE = {
      "n": 3
     },
     {
-     "accion": "Intercambio de plantas",
+     "accion": "Talleres de huertos urbanos",
      "n": 3
     }
    ],
    "top_pot": [
     {
-     "accion": "Redes de huertos urbanos",
-     "n": 9
-    },
-    {
      "accion": "Talleres de huertos urbanos",
      "n": 9
     },
     {
-     "accion": "Practicar agroecología",
+     "accion": "Redes de huertos urbanos",
+     "n": 9
+    },
+    {
+     "accion": "Talleres de agroecología urbana",
      "n": 8
     }
    ],
@@ -2996,11 +2996,11 @@ window.REPORTE = {
      "n": 7
     },
     {
-     "accion": "Reparación de objetos",
+     "accion": "Evitar plásticos de un solo uso",
      "n": 4
     },
     {
-     "accion": "Evitar plásticos de un solo uso",
+     "accion": "Reparación de objetos",
      "n": 4
     }
    ],

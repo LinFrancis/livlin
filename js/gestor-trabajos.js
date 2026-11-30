@@ -37,7 +37,7 @@
   ];
   var TIPO_NOMBRE = {}; TIPOS.forEach(function (t) { TIPO_NOMBRE[t[0]] = t[1]; });
   var SERVICIOS = [
-    ['todos', t('Todos los servicios')], ['diseno', t('Diseño regenerativo')], ['huerto', t('Huerta agroecológica urbana')],
+    ['todos', t('Todos los servicios')], ['diseno', t('Diseño regenerativo')], ['huerto', t('Huerta Agroecológica')],
     ['educacion', t('Educación ambiental')], ['mel', t('Monitoreo, evaluación y aprendizaje (MEL)')], ['digital', t('Soluciones digitales')]
   ];
   var ORDEN = ['cecosf', 'aucca', 'rendebu', 'javiera_francis', 'lavaseco', 'nova', 'escuela', 'andrea_felipe',

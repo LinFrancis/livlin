@@ -19,7 +19,7 @@
   if (m) {
     var items = [
       [nf(R.espacios), 'Proyectos'],
-      [nf(R.personas_espacios), 'Personas beneficiarias: espacios acompañados'],
+      [nf(R.personas), 'Personas beneficiarias en total'],
       [nf(R.personas_impl), 'Personas beneficiarias: Etapa Implementación'],
       [nf1(R.cultivo.nuevo_m2) + ' m²', 'Cultivo agroecológico urbano implementado']
     ];
@@ -48,7 +48,7 @@
       texto: 'Diseño de huertas pedagógicas con lectura del sol y del suelo, listado de siembra por estación y material educativo.' },
     { id: 'comunidades', nombre: 'Edificios, comunidades y terrenos', tipos: ['Comunidad / copropiedad', 'Terreno urbano en recuperación', 'Ecobarrio / terreno subdividido'],
       img: 'images/casos_reales/07_Edificio_Nova/01_nova.webp', pos: 'center',
-      texto: 'Áreas comunes y terrenos poco usados que se activan para cultivar, compartir saberes y fortalecer el vínculo entre vecinos.' }
+      texto: 'Áreas comunes y terrenos poco usados que se activan para cultivar, compartir saberes y fortalecer el vínculo vecinal.' }
   ];
 
   // ---- Filtro de casos (Hogares / Organizaciones / Educación / Internacional)

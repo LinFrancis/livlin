@@ -13,7 +13,7 @@
     {
       id: 'rendebu', name: 'Rende Bú Café', location: 'Providencia',
       cats: ['diseno', 'huerto'], service: 'Diseño Regenerativo · Huerta Agroecológica',
-      desc: 'Transformamos espacios disponibles del café en áreas productivas para el cultivo agroecológico de alimentos, integrando huertas en patios, macetas y sectores exteriores. Lo que comenzó como una prueba se convirtió en una nueva etapa de inversión e infraestructura para fortalecer el carácter sostenible del proyecto. Hoy clientes y trabajadores conviven diariamente con cultivos comestibles que inspiran nuevas formas de relacionarse con la alimentación y la ciudad.',
+      desc: 'Transformamos espacios disponibles del café en áreas productivas para el cultivo agroecológico de alimentos, integrando huertas en patios, macetas y sectores exteriores. Lo que comenzó como una prueba se convirtió en una nueva etapa de inversión e infraestructura para fortalecer el carácter sostenible del proyecto. Hoy la clientela y el personal conviven diariamente con cultivos comestibles que inspiran nuevas formas de relacionarse con la alimentación y la ciudad.',
       images: ['images/casos_reales/01_rendebu/01_antes_despues_muroverde.webp', 'images/casos_reales/01_rendebu/02_antes_despues_terraza.webp'],
       video: ''
     },
@@ -34,7 +34,7 @@
     {
       id: 'lavaseco', name: 'Lavaseco Florencia', location: 'Providencia',
       cats: ['huerto'], service: 'Huerta Agroecológica',
-      desc: 'Convertimos un espacio exterior subutilizado en una huerta agroecológica visible desde la calle. La experiencia demostró que es posible cultivar alimentos agroecológicos en entornos urbanos altamente transitados, generando bienestar para quienes trabajan en el lugar y despertando la curiosidad de vecinos y clientes que observan el crecimiento de la huerta día a día.',
+      desc: 'Convertimos un espacio exterior subutilizado en una huerta agroecológica visible desde la calle. La experiencia demostró que es posible cultivar alimentos agroecológicos en entornos urbanos altamente transitados, generando bienestar para quienes trabajan en el lugar y despertando la curiosidad del vecindario y la clientela que observan el crecimiento de la huerta día a día.',
       images: ['images/casos_reales/04_Lavaseco/01_lavaseco_antes_despues.webp'],
       video: 'https://www.instagram.com/p/DY3piY0O94e/'
     },
@@ -55,7 +55,7 @@
     {
       id: 'nova', name: 'Edificio Nova', location: 'Providencia',
       cats: ['diseno', 'huerto'], service: 'Diseño Regenerativo · Huerto Comunitario',
-      desc: 'Activamos espacios comunitarios del edificio para el cultivo agroecológico de alimentos y el fortalecimiento de los vínculos entre vecinos. La iniciativa permitió transformar áreas poco utilizadas en lugares productivos, compartir plantas y conocimientos, y abrir nuevas conversaciones sobre sustentabilidad y vida comunitaria.',
+      desc: 'Activamos espacios comunitarios del edificio para el cultivo agroecológico de alimentos y el fortalecimiento de los vínculos vecinales. La iniciativa permitió transformar áreas poco utilizadas en lugares productivos, compartir plantas y conocimientos, y abrir nuevas conversaciones sobre sustentabilidad y vida comunitaria.',
       images: ['images/casos_reales/07_Edificio_Nova/01_nova.webp'],
       video: 'https://www.instagram.com/p/DYzTwbgR7Na/'
     },

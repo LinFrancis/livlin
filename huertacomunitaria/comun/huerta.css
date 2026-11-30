@@ -25,7 +25,7 @@
 .huerta-sec li { margin-bottom: 6px; }
 .huerta-sec a { color: var(--teal-dark); text-decoration: underline; text-underline-offset: 3px; }
 .huerta-sec img { border-radius: var(--radius-sm); }
-.huerta-sec blockquote { margin: 16px 0; padding: 4px 18px; border-left: 4px solid var(--green-light); color: var(--text-soft); }
+.huerta-sec blockquote { margin: 16px 0; padding: 14px 18px; background: rgba(122, 218, 165, 0.12); border-radius: 12px; color: var(--text-soft); }
 .huerta-sec code { background: #eef1f0; padding: 1px 6px; border-radius: 5px; font-size: .92em; }
 .huerta-sec hr { border: 0; border-top: 1px solid var(--border); margin: 28px 0; }
 
