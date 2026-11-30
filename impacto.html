@@ -982,10 +982,10 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=9"></script>
-  <script src="/js/impacto-datos.js?v=59"></script>
+  <script src="/js/impacto-datos.js?v=60"></script>
   <script src="/js/video-fondos.js?v=5"></script>
-  <script src="/js/casos.js"></script>
-  <script src="/js/gestor-trabajos.js?v=3"></script>
+  <script src="/js/casos.js?v=2"></script>
+  <script src="/js/gestor-trabajos.js?v=4"></script>
   <script src="/js/impacto-geo.js?v=1"></script>
   <script>
 const R=window.REPORTE, G=window.GEO;
@@ -1161,7 +1161,7 @@ $('tabla-cuencas').innerHTML=`<thead><tr><th>${t('Cuenca')}</th><th>${t('Subcuen
 (function(){
   const P0=(R.petalos&&R.petalos[0])||{espacios_impl:0};
   const FUENTE=(x,u)=>`<a href="${u}" target="_blank" rel="noopener">${t(x)}</a>`;
-  const RETO_IMG=["images/desafios/clima-siembra.webp", "images/desafios/biodiversidad-abeja.webp", "images/desafios/contaminacion-compostaje.webp", "images/desafios/lazos.webp", "images/desafios/nutricion.webp"];
+  const RETO_IMG=["/images/desafios/clima-siembra.webp", "/images/desafios/biodiversidad-abeja.webp", "/images/desafios/contaminacion-compostaje.webp", "/images/desafios/lazos.webp", "/images/desafios/nutricion.webp"];
   $('retos').innerHTML=[
    [t('Cambio climático'),
     t('Las actividades humanas han calentado el planeta 1,1 °C respecto de 1850-1900. Con las políticas vigentes, el calentamiento superaría 1,5 °C este siglo.'),

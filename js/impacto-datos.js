@@ -622,7 +622,7 @@ window.REPORTE = {
    "espacios_pot": 19,
    "espacios_impl": 14,
    "acciones_obs": 121,
-   "acciones_pot": 331,
+   "acciones_pot": 329,
    "acciones_impl": 68,
    "top_obs": [
     {
@@ -686,19 +686,19 @@ window.REPORTE = {
      "n": 3
     },
     {
-     "accion": "Reproducción de especies vegetales",
-     "n": 2
-    },
-    {
      "accion": "Compostera doméstica",
      "n": 2
     },
     {
-     "accion": "Jardines medicinales urbanos",
+     "accion": "Reproducción de especies vegetales",
      "n": 2
     },
     {
      "accion": "Corredores de polinizadores",
+     "n": 2
+    },
+    {
+     "accion": "Jardines medicinales urbanos",
      "n": 2
     }
    ],
@@ -1024,6 +1024,24 @@ window.REPORTE = {
      ]
     },
     {
+     "a": "Espacio habilitado para cultivar girasoles",
+     "o": 0,
+     "p": 2,
+     "i": 1,
+     "esp": [
+      "Hogar en Maipú"
+     ]
+    },
+    {
+     "a": "Trasplante de flores a las camas de cultivo",
+     "o": 1,
+     "p": 1,
+     "i": 1,
+     "esp": [
+      "Hogar en Maipú"
+     ]
+    },
+    {
      "a": "Cobertura del suelo con residuos orgánicos",
      "o": 0,
      "p": 1,
@@ -1033,7 +1051,25 @@ window.REPORTE = {
      ]
     },
     {
-     "a": "Espacio habilitado para cultivar girasoles",
+     "a": "Compostaje sin lombrices",
+     "o": 0,
+     "p": 1,
+     "i": 1,
+     "esp": [
+      "Hogar en Santo Domingo"
+     ]
+    },
+    {
+     "a": "Habilitación de cama de cultivo grande (3 m × 1,2 m)",
+     "o": 0,
+     "p": 1,
+     "i": 1,
+     "esp": [
+      "Hogar en Maipú"
+     ]
+    },
+    {
+     "a": "Habilitación de cama de cultivo pequeña (97 cm × 40 cm)",
      "o": 0,
      "p": 1,
      "i": 1,
@@ -1069,57 +1105,21 @@ window.REPORTE = {
      ]
     },
     {
+     "a": "Limpieza de microplásticos en la zona de cultivo (mulch de una intervención anterior)",
+     "o": 0,
+     "p": 1,
+     "i": 1,
+     "esp": [
+      "Hogar en Maipú"
+     ]
+    },
+    {
      "a": "Restauración de quebrada o corredor ripariano",
      "o": 0,
      "p": 1,
      "i": 1,
      "esp": [
       "Hogar en Algarrobo"
-     ]
-    },
-    {
-     "a": "Trasplante de flores a las camas de cultivo",
-     "o": 1,
-     "p": 0,
-     "i": 1,
-     "esp": [
-      "Hogar en Maipú"
-     ]
-    },
-    {
-     "a": "Compostaje sin lombrices",
-     "o": 0,
-     "p": 0,
-     "i": 1,
-     "esp": [
-      "Hogar en Santo Domingo"
-     ]
-    },
-    {
-     "a": "Habilitación de cama de cultivo grande (3 m × 1,2 m)",
-     "o": 0,
-     "p": 0,
-     "i": 1,
-     "esp": [
-      "Hogar en Maipú"
-     ]
-    },
-    {
-     "a": "Habilitación de cama de cultivo pequeña (97 cm × 40 cm)",
-     "o": 0,
-     "p": 0,
-     "i": 1,
-     "esp": [
-      "Hogar en Maipú"
-     ]
-    },
-    {
-     "a": "Limpieza de microplásticos en la zona de cultivo (mulch de una intervención anterior)",
-     "o": 0,
-     "p": 0,
-     "i": 1,
-     "esp": [
-      "Hogar en Maipú"
      ]
     },
     {
@@ -1435,6 +1435,13 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "Huerta",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "Micro humedales artificiales",
      "o": 0,
      "p": 1,
@@ -1449,6 +1456,13 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "Organizar una zona del jardín con las plantas",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "Tranque o acumulador de escorrentía",
      "o": 0,
      "p": 1,
@@ -1457,76 +1471,6 @@ window.REPORTE = {
     },
     {
      "a": "Zanjas de infiltración en curvas de nivel",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "{'peso': 1, 'accion': 'Espacio habilitado para cultivar girasoles', 'descripcion': ''}",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "{'peso': 1, 'accion': 'Habilitación de cama de cultivo pequeña (97 cm × 40 cm)', 'descripcion': ''}",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "{'peso': 1, 'accion': 'Hacer Infografías y Letreros', 'descripcion': 'Muestra gráficamente información clave para sostener procesos y orientar'}",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "{'peso': 1, 'accion': 'Organizar una zona del jardín con las plantas', 'descripcion': ''}",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "{'peso': 1, 'accion': 'Trasplante de flores a las camas de cultivo', 'descripcion': ''}",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "{'peso': 2, 'accion': 'Compostaje sin lombrices', 'descripcion': 'Espacio para hacer tierra de hojas y poder compostar los residuos orgánicos'}",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "{'peso': 2, 'accion': 'Habilitación de cama de cultivo grande (3 m × 1,2 m)', 'descripcion': ''}",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "{'peso': 2, 'accion': 'Huerta', 'descripcion': 'Espacio dedicado al cultivo de alimientos'}",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "{'peso': 2, 'accion': 'Limpieza de microplásticos en la zona de cultivo (mulch de una intervención anterior)', 'descripcion': ''}",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "{'peso': 2, 'accion': 'Mejorar sistema de recolección de agua. Ponerle un filtro.', 'descripcion': 'Mejorar infraestructura actual de cosecha de agua lluvia'}",
      "o": 0,
      "p": 1,
      "i": 0,
@@ -1670,11 +1614,11 @@ window.REPORTE = {
    ],
    "impl": [
     {
-     "accion": "Balcones verdes",
+     "accion": "Muros verdes",
      "n": 2
     },
     {
-     "accion": "Muros verdes",
+     "accion": "Balcones verdes",
      "n": 2
     },
     {
@@ -1861,7 +1805,7 @@ window.REPORTE = {
     {
      "a": "Mejora de la puerta que separa la zona del gas de los artículos (orden del espacio)",
      "o": 0,
-     "p": 0,
+     "p": 1,
      "i": 1,
      "esp": [
       "Hogar en Maipú"
@@ -2036,13 +1980,6 @@ window.REPORTE = {
      "esp": []
     },
     {
-     "a": "{'peso': 1, 'accion': 'Mejora de la puerta que separa la zona del gas de los artículos (orden del espacio)', 'descripcion': ''}",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
      "a": "Ventilación cruzada en viviendas",
      "o": 5,
      "p": 0,
@@ -2139,15 +2076,7 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Usar ampolletas LED",
-     "n": 1
-    },
-    {
      "accion": "Reciclaje",
-     "n": 1
-    },
-    {
-     "accion": "Secadores solares de alimentos",
      "n": 1
     },
     {
@@ -2155,15 +2084,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Sistemas solares portátiles",
+     "accion": "Secadores solares de alimentos",
      "n": 1
     },
     {
-     "accion": "Paneles solares domésticos",
-     "n": 1
-    },
-    {
-     "accion": "Cargadores solares",
+     "accion": "Usar ampolletas LED",
      "n": 1
     },
     {
@@ -2171,11 +2096,23 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Aerogenerador eólico doméstico",
+     "accion": "Cargadores solares",
+     "n": 1
+    },
+    {
+     "accion": "Sistemas solares portátiles",
      "n": 1
     },
     {
      "accion": "Carros para transportar cosechas",
+     "n": 1
+    },
+    {
+     "accion": "Paneles solares domésticos",
+     "n": 1
+    },
+    {
+     "accion": "Aerogenerador eólico doméstico",
      "n": 1
     }
    ],
@@ -2233,7 +2170,7 @@ window.REPORTE = {
     {
      "a": "Mejora de la zona de reciclaje",
      "o": 2,
-     "p": 6,
+     "p": 7,
      "i": 4,
      "esp": [
       "Hogar en Algarrobo",
@@ -2466,13 +2403,6 @@ window.REPORTE = {
      "esp": []
     },
     {
-     "a": "{'peso': 1, 'accion': 'Mejora de la zona de reciclaje', 'descripcion': ''}",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
      "a": "Uso transporte público",
      "o": 5,
      "p": 0,
@@ -2594,7 +2524,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Material educativo e infografías",
+     "accion": "Practicar agroecología",
      "n": 1
     },
     {
@@ -3034,11 +2964,11 @@ window.REPORTE = {
    "acciones_impl": 31,
    "top_obs": [
     {
-     "accion": "Cocina con alimentos de temporada",
+     "accion": "Juegos al aire libre y jardinería como ejercicio",
      "n": 6
     },
     {
-     "accion": "Juegos al aire libre y jardinería como ejercicio",
+     "accion": "Cocina con alimentos de temporada",
      "n": 6
     },
     {
@@ -3082,11 +3012,11 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Reducir ultraprocesados",
+     "accion": "Juegos al aire libre y jardinería como ejercicio",
      "n": 2
     },
     {
-     "accion": "Juegos al aire libre y jardinería como ejercicio",
+     "accion": "Reducir ultraprocesados",
      "n": 2
     },
     {
@@ -3525,7 +3455,7 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Compra de insumos colectiva",
+     "accion": "Diseño de huertos urbanos",
      "n": 1
     },
     {
@@ -3533,11 +3463,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Educación ambiental",
+     "accion": "Viveros urbanos",
      "n": 1
     },
     {
-     "accion": "Viveros urbanos",
+     "accion": "Compra de insumos colectiva",
      "n": 1
     }
    ],
@@ -3933,7 +3863,7 @@ window.REPORTE = {
    "espacios_pot": 16,
    "espacios_impl": 11,
    "acciones_obs": 40,
-   "acciones_pot": 99,
+   "acciones_pot": 97,
    "acciones_impl": 35,
    "top_obs": [
     {
@@ -3989,10 +3919,6 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Definir programa de trabajo colectivo entre miembros del grupo humano",
-     "n": 2
-    },
-    {
      "accion": "Creación de huertos comunitarios",
      "n": 2
     },
@@ -4001,15 +3927,19 @@ window.REPORTE = {
      "n": 2
     },
     {
+     "accion": "Definir programa de trabajo colectivo entre miembros del grupo humano",
+     "n": 2
+    },
+    {
      "accion": "Recuperación de sitios eriazos",
      "n": 2
     },
     {
-     "accion": "Participación en planificación urbana",
+     "accion": "Acuerdos de convivencia del espacio",
      "n": 1
     },
     {
-     "accion": "Acuerdos de convivencia del espacio",
+     "accion": "Participación en planificación urbana",
      "n": 1
     }
    ],
@@ -4308,20 +4238,6 @@ window.REPORTE = {
     },
     {
      "a": "Parques comestibles urbanos",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "{'peso': 2, 'accion': 'Co-definir visión conjunta de propósito del grupo', 'descripcion': 'Organizarse entre todas las personas que componen el grupo humano para co-definir la visión común que les une respecto del espacio'}",
-     "o": 0,
-     "p": 1,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "{'peso': 3, 'accion': 'Definir programa de trabajo colectivo entre miembros del grupo humano', 'descripcion': 'Definir reuniones y encuentros para avanzar en los proyectos comunes, para coordinar visiones, definir expectativas y permitir que las visiones colectivas se fortalezcan para el bienestar general de las personas y la biodiversidad en el lugar'}",
      "o": 0,
      "p": 1,
      "i": 0,

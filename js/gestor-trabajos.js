@@ -20,7 +20,7 @@
     id: 'cecosf', name: 'Huerta comunitaria CECOSF Villa Olímpica', location: 'Ñuñoa',
     cats: ['diseno', 'huerto', 'educacion'], service: 'Huerta Agroecológica · Diseño Regenerativo · Educación Ambiental',
     desc: 'Huerta comunitaria agroecológica en un centro de salud familiar, diseñada junto a la comunidad: camas de cultivo agroecológico, compostera de tres zonas y jardín medicinal. El proyecto tiene su propia bitácora con el plan maestro en 3D, el antes y el después de cada espacio y los turnos de cuidado.',
-    images: ['images/cecosf/huerta-hoy.webp', 'images/cecosf/huerta-antes.webp', 'images/cecosf/compostera-hoy.webp', 'images/cecosf/plan-maestro-3d.webp'],
+    images: ['/images/cecosf/huerta-hoy.webp', '/images/cecosf/huerta-antes.webp', '/images/cecosf/compostera-hoy.webp', '/images/cecosf/plan-maestro-3d.webp'],
     video: '', href: '/huertacomunitaria/cecosfvillaolimpica/index.html'
   });
 
