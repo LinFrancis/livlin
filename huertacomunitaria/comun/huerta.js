@@ -81,3 +81,27 @@
   window.addEventListener("resize", ajustarHojas);
   if ("ResizeObserver" in window) { var ro = new ResizeObserver(ajustarHojas); document.querySelectorAll(".info-hojas").forEach(function (e) { ro.observe(e); }); }
 })();
+
+// Clips de video cortos (mudos, en bucle): se cargan y se reproducen solo cuando están a la vista; no se cargan con «ahorro de datos» ni con «reducir movimiento».
+(function () {
+  "use strict";
+  var videos = document.querySelectorAll("video[data-clip]");
+  if (!videos.length) return;
+  var quieto = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var ahorro = navigator.connection && navigator.connection.saveData;
+  if (quieto || ahorro || !("IntersectionObserver" in window)) {
+    videos.forEach(function (v) { v.setAttribute("controls", ""); v.removeAttribute("aria-hidden"); v.setAttribute("preload", "none"); v.setAttribute("src", v.getAttribute("data-clip")); v.removeAttribute("autoplay"); v.classList.add("listo"); });
+    return;
+  }
+  var obs = new IntersectionObserver(function (entradas) {
+    entradas.forEach(function (e) {
+      var v = e.target;
+      if (e.isIntersecting) {
+        if (!v.getAttribute("src")) v.setAttribute("src", v.getAttribute("data-clip"));
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+        v.classList.add("listo");
+      } else if (v.getAttribute("src")) { v.pause(); }
+    });
+  }, { rootMargin: "150px 0px", threshold: 0.15 });
+  videos.forEach(function (v) { obs.observe(v); });
+})();
