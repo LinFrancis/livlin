@@ -1017,5 +1017,6 @@
  "Mueble para guardar la manguera a la sombra": "遮阴处存放水管的柜子",
  "Se suma este año: {0}. Las cifras del segundo año crecerán a medida que se registren nuevos espacios, talleres e implementaciones; se comparan con el primer año recién al cierre del período.": "今年新增:{0}。随着新的空间、工作坊和实施被记录,第二年的数字会增长;仅在期末才与第一年比较。",
  "{0} espacios acompañados desde noviembre de 2025. Aquí puedes explorar {1} trabajos con ficha pública: filtra por tipo de espacio o por servicio, o busca por nombre o comuna. Por privacidad, los hogares se muestran sin nombre y solo con la comuna.": "自 2025 年 11 月起已陪伴 {0} 个空间。您可以在此浏览 {1} 个有公开档案的项目:按空间类型或服务筛选,或按名称或市镇搜索。出于隐私,住宅不显示名称,仅显示市镇。",
- "Período del reporte": "报告期间"
+ "Período del reporte": "报告期间",
+ "Desde el segundo año, las {0} personas que habitan un espacio y también asistieron al taller hecho en él se cuentan una sola vez.": "从第二年起,既居住在某空间、又参加了在该空间举办的工作坊的 {0} 人只计算一次。"
 }

@@ -1025,5 +1025,6 @@
  "Mueble para guardar la manguera a la sombra": "Cabinet to keep the hose in the shade",
  "Se suma este año: {0}. Las cifras del segundo año crecerán a medida que se registren nuevos espacios, talleres e implementaciones; se comparan con el primer año recién al cierre del período.": "Added this year: {0}. Second-year figures will grow as new spaces, workshops and implementations are recorded; they are compared with the first year only when the period closes.",
  "{0} espacios acompañados desde noviembre de 2025. Aquí puedes explorar {1} trabajos con ficha pública: filtra por tipo de espacio o por servicio, o busca por nombre o comuna. Por privacidad, los hogares se muestran sin nombre y solo con la comuna.": "{0} spaces accompanied since November 2025. Here you can explore {1} projects with a public profile: filter by type of space or by service, or search by name or commune. For privacy, homes are shown without a name and only with the commune.",
- "Período del reporte": "Report period"
+ "Período del reporte": "Report period",
+ "Desde el segundo año, las {0} personas que habitan un espacio y también asistieron al taller hecho en él se cuentan una sola vez.": "From the second year on, the {0} people who live in a space and also attended the workshop held there are counted only once."
 }

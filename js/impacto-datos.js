@@ -12,8 +12,9 @@ window.REPORTE = {
   },
   "respaldo": "backup_visits_para_web_impacto_2026-12-15.json"
  },
- "personas": 308,
- "personas_bruto": 324,
+ "personas": 295,
+ "personas_bruto": 310,
+ "solape_taller": 14,
  "personas_espacios": 136,
  "personas_espacios_bruto": 143,
  "personas_diag": 120,
@@ -23,7 +24,7 @@ window.REPORTE = {
  "doble_conteo": {
   "pct": 5,
   "tasa": 0.05,
-  "descuento": 16,
+  "descuento": 15,
   "texto": "Ajuste por doble conteo. Una misma persona puede estar en más de un proyecto (por ejemplo, dos casas con los mismos habitantes) o asistir más de una vez a los talleres. Como hoy no hay un registro nominal que permita deduplicar, a las personas beneficiarias se les descuenta 5 % durante el primer año. Es un criterio arbitrario: se estima que hay poco cruce entre los proyectos, y 5 % es un descuento prudente. Se revisará cuando se pueda medir."
  },
  "orientaciones": 27,
@@ -680,11 +681,11 @@ window.REPORTE = {
      "n": 4
     },
     {
-     "accion": "Vermicompostaje doméstico",
+     "accion": "Plantas que den sombra",
      "n": 3
     },
     {
-     "accion": "Plantas que den sombra",
+     "accion": "Vermicompostaje doméstico",
      "n": 3
     },
     {
@@ -704,11 +705,11 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Compostera doméstica",
+     "accion": "Reproducción de especies vegetales",
      "n": 2
     },
     {
-     "accion": "Reproducción de especies vegetales",
+     "accion": "Compostera doméstica",
      "n": 2
     },
     {
@@ -1631,7 +1632,7 @@ window.REPORTE = {
      "n": 5
     },
     {
-     "accion": "Diseño solar pasivo",
+     "accion": "Patios interiores con vegetación",
      "n": 4
     }
    ],
@@ -1651,11 +1652,11 @@ window.REPORTE = {
    ],
    "impl": [
     {
-     "accion": "Muros verdes",
+     "accion": "Balcones verdes",
      "n": 2
     },
     {
-     "accion": "Balcones verdes",
+     "accion": "Muros verdes",
      "n": 2
     },
     {
@@ -1667,11 +1668,11 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Sombreamiento natural con plantas",
+     "accion": "Cobertizo o bodega de herramientas",
      "n": 1
     },
     {
-     "accion": "Cobertizo o bodega de herramientas",
+     "accion": "Sombreamiento natural con plantas",
      "n": 1
     },
     {
@@ -2130,6 +2131,10 @@ window.REPORTE = {
      "n": 1
     },
     {
+     "accion": "Secadores solares de alimentos",
+     "n": 1
+    },
+    {
      "accion": "Deshidratación solar",
      "n": 1
     },
@@ -2138,11 +2143,15 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Secadores solares de alimentos",
+     "accion": "Filtros de agua domésticos",
      "n": 1
     },
     {
-     "accion": "Carros para transportar cosechas",
+     "accion": "Cargadores solares",
+     "n": 1
+    },
+    {
+     "accion": "Paneles solares domésticos",
      "n": 1
     },
     {
@@ -2154,15 +2163,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Paneles solares domésticos",
-     "n": 1
-    },
-    {
-     "accion": "Cargadores solares",
-     "n": 1
-    },
-    {
-     "accion": "Filtros de agua domésticos",
+     "accion": "Carros para transportar cosechas",
      "n": 1
     }
    ],
@@ -2566,11 +2567,11 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Cursos de diseño regenerativo",
+     "accion": "Programas de mentoría en agroecología",
      "n": 1
     },
     {
-     "accion": "Programas de mentoría en agroecología",
+     "accion": "Cursos de diseño regenerativo",
      "n": 1
     },
     {
@@ -2578,7 +2579,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Material educativo e infografías",
+     "accion": "Redes de huertos urbanos",
      "n": 1
     }
    ],
@@ -3067,7 +3068,7 @@ window.REPORTE = {
      "n": 3
     },
     {
-     "accion": "Reducir ultraprocesados",
+     "accion": "Juegos al aire libre y jardinería como ejercicio",
      "n": 2
     },
     {
@@ -3075,7 +3076,7 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Juegos al aire libre y jardinería como ejercicio",
+     "accion": "Reducir ultraprocesados",
      "n": 2
     },
     {
@@ -3095,7 +3096,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Tiempo sin pantallas",
+     "accion": "Preparación de infusiones",
      "n": 1
     }
    ],
@@ -3506,27 +3507,27 @@ window.REPORTE = {
      "n": 2
     },
     {
+     "accion": "Producción de alimentos locales",
+     "n": 2
+    },
+    {
      "accion": "Registro de gastos y ahorros",
      "n": 2
     },
     {
-     "accion": "Producción de alimentos locales",
-     "n": 2
+     "accion": "Viveros urbanos",
+     "n": 1
     },
     {
      "accion": "Educación ambiental",
      "n": 1
     },
     {
-     "accion": "Consultoría regenerativa",
+     "accion": "Diseño de huertos urbanos",
      "n": 1
     },
     {
      "accion": "Venta de plantas y almácigos",
-     "n": 1
-    },
-    {
-     "accion": "Compra de insumos colectiva",
      "n": 1
     }
    ],
@@ -3958,11 +3959,11 @@ window.REPORTE = {
      "n": 7
     },
     {
-     "accion": "Co-definir visión conjunta de propósito del grupo",
+     "accion": "Sistema de monitoreo, evaluación y aprendizaje (MEL)",
      "n": 3
     },
     {
-     "accion": "Sistema de monitoreo, evaluación y aprendizaje (MEL)",
+     "accion": "Co-definir visión conjunta de propósito del grupo",
      "n": 3
     },
     {
@@ -3974,11 +3975,11 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Definir programa de trabajo colectivo entre miembros del grupo humano",
+     "accion": "Mesas ambientales locales",
      "n": 2
     },
     {
-     "accion": "Creación de huertos comunitarios",
+     "accion": "Definir programa de trabajo colectivo entre miembros del grupo humano",
      "n": 2
     },
     {
@@ -3986,7 +3987,7 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Mesas ambientales locales",
+     "accion": "Creación de huertos comunitarios",
      "n": 2
     },
     {
@@ -3994,11 +3995,11 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Acuerdos de convivencia del espacio",
+     "accion": "Alianza con municipalidad o junta de vecinos",
      "n": 1
     },
     {
-     "accion": "Alianza con municipalidad o junta de vecinos",
+     "accion": "Participación en planificación urbana",
      "n": 1
     }
    ],
@@ -5249,7 +5250,7 @@ window.REPORTE = {
    "tipos_accion.distintos": 53
   },
   "suma": {
-   "personas": 27,
+   "personas": 14,
    "espacios": 1,
    "hogares": 0,
    "organizaciones": 1,

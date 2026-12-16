@@ -1025,5 +1025,6 @@
  "Mueble para guardar la manguera a la sombra": "Skab til at opbevare slangen i skygge",
  "Se suma este año: {0}. Las cifras del segundo año crecerán a medida que se registren nuevos espacios, talleres e implementaciones; se comparan con el primer año recién al cierre del período.": "Tilføjet i år: {0}. Tallene for andet år vil vokse, efterhånden som nye rum, workshops og implementeringer registreres; de sammenlignes først med det første år ved periodens afslutning.",
  "{0} espacios acompañados desde noviembre de 2025. Aquí puedes explorar {1} trabajos con ficha pública: filtra por tipo de espacio o por servicio, o busca por nombre o comuna. Por privacidad, los hogares se muestran sin nombre y solo con la comuna.": "{0} rum ledsaget siden november 2025. Her kan du udforske {1} projekter med offentlig profil: filtrer efter type rum eller service, eller søg på navn eller kommune. Af hensyn til privatlivet vises hjem uden navn og kun med kommunen.",
- "Período del reporte": "Rapportperiode"
+ "Período del reporte": "Rapportperiode",
+ "Desde el segundo año, las {0} personas que habitan un espacio y también asistieron al taller hecho en él se cuentan una sola vez.": "Fra andet år tælles de {0} personer, der bor i et rum og også deltog i workshoppen dér, kun én gang."
 }
