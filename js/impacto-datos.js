@@ -1,45 +1,50 @@
 // Generado por generar_datos_impacto_web.py. No editar a mano.
 window.REPORTE = {
  "periodo": {
-  "nombre": "Primer año",
+  "nombre": "Acumulado",
   "inicio": "2025-11-30",
-  "aniversario": "2026-11-30",
-  "corte": "2026-11-30",
-  "respaldo": "backup_visits_para_v6b_2026-11-30.json"
+  "corte": "2026-12-15",
+  "anio_actual": {
+   "numero": 2,
+   "nombre": "Segundo año",
+   "inicio": "2026-11-30",
+   "aniversario": "2027-11-30"
+  },
+  "respaldo": "backup_visits_para_web_impacto_2026-12-15.json"
  },
- "personas": 281,
- "personas_bruto": 296,
- "personas_espacios": 123,
- "personas_espacios_bruto": 129,
- "personas_diag": 106,
+ "personas": 308,
+ "personas_bruto": 324,
+ "personas_espacios": 136,
+ "personas_espacios_bruto": 143,
+ "personas_diag": 120,
  "personas_servicio": 16,
- "espacios_diag": 19,
+ "espacios_diag": 20,
  "espacios_servicio": 3,
  "doble_conteo": {
   "pct": 5,
   "tasa": 0.05,
-  "descuento": 15,
+  "descuento": 16,
   "texto": "Ajuste por doble conteo. Una misma persona puede estar en más de un proyecto (por ejemplo, dos casas con los mismos habitantes) o asistir más de una vez a los talleres. Como hoy no hay un registro nominal que permita deduplicar, a las personas beneficiarias se les descuenta 5 % durante el primer año. Es un criterio arbitrario: se estima que hay poco cruce entre los proyectos, y 5 % es un descuento prudente. Se revisará cuando se pueda medir."
  },
  "orientaciones": 27,
- "asistentes": 140,
- "espacios": 22,
+ "asistentes": 154,
+ "espacios": 23,
  "hogares": 14,
- "organizaciones": 8,
- "espacios_impl": 14,
- "visitas_diag": 19,
- "acciones": 247,
- "acciones_distintas": 134,
+ "organizaciones": 9,
+ "espacios_impl": 15,
+ "visitas_diag": 20,
+ "acciones": 255,
+ "acciones_distintas": 139,
  "pct_mujeres_orient": 89,
- "talleres": 11,
+ "talleres": 12,
  "plataformas_total": 13,
  "plataformas": 11,
  "sitios": 2,
  "cultivo": {
   "base_m2": 191.67,
-  "nuevo_m2": 34.41,
-  "total_m2": 226.08,
-  "pct_crecimiento": 18,
+  "nuevo_m2": 46.89,
+  "total_m2": 238.56,
+  "pct_crecimiento": 24,
   "por_implementar_m2": 112.72
  },
  "sistemas": {
@@ -100,6 +105,11 @@ window.REPORTE = {
    "orientaciones": 0,
    "talleres": 3,
    "asistentes": 44
+  },
+  "2026-12": {
+   "orientaciones": 0,
+   "talleres": 1,
+   "asistentes": 14
   }
  },
  "talleres_por_lugar": {
@@ -118,6 +128,10 @@ window.REPORTE = {
   "Hogares": {
    "talleres": 6,
    "asistentes": 15
+  },
+  "Kallfu Mapu": {
+   "talleres": 1,
+   "asistentes": 14
   }
  },
  "dron": {
@@ -139,8 +153,8 @@ window.REPORTE = {
   {
    "key": "visita",
    "nombre": "Visita diagnóstica",
-   "realizados": 19,
-   "clave": "14 de 19 pasaron a implementar (74%)",
+   "realizados": 20,
+   "clave": "15 de 20 pasaron a implementar (75%)",
    "desc": "Visita de 1-2 horas al espacio y habilitación básica en la plataforma de Indagación Regenerativa.",
    "url": "https://www.livlin.cl/servicios/visita-diagnostica.html"
   },
@@ -156,15 +170,15 @@ window.REPORTE = {
    "key": "huerto",
    "nombre": "Huerta Agroecológica",
    "realizados": 12,
-   "clave": "34,4 m² de cultivo agroecológico urbano · 6 árboles frutales",
+   "clave": "46,9 m² de cultivo agroecológico urbano · 6 árboles frutales",
    "desc": "Asesoría e implementación de huerta agroecológica y tecnologías apropiadas para tu espacio.",
    "url": "https://www.livlin.cl/servicios/huerto-urbano.html"
   },
   {
    "key": "educacion",
    "nombre": "Educación ambiental",
-   "realizados": 11,
-   "clave": "140 asistentes en 9 lugares",
+   "realizados": 12,
+   "clave": "154 asistentes en 10 lugares",
    "desc": "Talleres de educación ambiental para grupos familiares y público general.",
    "url": "https://www.livlin.cl/servicios/educacion-ambiental.html"
   },
@@ -180,7 +194,7 @@ window.REPORTE = {
    "key": "mel",
    "nombre": "Monitoreo, evaluación y aprendizaje (MEL)",
    "realizados": 3,
-   "clave": "21 espacios con seguimiento · 44 avances registrados",
+   "clave": "22 espacios con seguimiento · 48 avances registrados",
    "desc": "Plataforma colaborativa para acompañar el avance de un proyecto.",
    "url": "https://www.livlin.cl/servicios/monitoreo.html"
   },
@@ -203,6 +217,10 @@ window.REPORTE = {
    "n": 3
   },
   {
+   "nombre": "Escuela / jardín infantil",
+   "n": 2
+  },
+  {
    "nombre": "Departamento con terraza",
    "n": 2
   },
@@ -212,10 +230,6 @@ window.REPORTE = {
   },
   {
    "nombre": "Huerto comunitario",
-   "n": 1
-  },
-  {
-   "nombre": "Escuela / jardín infantil",
    "n": 1
   },
   {
@@ -235,11 +249,11 @@ window.REPORTE = {
   "cuencas": [
    {
     "nombre": "Río Maipo",
-    "espacios": 17,
-    "implementados": 12,
-    "personas": 106,
-    "cultivo_nuevo_m2": 31.9,
-    "acciones": 208,
+    "espacios": 18,
+    "implementados": 13,
+    "personas": 120,
+    "cultivo_nuevo_m2": 44.38,
+    "acciones": 216,
     "comunas": [
      "La Pintana",
      "La Reina",
@@ -254,7 +268,7 @@ window.REPORTE = {
     "hijos": [
      {
       "nombre": "Mapocho Bajo",
-      "espacios": 17
+      "espacios": 18
      }
     ]
    },
@@ -311,11 +325,11 @@ window.REPORTE = {
   "subcuencas": [
    {
     "nombre": "Mapocho Bajo",
-    "espacios": 17,
-    "implementados": 12,
-    "personas": 106,
-    "cultivo_nuevo_m2": 31.9,
-    "acciones": 208,
+    "espacios": 18,
+    "implementados": 13,
+    "personas": 120,
+    "cultivo_nuevo_m2": 44.38,
+    "acciones": 216,
     "comunas": [
      "La Pintana",
      "La Reina",
@@ -404,6 +418,18 @@ window.REPORTE = {
     "hijos": []
    },
    {
+    "nombre": "Ñuñoa",
+    "espacios": 3,
+    "implementados": 2,
+    "personas": 56,
+    "cultivo_nuevo_m2": 22.68,
+    "acciones": 39,
+    "comunas": [
+     "Ñuñoa"
+    ],
+    "hijos": []
+   },
+   {
     "nombre": "La Reina",
     "espacios": 3,
     "implementados": 3,
@@ -412,18 +438,6 @@ window.REPORTE = {
     "acciones": 36,
     "comunas": [
      "La Reina"
-    ],
-    "hijos": []
-   },
-   {
-    "nombre": "Ñuñoa",
-    "espacios": 2,
-    "implementados": 1,
-    "personas": 43,
-    "cultivo_nuevo_m2": 10.2,
-    "acciones": 31,
-    "comunas": [
-     "Ñuñoa"
     ],
     "hijos": []
    },
@@ -563,11 +577,11 @@ window.REPORTE = {
   "regiones": [
    {
     "nombre": "Región Metropolitana",
-    "espacios": 17,
-    "implementados": 12,
-    "personas": 106,
-    "cultivo_nuevo_m2": 31.9,
-    "acciones": 208,
+    "espacios": 18,
+    "implementados": 13,
+    "personas": 120,
+    "cultivo_nuevo_m2": 44.38,
+    "acciones": 216,
     "comunas": [
      "La Pintana",
      "La Reina",
@@ -599,31 +613,31 @@ window.REPORTE = {
    }
   ]
  },
- "personas_impl": 76,
- "personas_impl_bruto": 80,
- "mujeres_impl": 46,
- "pct_mujeres_impl": 57,
- "pct_mujeres_diag": 56,
- "mujeres_diag": 72,
- "mujeres_total": 96,
- "personas_genero": 156,
+ "personas_impl": 89,
+ "personas_impl_bruto": 94,
+ "mujeres_impl": 56,
+ "pct_mujeres_impl": 60,
+ "pct_mujeres_diag": 57,
+ "mujeres_diag": 82,
+ "mujeres_total": 106,
+ "personas_genero": 170,
  "pct_mujeres": 62,
  "petalos": [
   {
    "i": 0,
    "nombre": "Manejo de la Tierra y la Naturaleza",
    "subtitulo": "huertos biointensivos, bosques comestibles, conservación de semillas, agroecología, agroforestería y cosecha de agua",
-   "ini": 2.63,
-   "act": 5.16,
-   "pot": 8.74,
-   "acc_impl": 68,
-   "espacios_total": 19,
-   "espacios_obs": 14,
-   "espacios_pot": 19,
-   "espacios_impl": 14,
-   "acciones_obs": 121,
-   "acciones_pot": 329,
-   "acciones_impl": 68,
+   "ini": 2.6,
+   "act": 5.19,
+   "pot": 8.6,
+   "acc_impl": 73,
+   "espacios_total": 20,
+   "espacios_obs": 15,
+   "espacios_pot": 20,
+   "espacios_impl": 15,
+   "acciones_obs": 122,
+   "acciones_pot": 335,
+   "acciones_impl": 73,
    "top_obs": [
     {
      "accion": "Cerrar la llave al lavar platos",
@@ -644,11 +658,11 @@ window.REPORTE = {
      "n": 12
     },
     {
-     "accion": "Guardar semillas en casa",
+     "accion": "Jardines para abejas nativas",
      "n": 11
     },
     {
-     "accion": "Jardines para abejas nativas",
+     "accion": "Guardar semillas en casa",
      "n": 11
     }
    ],
@@ -686,6 +700,10 @@ window.REPORTE = {
      "n": 3
     },
     {
+     "accion": "Camas de cultivo biointensivo",
+     "n": 2
+    },
+    {
      "accion": "Compostera doméstica",
      "n": 2
     },
@@ -696,13 +714,39 @@ window.REPORTE = {
     {
      "accion": "Corredores de polinizadores",
      "n": 2
-    },
-    {
-     "accion": "Jardines medicinales urbanos",
-     "n": 2
     }
    ],
    "casos": [
+    {
+     "espacio": "Kallfu Mapu",
+     "comuna": "Ñuñoa",
+     "accion": "Acolchado del suelo (mulch)",
+     "publico": true
+    },
+    {
+     "espacio": "Kallfu Mapu",
+     "comuna": "Ñuñoa",
+     "accion": "Asociación y rotación de cultivos",
+     "publico": true
+    },
+    {
+     "espacio": "Kallfu Mapu",
+     "comuna": "Ñuñoa",
+     "accion": "Camas de cultivo biointensivo",
+     "publico": true
+    },
+    {
+     "espacio": "Kallfu Mapu",
+     "comuna": "Ñuñoa",
+     "accion": "Guardado de semillas en la huerta escolar",
+     "publico": true
+    },
+    {
+     "espacio": "Kallfu Mapu",
+     "comuna": "Ñuñoa",
+     "accion": "Huertos escolares",
+     "publico": true
+    },
     {
      "espacio": "Hogar en La Reina",
      "comuna": "La Reina",
@@ -719,36 +763,6 @@ window.REPORTE = {
      "espacio": "Hogar en La Reina",
      "comuna": "La Reina",
      "accion": "Cultivo de variedades locales",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en La Reina",
-     "comuna": "La Reina",
-     "accion": "Guardar semillas en casa",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en La Reina",
-     "comuna": "La Reina",
-     "accion": "Plantas que den sombra",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en La Reina",
-     "comuna": "La Reina",
-     "accion": "Reproducción de especies vegetales",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en La Reina",
-     "comuna": "La Reina",
-     "accion": "Vermicompostaje doméstico",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en La Reina",
-     "comuna": "La Reina",
-     "accion": "Vivero y almácigos",
      "publico": false
     }
    ],
@@ -859,9 +873,19 @@ window.REPORTE = {
      ]
     },
     {
+     "a": "Camas de cultivo biointensivo",
+     "o": 1,
+     "p": 9,
+     "i": 2,
+     "esp": [
+      "CECOSF Villa Olimpica",
+      "Kallfu Mapu"
+     ]
+    },
+    {
      "a": "Jardines medicinales urbanos",
      "o": 3,
-     "p": 6,
+     "p": 7,
      "i": 2,
      "esp": [
       "CECOSF Villa Olimpica",
@@ -898,15 +922,6 @@ window.REPORTE = {
      ]
     },
     {
-     "a": "Camas de cultivo biointensivo",
-     "o": 1,
-     "p": 8,
-     "i": 1,
-     "esp": [
-      "CECOSF Villa Olimpica"
-     ]
-    },
-    {
      "a": "Refugios para insectos",
      "o": 1,
      "p": 8,
@@ -922,6 +937,15 @@ window.REPORTE = {
      "i": 1,
      "esp": [
       "CECOSF Villa Olimpica"
+     ]
+    },
+    {
+     "a": "Asociación y rotación de cultivos",
+     "o": 1,
+     "p": 7,
+     "i": 1,
+     "esp": [
+      "Kallfu Mapu"
      ]
     },
     {
@@ -970,6 +994,15 @@ window.REPORTE = {
      ]
     },
     {
+     "a": "Acolchado del suelo (mulch)",
+     "o": 1,
+     "p": 4,
+     "i": 1,
+     "esp": [
+      "Kallfu Mapu"
+     ]
+    },
+    {
      "a": "Bibliotecas de semillas",
      "o": 1,
      "p": 4,
@@ -994,6 +1027,15 @@ window.REPORTE = {
      "i": 1,
      "esp": [
       "CECOSF Villa Olimpica"
+     ]
+    },
+    {
+     "a": "Huertos escolares",
+     "o": 1,
+     "p": 3,
+     "i": 1,
+     "esp": [
+      "Kallfu Mapu"
      ]
     },
     {
@@ -1057,6 +1099,15 @@ window.REPORTE = {
      "i": 1,
      "esp": [
       "Hogar en Santo Domingo"
+     ]
+    },
+    {
+     "a": "Guardado de semillas en la huerta escolar",
+     "o": 0,
+     "p": 1,
+     "i": 1,
+     "esp": [
+      "Kallfu Mapu"
      ]
     },
     {
@@ -1197,13 +1248,6 @@ window.REPORTE = {
      "esp": []
     },
     {
-     "a": "Asociación y rotación de cultivos",
-     "o": 1,
-     "p": 6,
-     "i": 0,
-     "esp": []
-    },
-    {
      "a": "Germinados en casa",
      "o": 1,
      "p": 6,
@@ -1274,13 +1318,6 @@ window.REPORTE = {
      "esp": []
     },
     {
-     "a": "Acolchado del suelo (mulch)",
-     "o": 1,
-     "p": 3,
-     "i": 0,
-     "esp": []
-    },
-    {
      "a": "Bancos comunitarios de semillas",
      "o": 1,
      "p": 3,
@@ -1345,13 +1382,6 @@ window.REPORTE = {
     },
     {
      "a": "Fabricación de té de compost",
-     "o": 1,
-     "p": 2,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "Huertos escolares",
      "o": 1,
      "p": 2,
      "i": 0,
@@ -1505,6 +1535,13 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "Compostaje de residuos orgánicos en la escuela",
+     "o": 1,
+     "p": 0,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "Cortina cortaviento multipropósito",
      "o": 1,
      "p": 0,
@@ -1573,17 +1610,17 @@ window.REPORTE = {
    "i": 1,
    "nombre": "Ambientes Construidos",
    "subtitulo": "diseño solar pasivo, materiales de construcción naturales, manejo del agua y reciclaje de desechos, y construcción resiliente",
-   "ini": 2.32,
-   "act": 3.3,
-   "pot": 5.79,
-   "acc_impl": 14,
-   "espacios_total": 19,
+   "ini": 2.2,
+   "act": 3.24,
+   "pot": 5.6,
+   "acc_impl": 15,
+   "espacios_total": 20,
    "espacios_obs": 13,
-   "espacios_pot": 18,
-   "espacios_impl": 8,
+   "espacios_pot": 19,
+   "espacios_impl": 9,
    "acciones_obs": 53,
-   "acciones_pot": 83,
-   "acciones_impl": 14,
+   "acciones_pot": 84,
+   "acciones_impl": 15,
    "top_obs": [
     {
      "accion": "Ventilación cruzada en viviendas",
@@ -1594,7 +1631,7 @@ window.REPORTE = {
      "n": 5
     },
     {
-     "accion": "Patios interiores con vegetación",
+     "accion": "Diseño solar pasivo",
      "n": 4
     }
    ],
@@ -1626,11 +1663,15 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Cobertizo o bodega de herramientas",
+     "accion": "Mueble para guardar la manguera a la sombra",
      "n": 1
     },
     {
      "accion": "Sombreamiento natural con plantas",
+     "n": 1
+    },
+    {
+     "accion": "Cobertizo o bodega de herramientas",
      "n": 1
     },
     {
@@ -1659,6 +1700,12 @@ window.REPORTE = {
     }
    ],
    "casos": [
+    {
+     "espacio": "Kallfu Mapu",
+     "comuna": "Ñuñoa",
+     "accion": "Mueble para guardar la manguera a la sombra",
+     "publico": true
+    },
     {
      "espacio": "Hogar en La Reina",
      "comuna": "La Reina",
@@ -1699,12 +1746,6 @@ window.REPORTE = {
      "espacio": "Hogar en Algarrobo",
      "comuna": "Algarrobo",
      "accion": "Escaleras y senderos con materiales reutilizados",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en Algarrobo",
-     "comuna": "Algarrobo",
-     "accion": "Sendero interpretativo",
      "publico": false
     }
    ],
@@ -1809,6 +1850,15 @@ window.REPORTE = {
      "i": 1,
      "esp": [
       "Hogar en Maipú"
+     ]
+    },
+    {
+     "a": "Mueble para guardar la manguera a la sombra",
+     "o": 0,
+     "p": 1,
+     "i": 1,
+     "esp": [
+      "Kallfu Mapu"
      ]
     },
     {
@@ -2027,11 +2077,11 @@ window.REPORTE = {
    "i": 2,
    "nombre": "Herramientas y Tecnología",
    "subtitulo": "reutilización y reciclaje creativo, herramientas manuales, bicicletas, cocinas eficientes, biochar y energías renovables a pequeña escala",
-   "ini": 2.95,
-   "act": 3.57,
-   "pot": 6.63,
+   "ini": 2.8,
+   "act": 3.39,
+   "pot": 6.3,
    "acc_impl": 18,
-   "espacios_total": 19,
+   "espacios_total": 20,
    "espacios_obs": 16,
    "espacios_pot": 17,
    "espacios_impl": 6,
@@ -2054,11 +2104,11 @@ window.REPORTE = {
    ],
    "top_pot": [
     {
-     "accion": "Paneles solares domésticos",
+     "accion": "Deshidratación solar",
      "n": 10
     },
     {
-     "accion": "Deshidratación solar",
+     "accion": "Paneles solares domésticos",
      "n": 10
     },
     {
@@ -2076,7 +2126,7 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Reciclaje",
+     "accion": "Usar ampolletas LED",
      "n": 1
     },
     {
@@ -2084,23 +2134,11 @@ window.REPORTE = {
      "n": 1
     },
     {
+     "accion": "Reciclaje",
+     "n": 1
+    },
+    {
      "accion": "Secadores solares de alimentos",
-     "n": 1
-    },
-    {
-     "accion": "Usar ampolletas LED",
-     "n": 1
-    },
-    {
-     "accion": "Filtros de agua domésticos",
-     "n": 1
-    },
-    {
-     "accion": "Cargadores solares",
-     "n": 1
-    },
-    {
-     "accion": "Sistemas solares portátiles",
      "n": 1
     },
     {
@@ -2108,11 +2146,23 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Paneles solares domésticos",
+     "accion": "Sistemas solares portátiles",
      "n": 1
     },
     {
      "accion": "Aerogenerador eólico doméstico",
+     "n": 1
+    },
+    {
+     "accion": "Paneles solares domésticos",
+     "n": 1
+    },
+    {
+     "accion": "Cargadores solares",
+     "n": 1
+    },
+    {
+     "accion": "Filtros de agua domésticos",
      "n": 1
     }
    ],
@@ -2443,17 +2493,17 @@ window.REPORTE = {
    "i": 3,
    "nombre": "Educación y Cultura",
    "subtitulo": "educación alternativa, artes y música participativa, ecología social, investigación activa y cultura de la transición",
-   "ini": 3.05,
-   "act": 5.03,
-   "pot": 8.84,
-   "acc_impl": 39,
-   "espacios_total": 19,
+   "ini": 2.9,
+   "act": 4.94,
+   "pot": 8.7,
+   "acc_impl": 41,
+   "espacios_total": 20,
    "espacios_obs": 14,
-   "espacios_pot": 19,
-   "espacios_impl": 11,
+   "espacios_pot": 20,
+   "espacios_impl": 12,
    "acciones_obs": 74,
-   "acciones_pot": 184,
-   "acciones_impl": 39,
+   "acciones_pot": 188,
+   "acciones_impl": 41,
    "top_obs": [
     {
      "accion": "Actividades artísticas comunitarias en el territorio",
@@ -2471,7 +2521,7 @@ window.REPORTE = {
    "top_pot": [
     {
      "accion": "Aprendizaje basado en huertos",
-     "n": 13
+     "n": 14
     },
     {
      "accion": "Redes de huertos urbanos",
@@ -2479,21 +2529,21 @@ window.REPORTE = {
     },
     {
      "accion": "Talleres de huertos urbanos",
-     "n": 11
+     "n": 12
     }
    ],
    "impl": [
     {
      "accion": "Aprendizaje basado en huertos",
+     "n": 7
+    },
+    {
+     "accion": "Talleres de huertos urbanos",
      "n": 6
     },
     {
      "accion": "Capacitación comunitaria en manejo de huerta, compostera y plantas medicinales",
      "n": 6
-    },
-    {
-     "accion": "Talleres de huertos urbanos",
-     "n": 5
     },
     {
      "accion": "Talleres de agroecología urbana",
@@ -2528,11 +2578,23 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Participar en talleres de regeneración",
+     "accion": "Material educativo e infografías",
      "n": 1
     }
    ],
    "casos": [
+    {
+     "espacio": "Kallfu Mapu",
+     "comuna": "Ñuñoa",
+     "accion": "Aprendizaje basado en huertos",
+     "publico": true
+    },
+    {
+     "espacio": "Kallfu Mapu",
+     "comuna": "Ñuñoa",
+     "accion": "Talleres de huertos urbanos",
+     "publico": true
+    },
     {
      "espacio": "Hogar en La Reina",
      "comuna": "La Reina",
@@ -2568,32 +2630,35 @@ window.REPORTE = {
      "comuna": "Providencia",
      "accion": "Capacitación comunitaria en manejo de huerta, compostera y plantas medicinales",
      "publico": false
-    },
-    {
-     "espacio": "Hogar en Providencia",
-     "comuna": "Providencia",
-     "accion": "Cursos de diseño regenerativo",
-     "publico": false
-    },
-    {
-     "espacio": "Hogar en Providencia",
-     "comuna": "Providencia",
-     "accion": "Programas de mentoría en agroecología",
-     "publico": false
     }
    ],
    "acciones": [
     {
      "a": "Aprendizaje basado en huertos",
      "o": 5,
-     "p": 13,
-     "i": 6,
+     "p": 14,
+     "i": 7,
      "esp": [
       "CECOSF Villa Olimpica",
       "Hogar en La Reina",
       "Hogar en Providencia",
       "Hogar en San Miguel",
-      "Hogar en Santo Domingo"
+      "Hogar en Santo Domingo",
+      "Kallfu Mapu"
+     ]
+    },
+    {
+     "a": "Talleres de huertos urbanos",
+     "o": 4,
+     "p": 12,
+     "i": 6,
+     "esp": [
+      "CECOSF Villa Olimpica",
+      "Hogar en Algarrobo",
+      "Hogar en La Reina",
+      "Hogar en Providencia",
+      "Hogar en San Miguel",
+      "Kallfu Mapu"
      ]
     },
     {
@@ -2608,19 +2673,6 @@ window.REPORTE = {
       "Hogar en Providencia",
       "Hogar en San Miguel",
       "Hogar en Santo Domingo"
-     ]
-    },
-    {
-     "a": "Talleres de huertos urbanos",
-     "o": 4,
-     "p": 11,
-     "i": 5,
-     "esp": [
-      "CECOSF Villa Olimpica",
-      "Hogar en Algarrobo",
-      "Hogar en La Reina",
-      "Hogar en Providencia",
-      "Hogar en San Miguel"
      ]
     },
     {
@@ -2806,6 +2858,13 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "Programas educativos en jardines escolares",
+     "o": 1,
+     "p": 4,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "Programas de voluntariado ambiental",
      "o": 0,
      "p": 4,
@@ -2822,13 +2881,6 @@ window.REPORTE = {
     {
      "a": "Mingas comunitarias",
      "o": 4,
-     "p": 3,
-     "i": 0,
-     "esp": []
-    },
-    {
-     "a": "Programas educativos en jardines escolares",
-     "o": 1,
      "p": 3,
      "i": 0,
      "esp": []
@@ -2904,6 +2956,13 @@ window.REPORTE = {
      "esp": []
     },
     {
+     "a": "Calendario de huerta 2027 sincronizado con el año escolar",
+     "o": 0,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
      "a": "Música comunitaria",
      "o": 3,
      "p": 0,
@@ -2951,16 +3010,16 @@ window.REPORTE = {
    "i": 4,
    "nombre": "Bienestar Físico y Espiritual",
    "subtitulo": "medicina complementaria e integral, yoga, tai chi y otras disciplinas del cuerpo, la mente y el espíritu",
-   "ini": 3.58,
-   "act": 4.98,
-   "pot": 7.47,
+   "ini": 3.4,
+   "act": 4.74,
+   "pot": 7.2,
    "acc_impl": 31,
-   "espacios_total": 19,
+   "espacios_total": 20,
    "espacios_obs": 14,
-   "espacios_pot": 19,
+   "espacios_pot": 20,
    "espacios_impl": 10,
    "acciones_obs": 76,
-   "acciones_pot": 123,
+   "acciones_pot": 124,
    "acciones_impl": 31,
    "top_obs": [
     {
@@ -2979,7 +3038,7 @@ window.REPORTE = {
    "top_pot": [
     {
      "accion": "Cultivo de plantas medicinales",
-     "n": 14
+     "n": 15
     },
     {
      "accion": "Dietas agroecológicas",
@@ -3008,15 +3067,15 @@ window.REPORTE = {
      "n": 3
     },
     {
+     "accion": "Reducir ultraprocesados",
+     "n": 2
+    },
+    {
      "accion": "Una persona no come carne y la otra come poca carne",
      "n": 2
     },
     {
      "accion": "Juegos al aire libre y jardinería como ejercicio",
-     "n": 2
-    },
-    {
-     "accion": "Reducir ultraprocesados",
      "n": 2
     },
     {
@@ -3036,7 +3095,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Preparación de infusiones",
+     "accion": "Tiempo sin pantallas",
      "n": 1
     }
    ],
@@ -3120,7 +3179,7 @@ window.REPORTE = {
     {
      "a": "Cultivo de plantas medicinales",
      "o": 3,
-     "p": 14,
+     "p": 15,
      "i": 4,
      "esp": [
       "Hogar en La Reina",
@@ -3386,11 +3445,11 @@ window.REPORTE = {
    "i": 5,
    "nombre": "Economía y Finanzas",
    "subtitulo": "mercados locales de agricultores, agricultura sostenida por la comunidad, comercio justo y redes de trabajo voluntario en granjas orgánicas",
-   "ini": 4.0,
-   "act": 5.26,
-   "pot": 7.47,
+   "ini": 3.8,
+   "act": 5.0,
+   "pot": 7.1,
    "acc_impl": 37,
-   "espacios_total": 19,
+   "espacios_total": 20,
    "espacios_obs": 17,
    "espacios_pot": 18,
    "espacios_impl": 10,
@@ -3421,7 +3480,7 @@ window.REPORTE = {
      "n": 8
     },
     {
-     "accion": "Compras colectivas de alimentos",
+     "accion": "Evitar plásticos de un solo uso",
      "n": 7
     }
    ],
@@ -3447,15 +3506,15 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Producción de alimentos locales",
-     "n": 2
-    },
-    {
      "accion": "Registro de gastos y ahorros",
      "n": 2
     },
     {
-     "accion": "Diseño de huertos urbanos",
+     "accion": "Producción de alimentos locales",
+     "n": 2
+    },
+    {
+     "accion": "Educación ambiental",
      "n": 1
     },
     {
@@ -3463,7 +3522,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Viveros urbanos",
+     "accion": "Venta de plantas y almácigos",
      "n": 1
     },
     {
@@ -3854,16 +3913,16 @@ window.REPORTE = {
    "i": 6,
    "nombre": "Tenencia de la Tierra y Gobierno Comunitario",
    "subtitulo": "cooperativas, toma de decisiones por consenso, compartir viviendas, ecoaldeas y derechos de uso tradicionales",
-   "ini": 2.11,
-   "act": 3.62,
-   "pot": 6.32,
+   "ini": 2.0,
+   "act": 3.44,
+   "pot": 6.2,
    "acc_impl": 35,
-   "espacios_total": 19,
+   "espacios_total": 20,
    "espacios_obs": 11,
-   "espacios_pot": 16,
+   "espacios_pot": 17,
    "espacios_impl": 11,
    "acciones_obs": 40,
-   "acciones_pot": 97,
+   "acciones_pot": 99,
    "acciones_impl": 35,
    "top_obs": [
     {
@@ -3899,11 +3958,11 @@ window.REPORTE = {
      "n": 7
     },
     {
-     "accion": "Sistema de monitoreo, evaluación y aprendizaje (MEL)",
+     "accion": "Co-definir visión conjunta de propósito del grupo",
      "n": 3
     },
     {
-     "accion": "Co-definir visión conjunta de propósito del grupo",
+     "accion": "Sistema de monitoreo, evaluación y aprendizaje (MEL)",
      "n": 3
     },
     {
@@ -3915,7 +3974,7 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Plan de mantención compartida",
+     "accion": "Definir programa de trabajo colectivo entre miembros del grupo humano",
      "n": 2
     },
     {
@@ -3923,11 +3982,11 @@ window.REPORTE = {
      "n": 2
     },
     {
-     "accion": "Mesas ambientales locales",
+     "accion": "Plan de mantención compartida",
      "n": 2
     },
     {
-     "accion": "Definir programa de trabajo colectivo entre miembros del grupo humano",
+     "accion": "Mesas ambientales locales",
      "n": 2
     },
     {
@@ -3939,7 +3998,7 @@ window.REPORTE = {
      "n": 1
     },
     {
-     "accion": "Participación en planificación urbana",
+     "accion": "Alianza con municipalidad o junta de vecinos",
      "n": 1
     }
    ],
@@ -4181,15 +4240,15 @@ window.REPORTE = {
      "esp": []
     },
     {
-     "a": "Asambleas barriales",
-     "o": 2,
-     "p": 5,
+     "a": "Participar en huertos comunitarios",
+     "o": 1,
+     "p": 6,
      "i": 0,
      "esp": []
     },
     {
-     "a": "Participar en huertos comunitarios",
-     "o": 1,
+     "a": "Asambleas barriales",
+     "o": 2,
      "p": 5,
      "i": 0,
      "esp": []
@@ -4225,6 +4284,13 @@ window.REPORTE = {
     {
      "a": "Intercambio de compost y guano con el vecino",
      "o": 1,
+     "p": 1,
+     "i": 0,
+     "esp": []
+    },
+    {
+     "a": "Acuerdos comunitarios de riego y cuidado de la huerta",
+     "o": 0,
      "p": 1,
      "i": 0,
      "esp": []
@@ -4275,29 +4341,29 @@ window.REPORTE = {
   }
  ],
  "flor": {
-  "n": 19,
-  "erp": 2.9,
-  "aimp": 4.4,
-  "hrp": 7.3
+  "n": 20,
+  "erp": 2.8,
+  "aimp": 4.3,
+  "hrp": 7.1
  },
  "tipos_accion": {
-  "distintos": 53,
-  "acciones_distintas": 134,
+  "distintos": 56,
+  "acciones_distintas": 139,
   "posibles": 71,
-  "acciones": 247,
-  "promedio_por_espacio": 8.0,
+  "acciones": 255,
+  "promedio_por_espacio": 7.9,
   "por_petalo": [
    {
     "i": 0,
     "nombre": "Manejo de la Tierra y la Naturaleza",
-    "acciones": 68,
-    "distintos": 15,
+    "acciones": 73,
+    "distintos": 17,
     "posibles": 21,
     "lista": [
      {
       "tipo": "Camas y espacios de cultivo en el suelo",
-      "espacios": 10,
-      "acciones": 14
+      "espacios": 11,
+      "acciones": 16
      },
      {
       "tipo": "Semillas: guardado e intercambio",
@@ -4335,6 +4401,11 @@ window.REPORTE = {
       "acciones": 3
      },
      {
+      "tipo": "Suelo vivo y bioinsumos",
+      "espacios": 3,
+      "acciones": 3
+     },
+     {
       "tipo": "Árboles frutales y bosques comestibles",
       "espacios": 3,
       "acciones": 3
@@ -4355,17 +4426,22 @@ window.REPORTE = {
       "acciones": 2
      },
      {
-      "tipo": "Suelo vivo y bioinsumos",
-      "espacios": 2,
-      "acciones": 2
-     },
-     {
       "tipo": "Captación y almacenamiento de agua de lluvia",
       "espacios": 1,
       "acciones": 1
      },
      {
+      "tipo": "Guardado de semillas en la huerta escolar",
+      "espacios": 1,
+      "acciones": 1
+     },
+     {
       "tipo": "Huertos en balcones, azoteas y muros",
+      "espacios": 1,
+      "acciones": 1
+     },
+     {
+      "tipo": "Técnicas de cultivo agroecológico",
       "espacios": 1,
       "acciones": 1
      }
@@ -4374,8 +4450,8 @@ window.REPORTE = {
    {
     "i": 1,
     "nombre": "Ambientes Construidos",
-    "acciones": 14,
-    "distintos": 4,
+    "acciones": 15,
+    "distintos": 5,
     "posibles": 9,
     "lista": [
      {
@@ -4390,6 +4466,11 @@ window.REPORTE = {
      },
      {
       "tipo": "Construcción con materiales reutilizados",
+      "espacios": 1,
+      "acciones": 1
+     },
+     {
+      "tipo": "Mueble para guardar la manguera a la sombra",
       "espacios": 1,
       "acciones": 1
      },
@@ -4447,19 +4528,19 @@ window.REPORTE = {
    {
     "i": 3,
     "nombre": "Educación y Cultura",
-    "acciones": 44,
+    "acciones": 46,
     "distintos": 8,
     "posibles": 11,
     "lista": [
      {
       "tipo": "Talleres de huertos, compostaje y agroecología",
-      "espacios": 8,
-      "acciones": 17
+      "espacios": 9,
+      "acciones": 18
      },
      {
       "tipo": "Educación práctica en huertos y escuelas",
-      "espacios": 6,
-      "acciones": 7
+      "espacios": 7,
+      "acciones": 8
      },
      {
       "tipo": "Registro audiovisual y documentación",
@@ -4613,6 +4694,29 @@ window.REPORTE = {
   ]
  },
  "lista_espacios": [
+  {
+   "nombre": "Kallfu Mapu",
+   "publico": true,
+   "comuna": "Ñuñoa",
+   "region": "Región Metropolitana",
+   "tipo": "Escuela / jardín infantil",
+   "lat": -33.4672685,
+   "lon": -70.6201508,
+   "cuenca": "Río Maipo",
+   "subcuenca": "Mapocho Bajo",
+   "implementa": true,
+   "estado": "implementacion",
+   "servicio": "",
+   "personas": 14,
+   "nota": "",
+   "cultivo_nuevo_m2": 12.48,
+   "cultivo_base_m2": 0.0,
+   "acciones": 8,
+   "compost_l": 0.0,
+   "agua_l": 0.0,
+   "ruta_m2": 0.0,
+   "arboles": 0
+  },
   {
    "nombre": "Hogar en El Quisco",
    "publico": false,
@@ -5119,5 +5223,85 @@ window.REPORTE = {
    "ruta_m2": 0.0,
    "arboles": 0
   }
- ]
+ ],
+ "anio_actual": {
+  "numero": 2,
+  "nombre": "Segundo año",
+  "inicio": "2026-11-30",
+  "aniversario": "2027-11-30",
+  "linea_base": {
+   "personas": 281,
+   "espacios": 22,
+   "hogares": 14,
+   "organizaciones": 8,
+   "espacios_impl": 14,
+   "acciones": 247,
+   "acciones_distintas": 134,
+   "talleres": 11,
+   "asistentes": 140,
+   "orientaciones": 27,
+   "visitas_diag": 19,
+   "cultivo.nuevo_m2": 34.41,
+   "cultivo.total_m2": 226.08,
+   "sistemas.compost_l": 4590.0,
+   "sistemas.agua_l": 180.0,
+   "sistemas.arboles": 6,
+   "tipos_accion.distintos": 53
+  },
+  "suma": {
+   "personas": 27,
+   "espacios": 1,
+   "hogares": 0,
+   "organizaciones": 1,
+   "espacios_impl": 1,
+   "acciones": 8,
+   "acciones_distintas": 5,
+   "talleres": 1,
+   "asistentes": 14,
+   "orientaciones": 0,
+   "visitas_diag": 1,
+   "cultivo.nuevo_m2": 12.48,
+   "cultivo.total_m2": 12.48,
+   "sistemas.compost_l": 0.0,
+   "sistemas.agua_l": 0.0,
+   "sistemas.arboles": 0,
+   "tipos_accion.distintos": 3
+  },
+  "espacios_nuevos": [
+   {
+    "nombre": "Kallfu Mapu",
+    "publico": true,
+    "comuna": "Ñuñoa",
+    "region": "Región Metropolitana",
+    "tipo": "Escuela / jardín infantil",
+    "lat": -33.4672685,
+    "lon": -70.6201508,
+    "cuenca": "Río Maipo",
+    "subcuenca": "Mapocho Bajo",
+    "implementa": true,
+    "estado": "implementacion",
+    "servicio": "",
+    "personas": 14,
+    "nota": "",
+    "cultivo_nuevo_m2": 12.48,
+    "cultivo_base_m2": 0.0,
+    "acciones": 8,
+    "compost_l": 0.0,
+    "agua_l": 0.0,
+    "ruta_m2": 0.0,
+    "arboles": 0
+   }
+  ],
+  "infra": {
+   "camas_nuevas": 2,
+   "camas_nuevas_m2": 7.68,
+   "camas_activadas": 1,
+   "camas_activadas_m2": 4.8,
+   "camas": 3,
+   "area_m2": 12.48,
+   "estructuras": [
+    "Mueble para guardar la manguera a la sombra"
+   ]
+  }
+ }
 };

@@ -20,6 +20,24 @@
   <link rel="stylesheet" href="/css/video-fondos.css?v=5">
   <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
   <style>
+.ri .per-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.ri .per-tabs a{padding:9px 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.55);color:#fff;font-weight:700;font-size:.88rem;text-decoration:none;background:rgba(0,0,0,.18)}
+.ri .per-tabs a.on{background:#7ADAA5;border-color:#7ADAA5;color:#0E2A22}
+.ri .per-tabs a:hover{border-color:#fff}
+.ri .a2-sub{margin:.4rem 0 1.4rem;color:#4a5b6a}
+.ri .a2-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.ri .a2-c{background:#fff;border-radius:14px;padding:16px 16px 14px;border:1px solid #E3EAE6}
+.ri .a2-c b{display:block;font-size:2rem;line-height:1.05;color:#1F8A5B}
+.ri .a2-c span{display:block;font-weight:700;margin-top:4px}
+.ri .a2-c i{display:block;font-style:normal;font-size:.8rem;color:#5d6d7a;margin-top:4px}
+.ri .a2-infra{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.ri .a2-i{background:#112E4D;color:#fff;border-radius:16px;padding:20px}
+.ri .a2-i b{display:block;font-size:2.4rem;line-height:1;color:#7ADAA5}
+.ri .a2-i span{display:block;font-weight:700;margin:6px 0}
+.ri .a2-i p{margin:0;font-size:.9rem;color:#CFE0E8}
+.ri .a2-i ul{margin:.4rem 0 0;padding-left:1.1em;font-size:.9rem;color:#CFE0E8}
+.ri .per-aviso{background:#FFF6DD;border-left:4px solid #E1AA36;padding:12px 16px;border-radius:8px;margin:0 auto 18px;max-width:900px;font-size:.92rem;color:#3d3420}
+.ri .per-aviso a{font-weight:700}
 /* WhatsApp flotante */
     .wa-float {
       position: fixed; bottom: 28px; right: 28px; width: 60px; height: 60px;
@@ -665,14 +683,15 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
     <div class="ri-eyebrow">LivLin</div>
     <h1>Report on <em>Impact</em></h1>
     <p class="sub1"><b id="h-periodo"></b></p>
-    <p>A year helping nature heal</p>
-    <div class="corte">Data updated on <b id="h-corte"></b></div>
+    <p id="h-lema">A year helping nature heal</p>
+    <div class="corte"><span id="h-corte-t">Data updated on</span> <b id="h-corte"></b></div>
+    <div class="per-tabs" id="per-tabs" aria-label="Report period"></div>
   </div>
 </header>
 
 <nav class="ri-index" id="ri-index" aria-label="Report contents">
   <div class="ri-index-in">
-    <a href="#inicio" data-s="inicio numeros">Results</a><a href="#historia" data-s="historia">Global challenges</a><a href="#territorio" data-s="territorio">Territory</a><a href="#petalos" data-s="petalos">Actions</a><a href="#evidencia" data-s="evidencia casos">Evidence</a><a href="#metodo" data-s="metodo">Method</a>
+    <a href="#inicio" data-s="inicio numeros">Results</a><a href="#historia" data-s="historia">Global challenges</a><a href="#territorio" data-s="territorio">Territory</a><a href="#anio2" data-s="anio2" id="ix-a2" hidden>Second year</a><a href="#petalos" data-s="petalos">Actions</a><a href="#evidencia" data-s="evidencia casos">Evidence</a><a href="#metodo" data-s="metodo">Method</a>
   </div>
 </nav>
 <a href="#ri-index" class="ri-top" id="ri-top" aria-label="Back to the report menu">↑ Menu</a>
@@ -680,7 +699,7 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
 <section class="numbers" id="numeros">
   <div class="wrap">
     <div class="ri-eyebrow">Results</div>
-    <h2>First-year results</h2>
+    <h2 id="h-resultados">First-year results</h2>
     <div class="grid-n grid-n--uno grid-n--main" id="grid-main"></div>
     <div class="ptot reveal" id="ptot"></div>
 
@@ -701,6 +720,19 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
     </div>
     <div class="grid-n grid-n--cuatro" id="grid-c"></div>
     <p class="note" id="n-nota"></p>
+  </div>
+</section>
+
+<!-- ============ SEGUNDO AÑO (solo en la vista acumulada) ============ -->
+<section class="cream" id="anio2" hidden>
+  <div class="wrap">
+    <div class="ri-eyebrow">Second year · in progress</div>
+    <h2>What is added this year</h2>
+    <p class="a2-sub" id="a2-sub"></p>
+    <div class="a2-grid" id="a2-grid"></div>
+    <h3 class="grp-t">Growing infrastructure created this year</h3>
+    <div class="a2-infra" id="a2-infra"></div>
+    <p class="note" id="a2-nota"></p>
   </div>
 </section>
 
@@ -890,9 +922,9 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
     <div class="metodo">
       <div><h3>Beneficiaries and double counting</h3><p id="metodo-dc"></p></div>
       <div><h3>Source</h3><p>All figures come from LivLin's Regenerative Inquiry platform, where each space records its diagnosis, design, logbook and progress.</p></div>
-      <div><h3>Period</h3><p>The first year runs from 30 November 2025 to 30 November 2026. This report is updated every three months, and whenever results need to be presented.</p></div>
+      <div><h3>Period</h3><p id="metodo-per">The first year runs from 30 November 2025 to 30 November 2026. This report is updated every three months, and whenever results need to be presented.</p></div>
       <div><h3>Space with implementation</h3><p>A space that moved from design to action: it has at least one implementation advance recorded.</p></div>
-      <div><h3>New growing area</h3><p>Square metres of growing beds built by LivLin. Growing area that already existed is counted separately.</p></div>
+      <div><h3>New growing area</h3><p>Metros cuadrados de camas de cultivo construidas por LivLin, o que ya existían sin usar y LivLin puso en producción. El cultivo que ya estaba en uso antes se cuenta aparte.</p></div>
       <div><h3>Dates</h3><p>Some event dates are approximate and are marked as such in each project's record.</p></div>
       <div><h3>How the flower scores are calculated</h3><p>It is the same method as the Regenerative Inquiry platform. Each petal is scored from 0 to 10 according to the number of actions: none is 0; 1 to 2 is 2; 3 to 5 is 4; 6 to 9 is 6; 10 to 14 is 8 and 15 or more is 10. The <b>initial state</b> counts the practices that already existed; the <b>future potential</b> adds up the planned actions, with more weight for the larger ones; and the <b>current state</b> moves from the initial toward the potential according to the effort already implemented. The report shows the average of the projects with a diagnosis.</p></div>
       <div><h3>Permaculture Flower</h3><p>A map of seven fields that starts from ethics and design principles (Holmgren): land and nature stewardship, built environment, tools and technology, education and culture, physical and spiritual wellbeing, economy and finance, and land tenure and community governance. “Found” is what the diagnosis recorded; “planned”, what the master plan projected; “implemented”, what was recorded in the logbook. <a href="https://files.permacultureprinciples.com/downloads/Pc_Flower_Poster_ES.pdf" target="_blank" rel="noopener">Learn more →</a></p></div>
@@ -984,10 +1016,10 @@ nav{position:sticky;top:0;z-index:20;background:rgba(250,249,244,.92);backdrop-f
   </button>
 
     <script src="/js/script.js?v=9"></script>
-  <script src="/js/impacto-datos.js?v=60"></script>
+  <script>(function(){var a1=/[?&]periodo=a1\b/.test(location.search);document.write('<script src="/js/impacto-datos'+(a1?'-a1':'')+'.js?v=61"><\/script>')})()</script>
   <script src="/js/video-fondos.js?v=5"></script>
   <script src="/js/casos.js?v=2"></script>
-  <script src="/js/gestor-trabajos.js?v=4"></script>
+  <script src="/js/gestor-trabajos.js?v=5"></script>
   <script src="/js/impacto-geo.js?v=1"></script>
   <script>
 const R=window.REPORTE, G=window.GEO;
@@ -1010,9 +1042,29 @@ R.linea={};R.lineas.forEach(l=>R.linea[l.key]=l);
 R.lugar=R.talleres_por_lugar;
 
 // ---- Portada
-const per=R.periodo;
-$('h-periodo').textContent=`${t(per.nombre)} · ${fechaL(per.inicio)} ${t('al')} ${fechaL(per.aniversario)}`;
+const per=R.periodo, A2=R.anio_actual, ACUM=!!A2;
+const PDF_A1='/descargas/livlin-reporte-impacto-primer-ano-2025-2026.pdf';
+if(ACUM){
+ $('h-periodo').textContent=`${t('Acumulado')} · ${fechaL(per.inicio)} ${t('al')} ${fechaL(per.corte)}`;
+ $('h-lema').textContent=t('Más de un año ayudando a la naturaleza a sanar');
+ $('h-resultados').textContent=t('Resultados acumulados');
+ $('metodo-per').textContent=t('LivLin cuenta sus resultados por años, del 30 de noviembre al 30 de noviembre. El primer año (2025-2026) está cerrado: se conserva sin cambios como línea base y se puede descargar en PDF. El segundo año está en curso y sus avances se suman al acumulado. Este reporte se actualiza cada tres meses, y cada vez que se necesita presentar resultados.');
+}else{
+ $('h-periodo').textContent=`${t(per.nombre)} · ${fechaL(per.inicio)} ${t('al')} ${fechaL(per.aniversario)}`;
+}
 $('h-corte').textContent=fechaL(per.corte);
+$('per-tabs').innerHTML=[
+ [ACUM,'impacto.html',t('Acumulado')],
+ [false,'impacto.html#anio2',t('Segundo año · en curso')],
+ [!ACUM,'impacto.html?periodo=a1',t('Primer año · línea base')],
+ [false,PDF_A1,t('Descargar el primer año (PDF)')]
+].filter(x=>ACUM||x[1]!=='impacto.html#anio2').map(([on,h,l])=>`<a href="${h}"${on?' class="on" aria-current="page"':''}${h===PDF_A1?' download':''}>${l}</a>`).join('');
+if(!ACUM){
+ $('h-corte-t').textContent=t('Datos congelados al cierre del primer año:');
+ const av=document.createElement('div');av.className='per-aviso';
+ av.innerHTML=`${t('Estás viendo el primer año, la línea base de LivLin. Estas cifras están cerradas y no cambian.')} <a href="impacto.html">${t('Ver el acumulado y el segundo año')}</a> · <a href="${PDF_A1}" download>${t('Descargar este informe en PDF')}</a>`;
+ document.querySelector('.ri-index').after(av);
+}
 const DC=R.doble_conteo;
 window.__DC=DC;
 
@@ -1044,7 +1096,7 @@ const comunasN=new Set(R.lista_espacios.map(e=>e.comuna)).size;
 $('grid-main').innerHTML=[
  [R.espacios,0,t('Proyectos acompañados'),t('Hogares y organizaciones acompañados')]
 ].map(cuadro).join('');
-$('grid-acc').innerHTML=[[R.tipos_accion.acciones_distintas,0,t('Acciones diferentes este año'),tf('Repartidas en {0} tipos de acción distintos.',R.tipos_accion.distintos)]].map(cuadro).join('');
+$('grid-acc').innerHTML=[[R.tipos_accion.acciones_distintas,0,t(ACUM?'Acciones diferentes':'Acciones diferentes este año'),tf('Repartidas en {0} tipos de acción distintos.',R.tipos_accion.distintos)]].map(cuadro).join('');
 $('grid-a').innerHTML=[
  [R.hogares,0,t('Hogares'),t('Casas y departamentos')],
  [R.organizaciones,0,t('Organizaciones'),t('Instituciones, centros comunitarios y escuelas')],
@@ -1066,7 +1118,7 @@ $('grid-b2').innerHTML=[
 ].map(cuadro).join('');
 
 $('n-nota').textContent=tf('Cifras de la plataforma de Indagación Regenerativa. «Personas beneficiarias» son quienes habitan cada espacio (todos los acompañados, incluidos los que recibieron un solo servicio; en implementación, solo donde ya se construyó algo). En las escuelas solo se cuentan quienes recibieron el diseño y las orientaciones, no toda la comunidad escolar, que se sumará cuando exista implementación, con un ajuste de {0} % por doble conteo ({1} registradas → {2}). Asesorías y talleres se cuentan aparte.',DC.pct,nf(R.personas_espacios_bruto),nf(R.personas_espacios));
-$('metodo-dc').innerHTML=`${t(DC.texto)} ${tf('En el primer año se descuentan {0} personas ({1} registradas → {2} contando espacios, asesorías y talleres).',nf(DC.descuento),nf(R.personas_bruto),nf(R.personas))}`;
+$('metodo-dc').innerHTML=`${t(DC.texto)} ${tf(ACUM?'En total se descuentan {0} personas ({1} registradas → {2} contando espacios, asesorías y talleres).':'En el primer año se descuentan {0} personas ({1} registradas → {2} contando espacios, asesorías y talleres).',nf(DC.descuento),nf(R.personas_bruto),nf(R.personas))}`;
 
 // ---- Qué cambió en la tierra
 $('grid-c').innerHTML=[
@@ -1086,6 +1138,28 @@ document.querySelectorAll('[data-f]').forEach(el=>{
   const v=el.dataset.f.split('.').reduce((o,k)=>o&&o[k],R);
   el.textContent=typeof v==='number'?nf(v,+(el.dataset.d||0)):(v??'');
 });
+
+// ---- Segundo año: lo que se suma sobre la línea base (solo vista acumulada)
+if(A2){
+ $('anio2').hidden=false;$('ix-a2').hidden=false;
+ const S2=A2.suma,B2=A2.linea_base,IN=A2.infra;
+ $('a2-sub').textContent=tf('{0} · del {1} al {2} · datos al {3}. Cada cifra muestra lo que se suma y de dónde partió (línea base: el primer año completo).',t(A2.nombre),fechaL(A2.inicio),fechaL(A2.aniversario),fechaL(per.corte));
+ const sg=v=>(v>0?'+':v<0?'−':'')+nf(Math.abs(v),Number.isInteger(v)?0:1);
+ const card=(k,ti,d=0)=>`<div class="a2-c"><b>${sg(S2[k])}</b><span>${ti}</span><i>${tf('{0} → {1} en total',nf(B2[k],d),nf(B2[k]+S2[k],d))}</i></div>`;
+ $('a2-grid').innerHTML=[
+  card('personas',t('Personas beneficiarias')),card('espacios',t('Proyectos acompañados')),card('organizaciones',t('Organizaciones')),card('hogares',t('Hogares')),
+  card('espacios_impl',t('Espacios con implementación')),card('acciones',t('Acciones')),card('talleres',t('Talleres')),card('asistentes',t('Asistentes a talleres')),
+  card('cultivo.nuevo_m2',t('m² de cultivo nuevo'),1)
+ ].join('');
+ const total=C.nuevo_m2;
+ $('a2-infra').innerHTML=`
+  <div class="a2-i"><b>${nf(IN.camas)}</b><span>${t('camas de cultivo')}</span><p>${tf('{0} m² de cultivo nuevo este año',nf(IN.area_m2,1))}</p>
+   <ul>${IN.camas_nuevas?`<li>${tf('{0} camas construidas ({1} m²)',IN.camas_nuevas,nf(IN.camas_nuevas_m2,1))}</li>`:''}${IN.camas_activadas?`<li>${tf('{0} cama existente puesta en producción ({1} m²)',IN.camas_activadas,nf(IN.camas_activadas_m2,1))}</li>`:''}</ul></div>
+  <div class="a2-i"><b>${nf(total,1)}</b><span>${t('m² de cultivo nuevo con LivLin, acumulado')}</span><p>${tf('{0} m² del primer año + {1} m² de este año. Total hoy: {2} m² de cultivo.',nf(B2['cultivo.nuevo_m2'],1),nf(IN.area_m2,1),nf(C.total_m2,1))}</p></div>
+  ${IN.estructuras.length?`<div class="a2-i"><b>${nf(IN.estructuras.length)}</b><span>${t('otras estructuras creadas')}</span><ul>${IN.estructuras.map(x=>`<li>${t(x)}</li>`).join('')}</ul></div>`:''}`;
+ const nuevos=A2.espacios_nuevos.map(e=>t(e.nombre)).join(', ');
+ $('a2-nota').textContent=tf('Se suma este año: {0}. Las cifras del segundo año crecerán a medida que se registren nuevos espacios, talleres e implementaciones; se comparan con el primer año recién al cierre del período.',nuevos);
+}
 
 // ================= IMPACTO GEOGRÁFICO =================
 const T=R.territorio, PAL=['#239BA7','#E1AA36','#4FB87E','#7A5CC7','#D9625E'];

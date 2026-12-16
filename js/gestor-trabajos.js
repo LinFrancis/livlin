@@ -130,7 +130,7 @@
   // Resumen de la cabecera con datos del reporte (si están cargados)
   var R = window.REPORTE, lead = document.getElementById('gLead');
   if (lead && R) {
-    lead.textContent = tf('{0} espacios acompañados en el primer año. Aquí puedes explorar {1} trabajos con ficha pública: filtra por tipo de espacio o por servicio, o busca por nombre o comuna. Por privacidad, los hogares se muestran sin nombre y solo con la comuna.', R.espacios, casos.length);
+    lead.textContent = tf('{0} espacios acompañados desde noviembre de 2025. Aquí puedes explorar {1} trabajos con ficha pública: filtra por tipo de espacio o por servicio, o busca por nombre o comuna. Por privacidad, los hogares se muestran sin nombre y solo con la comuna.', R.espacios, casos.length);
   }
 
   // En otros idiomas, primero se cargan las traducciones de cada trabajo (locales/casos.<idioma>.json) y luego se dibuja la lista
