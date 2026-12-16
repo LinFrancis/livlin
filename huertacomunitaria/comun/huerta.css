@@ -485,3 +485,42 @@ a.hdr-cab:hover strong { color: var(--teal-dark); }
 .hr-huerta { background: #e3f1d9; color: #2a5016; }
 @media (max-width: 700px) { .hr-fila { grid-template-columns: 1fr; } .hr-fila h4 { margin-top: 6px; } .hr-grid { min-width: 560px; } }
 .hr-cab { margin-bottom: 4px; }
+.hmapacuenca { margin: 18px auto; max-width: 560px; } .hmapacuenca svg { width: 100%; height: auto; display: block; background: #f4f9fc; border: 1px solid var(--border); border-radius: 14px; }
+.hmapacuenca figcaption { font-size: .82rem; color: var(--text-soft); margin-top: 6px; }
+.hdinfo p { flex-basis: 100%; margin: 0; color: var(--text-soft); font-size: .92rem; }
+.hurl { text-align: center; color: var(--text-soft); font-size: .9rem; }
+.frase { font-size: clamp(1.4rem, 3.2vw, 2rem); line-height: 1.25; font-weight: 800; color: var(--teal-dark); text-align: center; margin: 8px auto 4px; max-width: 760px; }
+.doc-cab { display: none; }
+@media print {
+  .huerta-doc .navbar, .huerta-doc .huerta-migas, .huerta-doc .huerta-hero, .huerta-doc .huerta-menu, .huerta-doc .huerta-footer, .huerta-doc .no-imprimir,
+  .huerta-doc video, .huerta-doc iframe, .huerta-doc .hclip, .huerta-doc .hbit-clip, .huerta-doc .hfondo-v, .huerta-doc .hdesc { display: none !important; }
+  body.huerta-doc { background: #fff; font-size: 10.5pt; line-height: 1.45; }
+  .huerta-doc .doc-cab { display: block; border-bottom: 3px solid var(--teal); margin: 0 0 10px; padding-bottom: 8px; }
+  .doc-cab-in span { display: block; font-size: 9pt; letter-spacing: .1em; text-transform: uppercase; color: var(--text-soft); font-weight: 700; }
+  .doc-cab-in strong { display: block; font-size: 20pt; line-height: 1.15; color: var(--teal-dark); margin: 2px 0; }
+  .doc-cab-in small { font-size: 9pt; color: var(--text-soft); }
+  .huerta-doc .huerta-sec { padding: 6px 0; background: #fff !important; }
+  .huerta-doc .container { max-width: none; padding: 0; }
+  .huerta-doc h2 { font-size: 14pt; margin: 10px 0 4px; break-after: avoid; }
+  .huerta-doc h3 { font-size: 11.5pt; margin: 8px 0 3px; break-after: avoid; }
+  .huerta-doc p, .huerta-doc li { margin: 0 0 4px; }
+  .huerta-doc figure, .huerta-doc .hcall, .huerta-doc .hcifras, .huerta-doc .hcultivo, .huerta-doc .hrueda, .huerta-doc .hmapacuenca, .huerta-doc .hcuenca, .huerta-doc .hcomp { break-inside: avoid; }
+  .huerta-doc .hfondo { background: #eef5f0 !important; color: #1b4332; min-height: 0; border-radius: 10px; display: block; margin: 8px 0; }
+  .huerta-doc .hfondo-in { background: none; padding: 10px 14px; max-width: none; }
+  .huerta-doc .huerta-sec .hfondo p, .huerta-doc .huerta-sec .hfondo li, .huerta-doc .huerta-sec .hfondo h3, .huerta-doc .huerta-sec .hfondo strong { color: #1b4332; text-shadow: none; }
+  .huerta-doc .hfotos img, .huerta-doc .hcomp img { max-height: 55mm; width: auto; max-width: 100%; object-fit: cover; }
+  .huerta-doc .hcifras { grid-template-columns: repeat(5, 1fr); gap: 6px; } .huerta-doc .hcifras strong { font-size: 15pt; }
+  .huerta-doc .hcultivos { grid-template-columns: repeat(4, 1fr); gap: 6px; } .huerta-doc .hcultivo { padding: 6px 8px; } .huerta-doc .hcultivo p { font-size: 8.5pt; }
+  .huerta-doc .hmapacuenca { max-width: 105mm; margin: 6px auto; }
+  .huerta-doc .htabla th, .huerta-doc .htabla td { padding: 3px 6px; font-size: 8.5pt; }
+  .huerta-doc .htabla td.vacia { height: 30px; }
+  .huerta-doc .hrueda { overflow: visible; padding: 8px; } .huerta-doc .hr-fila { grid-template-columns: 100px 1fr; }
+  .huerta-doc .hr-barra { font-size: 8pt; min-height: 40px; padding: 4px 6px; } .huerta-doc .hr-barra small { font-size: 7pt; }
+  .huerta-doc .hfotos { gap: 6px; } .huerta-doc a { color: inherit; }
+}
+.htabla td:empty { height: 34px; }
+@media print {
+  .huerta-doc .hcultivo-e { position: static; display: block; font-size: 7pt; }
+  .huerta-doc .hmapacuenca svg { border: 0; }
+}
+@media print { .huerta-doc .hcultivos, .huerta-doc .hpar { break-inside: avoid; } .huerta-doc .hpar { grid-template-columns: 1fr 1fr; align-items: center; } }
